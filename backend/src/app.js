@@ -14,7 +14,7 @@ import environment from './config/environment.js'
 import { corsOptions } from './config/corsOptions.js'
 import { errorHandler, notFoundHandler } from './middlewares/index.middleware.js'
 
- import router from './routes/index.route.js';
+import router from './routes/index.route.js';
 
 const app = express()
 
@@ -64,15 +64,19 @@ app.use((req, _, next) => {
   if (req.body) mongoSanitize.sanitize(req.body);
   if (req.query) mongoSanitize.sanitize(req.query);
   if (req.params) mongoSanitize.sanitize(req.params);
-  
+
   next();
 });
 
 app.use(hpp())
 
- app.use('/api/v1', langMiddleware, router);
+// Health check: the hosting platform pings this to know the server is alive
+app.get('/', (req, res) => res.status(200).json({ status: 'ok', service: 'Skillora API' }));
+app.get('/health', (req, res) => res.status(200).json({ status: 'ok' }));
 
- app.use(notFoundHandler);
+app.use('/api/v1', langMiddleware, router);
+
+app.use(notFoundHandler);
 app.use(errorHandler);
 
 export default app;
