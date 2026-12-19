@@ -2,32 +2,32 @@ const originalStderrWrite = process.stderr.write.bind(process.stderr);
 process.stderr.write = (chunk, encoding, callback) => {
   const output = chunk.toString();
   if (output.includes('commands-queue.js') || output.includes('TimeoutError')) {
-    return true; 
+    return true;
    }
   return originalStderrWrite(chunk, encoding, callback);
 };
 
 process.on('unhandledRejection', (reason) => {
   if (
-    reason && 
-    (reason.name === 'TimeoutError' || 
-     reason.code === 'ETIMEDOUT' || 
+    reason &&
+    (reason.name === 'TimeoutError' ||
+     reason.code === 'ETIMEDOUT' ||
      reason.message?.includes('commands-queue') ||
      reason.message?.includes('Timeout'))
   ) {
-    return; 
+    return;
    }
 });
 
 process.on('uncaughtException', (error) => {
   if (
-    error && 
-    (error.name === 'TimeoutError' || 
-     error.code === 'ETIMEDOUT' || 
+    error &&
+    (error.name === 'TimeoutError' ||
+     error.code === 'ETIMEDOUT' ||
      error.message?.includes('commands-queue') ||
      error.message?.includes('Timeout'))
   ) {
-    return;  
+    return;
   }
   console.error(error);
   process.exit(1);
@@ -43,19 +43,19 @@ import { connectDatabase, disconnectDatabase } from './db/db.js';
 import { connectRedis, disconnectRedis } from './redis/redisClient.js';
 import logger from './utils/logger.util.js';
 import { liftAllExpiredBans } from './utils/account.util.js';
-import { 
-  notificationQueue, 
-  emailQueue, 
-  mediaQueue, 
-  escrowQueue, 
-  badgeQueue 
+import {
+  notificationQueue,
+  emailQueue,
+  mediaQueue,
+  escrowQueue,
+  badgeQueue
 } from './queue/index.queue.js';
 
 const startServer = async () => {
   try {
     await connectDatabase();
 
-    await connectRedis(); 
+    await connectRedis();
      await new Promise((resolve) => setTimeout(resolve, 2000));
 
     try {
@@ -88,9 +88,9 @@ const startServer = async () => {
     const { initSocketServer } = await import('./socket/socketServer.js');
     await initSocketServer(server);
 
-    server.listen(environment.port, () => {
-      logger.info(`  Server running at http://${environment.host || 'localhost'}:${environment.port}`);
-      logger.info(`  Bull Board dashboard available at http://${environment.host || 'localhost'}:${environment.port}/admin/queues`);
+    server.listen(environment.port, '0.0.0.0', () => {
+      logger.info(`  Server running at http://0.0.0.0:${environment.port}`);
+      logger.info(`  Bull Board dashboard available at http://0.0.0.0:${environment.port}/admin/queues`);
     });
 
     // A timed ban ends by itself: accounts (and their hidden posts) come back without anyone logging in
