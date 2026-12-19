@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skillora – Trusted Skills Marketplace API</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #24292f;
+      background: #ffffff;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 8px;
+      color: #0d6e3f;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin: 36px 0 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #d0d7de;
+      color: #1f2328;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      margin: 24px 0 10px;
+      color: #1f2328;
+    }
+
+    p {
+      margin-bottom: 14px;
+    }
+
+    ul {
+      margin: 0 0 16px 24px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      font-weight: 600;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #d0d7de;
+      margin: 28px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 24px;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      border: 1px solid #d0d7de;
+      padding: 10px 14px;
+      text-align: left;
+    }
+
+    th {
+      background: #f6f8fa;
+      font-weight: 600;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+      background: #f6f8fa;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f6f8fa;
+      border: 1px solid #d0d7de;
+      border-radius: 6px;
+      padding: 16px;
+      overflow-x: auto;
+      margin: 12px 0 20px;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    pre code {
+      background: none;
+      padding: 0;
+    }
+
+    .subtitle {
+      color: #57606a;
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #dafbe1;
+      color: #1a7f37;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .tag.pending {
+      background: #fff8c5;
+      color: #9a6700;
+    }
+
+    .tag.later {
+      background: #ddf4ff;
+      color: #0969da;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Skillora</h1>
+  <p class="subtitle"><strong>Trusted Skills Marketplace API</strong></p>
+
+  <p>
+    Skillora is a scalable service marketplace that connects clients with skilled providers —
+    carpenters, designers, developers, photographers, lawyers, personal trainers, and more.
+    The platform acts as a trusted middleman with escrow payments, verified profiles,
+    real ratings, and order tracking so both sides feel safe.
+  </p>
+
+  <hr />
+
+  <h2>Why Skillora?</h2>
+  <p>
+    Finding reliable people for services is still messy. People search random Facebook groups,
+    risk paying upfront for bad work, or never get paid after delivering.
+    Skillora fixes that by bringing everything into one place with:
+  </p>
+  <ul>
+    <li>Verified profiles + real reviews</li>
+    <li>Escrow payment system (money stays locked until the work is accepted)</li>
+    <li>Advanced search &amp; filters (price, location, skill, rating)</li>
+    <li>Real-time notifications + direct chat</li>
+    <li>Clear order status flow: Pending → Accepted → In Progress → Delivered → Completed</li>
+  </ul>
+  <p>Every user can be both a <strong>Client</strong> and a <strong>Talent</strong> at the same time.</p>
+
+  <hr />
+
+  <h2>Core Features</h2>
+
+  <h3>Authentication</h3>
+  <ul>
+    <li>Register with email + password</li>
+    <li>OTP verification (stored in Redis, 10-min TTL)</li>
+    <li>Login / Logout with JWT in HttpOnly cookies</li>
+    <li>Forgot &amp; Reset password</li>
+  </ul>
+
+  <h3>Talent Side</h3>
+  <ul>
+    <li>Create / edit / delete services</li>
+    <li>Upload portfolio images (Cloudinary)</li>
+    <li>Set base price or price range + coverage areas</li>
+    <li>View incoming orders and accept / reject / request changes</li>
+    <li>Deliver work inside the platform</li>
+  </ul>
+
+  <h3>Client Side</h3>
+  <ul>
+    <li>Search services by keyword or category</li>
+    <li>Filter by price, rating, location, experience</li>
+    <li>View talent profile + portfolio + reviews</li>
+    <li>Create service requests with description, requirements &amp; budget</li>
+    <li>Track order status in real time</li>
+    <li>Confirm delivery → release payment (minus platform fee)</li>
+  </ul>
+
+  <h3>Platform</h3>
+  <ul>
+    <li>Escrow payments (Stripe / PayPal planned)</li>
+    <li>Reviews &amp; average rating calculation</li>
+    <li>Admin panel (view/block/soft-delete users, services, orders, support tickets)</li>
+    <li>Secure middleware (Auth, Validation, Rate limiting, isAdmin)</li>
+  </ul>
+
+  <hr />
+
+  <h2>Tech Stack</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Layer</th>
+        <th>Technology</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Runtime</td><td>Node.js</td></tr>
+      <tr><td>Framework</td><td>Express 5</td></tr>
+      <tr><td>Database</td><td>MongoDB + Mongoose</td></tr>
+      <tr><td>Cache / OTP</td><td>Redis</td></tr>
+      <tr><td>Auth</td><td>JWT + bcrypt</td></tr>
+      <tr><td>Validation</td><td>Joi</td></tr>
+      <tr><td>File Upload</td><td>Multer + Cloudinary</td></tr>
+      <tr><td>Email</td><td>Nodemailer</td></tr>
+      <tr><td>Real-time (future)</td><td>Socket.io</td></tr>
+      <tr><td>Payments (future)</td><td>Stripe + PayPal</td></tr>
+      <tr><td>Security</td><td>Helmet, express-rate-limit</td></tr>
+      <tr><td>Logging</td><td>Pino</td></tr>
+    </tbody>
+  </table>
+
+  <hr />
+
+  <h2>Project Structure</h2>
+  <pre><code>src/
+├── config/           # DB &amp; Redis connection
+├── models/           # Mongoose schemas (User, Service, Order, Review...)
+├── controllers/      # Request handlers
+├── services/         # Business logic
+├── routes/           # API routes
+├── middlewares/      # Auth, Validation, Upload, isAdmin, Error handler
+├── utils/            # OTP, email, Cloudinary helpers, AppError, ApiResponse
+├── app.js
+└── server.js</code></pre>
+
+  <hr />
+
+  <h2>Getting Started</h2>
+
+  <h3>Prerequisites</h3>
+  <ul>
+    <li>Node.js 18+</li>
+    <li>MongoDB</li>
+    <li>Redis</li>
+    <li>Cloudinary account (for image uploads)</li>
+  </ul>
+
+  <h3>1. Clone the repo</h3>
+  <pre><code>git clone https://github.com/Ghazalec0/Skillora.git
+cd Skillora</code></pre>
+
+  <h3>2. Install dependencies</h3>
+  <pre><code>npm install</code></pre>
+
+  <h3>3. Environment variables</h3>
+  <p>Create a <code>.env</code> file in the root:</p>
+  <pre><code>PORT=5000
+NODE_ENV=development
+
+MONGODB_URI=mongodb://localhost:27017/skillora
+REDIS_URL=redis://localhost:6379
+
+JWT_SECRET=your_super_secret_key
+JWT_EXPIRES_IN=7d
+
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_api_secret
+
+EMAIL_HOST=smtp.gmail.com
+EMAIL_PORT=587
+EMAIL_USER=your_email@gmail.com
+EMAIL_PASS=your_app_password</code></pre>
+
+  <h3>4. Run the project</h3>
+  <pre><code># Development
+npm run dev
+
+# Production
+npm start</code></pre>
+  <p>The API will be available at <code>http://localhost:5000</code>.</p>
+
+  <hr />
+
+  <h2>Current Development Status</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Phase</th>
+        <th>Status</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Phase 1 – Foundation</strong></td>
+        <td>✅ Complete</td>
+        <td>Auth system, MongoDB + Redis connection, OTP flow</td>
+      </tr>
+      <tr>
+        <td><strong>Phase 2 – Core</strong></td>
+        <td>🔜 Next</td>
+        <td>Services, Orders, Search, Upload</td>
+      </tr>
+      <tr>
+        <td><strong>Phase 3 – Finish</strong></td>
+        <td>Later</td>
+        <td>Payments (Escrow), Reviews, Admin panel</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <hr />
+
+  <h2>API Overview (High Level)</h2>
+
+  <h3>Auth</h3>
+  <ul>
+    <li><code>POST /api/auth/register</code></li>
+    <li><code>POST /api/auth/verify-otp</code></li>
+    <li><code>POST /api/auth/login</code></li>
+    <li><code>POST /api/auth/logout</code></li>
+    <li><code>POST /api/auth/forgot-password</code></li>
+    <li><code>POST /api/auth/reset-password</code></li>
+  </ul>
+
+  <h3>Services (Phase 2)</h3>
+  <ul>
+    <li><code>POST   /api/services</code></li>
+    <li><code>GET    /api/services</code></li>
+    <li><code>GET    /api/services/:id</code></li>
+    <li><code>PATCH  /api/services/:id</code></li>
+    <li><code>DELETE /api/services/:id</code></li>
+  </ul>
+
+  <h3>Orders (Phase 2)</h3>
+  <ul>
+    <li><code>POST   /api/orders</code></li>
+    <li><code>GET    /api/orders/my-orders</code></li>
+    <li><code>PATCH  /api/orders/:id/status</code></li>
+  </ul>
+
+  <hr />
+
+  <h3>Tickets</h3>
+  <ul>
+    <li><code>POST /api/v1/ticket/add</code> (client / provider) &mdash; types: support, dispute, cancellation</li>
+    <li><code>GET /api/v1/ticket</code>, <code>GET /api/v1/ticket/:id</code></li>
+    <li><code>POST /api/v1/ticket/:id/messages</code></li>
+    <li><code>PATCH /api/v1/ticket/:id/status</code> (admin; closed tickets can never be reopened)</li>
+    <li><code>PATCH /api/v1/ticket/:id/approve-refund</code> and <code>/decline</code> (admin, cancellation tickets only)</li>
+    <li><code>GET /api/v1/ticket/stats</code> (admin)</li>
+  </ul>
+
+  <h3>User management (admin)</h3>
+  <ul>
+    <li><code>PATCH /api/v1/user/:id/block</code> and <code>/unblock</code></li>
+    <li><code>DELETE /api/v1/user/:id</code> &mdash; soft delete (the account stays in the database)</li>
+    <li><code>PATCH /api/v1/user/:id/restore</code>, <code>GET /api/v1/user/deleted</code></li>
+  </ul>
+
+  <h2>Security Practices</h2>
+  <ul>
+    <li>Passwords hashed with bcrypt</li>
+    <li>JWT stored in HttpOnly + Secure cookies</li>
+    <li>Helmet for secure headers</li>
+    <li>Rate limiting on auth &amp; OTP endpoints</li>
+    <li>Joi validation on every input</li>
+    <li>Centralized error handling (<code>AppError</code> + <code>ApiResponse</code>)</li>
+    <li>Role-based access (Client / Talent / Admin)</li>
+  </ul>
+
+  <hr />
+
+  <h2>Future Improvements</h2>
+  <ul>
+    <li>Real-time chat inside orders (Socket.io)</li>
+    <li>Milestone-based payments</li>
+    <li>Verification badges (Verified / Pro / Fast Response)</li>
+    <li>Geo-search for nearby talents</li>
+    <li>Proper dispute center</li>
+    <li>Featured profiles packages</li>
+    <li>Smart in-app + email notifications</li>
+  </ul>
+
+  <hr />
+
+  <h2>Author</h2>
+  <p><strong>Abdulrahman Taha</strong><br />October 2026</p>
+
+  <hr />
+
+  <h2>License</h2>
+  <p>This project is currently private / under development.</p>
+
+</body>
+</html>

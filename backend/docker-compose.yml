@@ -1,0 +1,50 @@
+ 
+
+
+
+
+ 
+ 
+services:
+  api:
+    build:
+      context: .
+
+      dockerfile: ${DOCKERFILE:-Dockerfile.dev}
+    container_name: skillora_api
+    ports:
+      - '127.0.0.1:5000:5000'
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+      - /app/node_modules
+    restart: unless-stopped
+    networks:
+      - app-net
+
+  nginx:
+    image: nginx:alpine
+    container_name: skillora_nginx
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/conf.d:/etc/nginx/conf.d
+    depends_on:
+      - api
+    networks:
+      - app-net
+    profiles:
+      - production
+
+networks:
+  app-net:
+    driver: bridge
+
+
+    # dev
+    # docker compose up --build
+    # prod
+    # DOCKERFILE=Dockerfile.prod docker compose --profile production up -d --build
