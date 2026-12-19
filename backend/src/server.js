@@ -53,19 +53,9 @@ import {
 
 const startServer = async () => {
   try {
+    console.log('[startup] connecting to database...');
     await connectDatabase();
-
-    await connectRedis();
-     await new Promise((resolve) => setTimeout(resolve, 2000));
-
-    try {
-      const { initWorkers } = await import('./worker/index.worker.js');
-      if (typeof initWorkers === 'function') {
-        await initWorkers();
-      }
-    } catch (err) {
-      logger.error({ message: 'Failed to initialize workers during startup', error: err.message });
-    }
+    console.log('[startup] database connected');
 
     const serverAdapter = new ExpressAdapter();
     serverAdapter.setBasePath('/admin/queues');
@@ -85,13 +75,38 @@ const startServer = async () => {
 
     const server = http.createServer(app);
 
-    const { initSocketServer } = await import('./socket/socketServer.js');
-    await initSocketServer(server);
-
-    server.listen(environment.port, '0.0.0.0', () => {
-      logger.info(`  Server running at http://0.0.0.0:${environment.port}`);
-      logger.info(`  Bull Board dashboard available at http://0.0.0.0:${environment.port}/admin/queues`);
+    // Open the port FIRST: the hosting platform kills the app if no port opens
+    // within about a minute, so Redis, workers and sockets must never block this
+    await new Promise((resolve) => {
+      server.listen(environment.port, '0.0.0.0', () => {
+        console.log(`[startup] server listening on 0.0.0.0:${environment.port}`);
+        logger.info(`  Server running at http://0.0.0.0:${environment.port}`);
+        logger.info(`  Bull Board dashboard available at http://0.0.0.0:${environment.port}/admin/queues`);
+        resolve();
+      });
     });
+
+    // Everything below runs in the background and can never hold the port hostage
+    connectRedis()
+      .then(async () => {
+        console.log('[startup] redis step done, starting socket server...');
+        const { initSocketServer } = await import('./socket/socketServer.js');
+        await initSocketServer(server);
+        console.log('[startup] socket server ready');
+      })
+      .catch((err) => logger.error({ message: 'Socket server failed to start', error: err.message }));
+
+    (async () => {
+      try {
+        const { initWorkers } = await import('./worker/index.worker.js');
+        if (typeof initWorkers === 'function') {
+          await initWorkers();
+        }
+        console.log('[startup] workers ready');
+      } catch (err) {
+        logger.error({ message: 'Failed to initialize workers during startup', error: err.message });
+      }
+    })();
 
     // A timed ban ends by itself: accounts (and their hidden posts) come back without anyone logging in
     const banSweeper = setInterval(() => {
