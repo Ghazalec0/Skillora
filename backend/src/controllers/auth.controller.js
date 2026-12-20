@@ -18,6 +18,7 @@ import { passwordOtpHtml, registerOtpHtml, AppError, ApiResponse } from '../util
 import { deliverEmail } from './../queue/email.queue.js';
 import axios from 'axios';
 import crypto from 'crypto';
+import logger from '../utils/logger.util.js';
 
 // A blocked or deleted account can never start a session
 const assertAccountActive = (user) => {
@@ -254,70 +255,117 @@ export const login = AsyncHandler(async (req, res) => {
 //------ 5-face login ------------
   
 
+// ============ Helpers ============
+
+const getMockFacebookUser = (body) => ({
+  email: body.email,
+  name: body.name || 'Facebook Test User',
+  faceId: body.faceId || 'mock_facebook_id_123',
+});
+
+const getFacebookProfile = async (fbAccessToken) => {
+  const params = {
+    fields: 'id,name,email',
+    access_token: fbAccessToken,
+  };
+
+  if (environment.facebook.appSecret) {
+    params.appsecret_proof = crypto
+      .createHmac('sha256', environment.facebook.appSecret)
+      .update(fbAccessToken)
+      .digest('hex');
+  }
+
+  try {
+    const { data: payload } = await axios.get(
+      'https://graph.facebook.com/v19.0/me',
+      { params, timeout: 8000 }
+    );
+
+    if (!payload?.id) {
+      throw new AppError('Invalid Facebook token', HTTP_STATUS.UNAUTHORIZED);
+    }
+
+    if (!payload.email) {
+      throw new AppError(
+        'Email permission is required from Facebook',
+        HTTP_STATUS.BAD_REQUEST
+      );
+    }
+
+    return {
+      faceId: payload.id,
+      email: payload.email,
+      name: payload.name,
+    };
+  } catch (error) {
+    logger.error({
+      message: 'Facebook auth failed',
+      fbError: error.response?.data || error.message,
+    });
+    throw new AppError(
+      'Failed to authenticate with Facebook',
+      HTTP_STATUS.UNAUTHORIZED
+    );
+  }
+};
+
+const findOrCreateFacebookUser = async ({ email, name, faceId }) => {
+  let user = await User.findOne({ email });
+
+  if (user) {
+    assertAccountActive(user);
+    if (!user.faceId) {
+      user.faceId = faceId;
+      user.isEmailVerified = true;
+      if (!user.name && name) user.name = name;
+      await user.save({ validateBeforeSave: false });
+    }
+    return user;
+  }
+
+  user = new User({
+    name: name || 'Facebook User',
+    email,
+    faceId,
+    isEmailVerified: true,
+  });
+
+  await user.save({ validateBeforeSave: false });
+  return user;
+};
+
+// ============ Main Controller ============
+
 export const facebookLogin = AsyncHandler(async (req, res) => {
-  const ip = req.ip;
-  const userAgent = req.headers['user-agent'];
+  const { ip, headers } = req;
+  const userAgent = headers['user-agent'];
 
-  let email, name,faceId;
+  // 1. Get Facebook identity
+  let facebookUser;
 
-   if (environment.isDevelopment && req.body.bypassFacebook) {
-    email = req.body.email;
-    name = req.body.name || 'Facebook Test User';
-   faceId = req.body.faceId || 'mock_facebook_id_123';
-  } 
-   else {
+  if (environment.isDevelopment && req.body.bypassFacebook) {
+    facebookUser = getMockFacebookUser(req.body);
+  } else {
     const { accessToken: fbAccessToken } = req.body;
 
     if (!fbAccessToken) {
-      throw new AppError('Facebook access token is required', HTTP_STATUS.BAD_REQUEST);
+      throw new AppError(
+        'Facebook access token is required',
+        HTTP_STATUS.BAD_REQUEST
+      );
     }
 
-     try {
-      // With the app secret, Facebook itself checks that the token was made for OUR app (appsecret_proof)
-      const params = { fields: 'id,name,email', access_token: fbAccessToken };
-      if (environment.facebook.appSecret) {
-        params.appsecret_proof = crypto.createHmac('sha256', environment.facebook.appSecret).update(fbAccessToken).digest('hex');
-      }
-      const response = await axios.get('https://graph.facebook.com/v19.0/me', { params, timeout: 8000 });
-      
-      const payload = response.data;
-      if (!payload || !payload.id) {
-        throw new AppError('Invalid Facebook token', HTTP_STATUS.UNAUTHORIZED);
-      }
-
-     faceId = payload.id;
-      email = payload.email;
-      name = payload.name;
-
-       if (!email) {
-        throw new AppError('Email permission is required from Facebook', HTTP_STATUS.BAD_REQUEST);
-      }
-    } catch (error) {
-      throw new AppError('Failed to authenticate with Facebook', HTTP_STATUS.UNAUTHORIZED);
-    }
+    facebookUser = await getFacebookProfile(fbAccessToken);
   }
 
-   let user = await User.findOne({ email });
-  if (user) {
-    if (await sendBanIfBlocked(user, res)) return;
-    assertAccountActive(user);
-  }
-  if (!user) {
-    user = new User({
-      name: name || 'Facebook User',
-      email,
-     faceId,  
-      isEmailVerified: true,
-    });
-    await user.save({ validateBeforeSave: false });
-  } else if (!user.faceId) {
-    user.faceId = faceId;
-    user.isEmailVerified = true;
-    if (!user.name && name) user.name = name;
-    await user.save({ validateBeforeSave: false });
-  }
+  // 2. Find or create user
+  const user = await findOrCreateFacebookUser(facebookUser);
 
-   const { accessToken, refreshToken } = await generateTokens({
+  if (await sendBanIfBlocked(user, res)) return;
+
+  // 3. Generate tokens & respond
+  const { accessToken, refreshToken } = await generateTokens({
     userId: user._id.toString(),
     userRole: user.role,
     ip,
@@ -326,17 +374,15 @@ export const facebookLogin = AsyncHandler(async (req, res) => {
 
   res.cookie('refreshToken', refreshToken, COOKIE_OPTIONS);
 
-  res.status(HTTP_STATUS.OK).send(
+  return res.status(HTTP_STATUS.OK).send(
     ApiResponse('Facebook authentication successful.', {
       accessToken,
       _id: user._id.toString(),
       name: user.name,
       email: user.email,
-    }),
+    })
   );
 });
-
-
 //------ 6-forgotPassword ------------
  
 
