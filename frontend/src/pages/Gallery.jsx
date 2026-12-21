@@ -29,18 +29,21 @@ function useShownTitle(title, ar, canTranslate) {
 
 function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTranslate }) {
   const videoRef = useRef(null), stageRef = useRef(null);
-  const [playing, setPlaying] = useState(false), [muted, setMuted] = useState(true), [progress, setProgress] = useState(0), [duration, setDuration] = useState(0), [fullscreen, setFullscreen] = useState(false), [speed, setSpeed] = useState(1), [speedMenuOpen, setSpeedMenuOpen] = useState(false), [showPlayControl, setShowPlayControl] = useState(true);
+  const [playing, setPlaying] = useState(false), [muted, setMuted] = useState(true), [progress, setProgress] = useState(0), [duration, setDuration] = useState(0), [fullscreen, setFullscreen] = useState(false), [speed, setSpeed] = useState(1), [speedMenuOpen, setSpeedMenuOpen] = useState(false);
   const title = useShownTitle(ar ? r[2] : r[1], ar, canTranslate);
   useEffect(() => {
     const updateFullscreen = () => setFullscreen(document.fullscreenElement === stageRef.current);
     document.addEventListener("fullscreenchange", updateFullscreen);
     return () => document.removeEventListener("fullscreenchange", updateFullscreen);
   }, []);
+  // No play button: the video starts when the mouse comes over it and stops when the mouse leaves.
+  // Touch screens have no hover, so a tap still starts and stops it.
+  const hoverPlay = (event) => { if (event.pointerType === "mouse") videoRef.current?.play().catch(() => {}); };
+  const hoverStop = (event) => { if (event.pointerType === "mouse" && !document.fullscreenElement) videoRef.current?.pause(); };
   const togglePlayback = () => {
     const video = videoRef.current;
     if (!video) return;
-    setShowPlayControl(false);
-    if (video.paused) video.play(); else video.pause();
+    if (video.paused) video.play().catch(() => {}); else video.pause();
   };
   const toggleSound = () => {
     const video = videoRef.current;
@@ -68,16 +71,17 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
     <article className="reel gallery-reel">
       <b className="reel-title" dir="auto">{title}</b>
       <div
-        className={"reel-video-stage" + (playing ? " is-playing" : "") + (showPlayControl ? " show-play-control" : "")}
+        className={"reel-video-stage show-play-control" + (playing ? " is-playing" : "")}
         ref={stageRef}
-        onPointerEnter={() => setShowPlayControl(true)}
-        onPointerLeave={() => setShowPlayControl(false)}
+        onPointerEnter={hoverPlay}
+        onPointerLeave={hoverStop}
       >
         <video
           ref={videoRef}
           src={r[4]}
           poster={posterOf(r[4])}
           muted={muted}
+          loop
           playsInline
           preload="metadata"
           aria-label={title}
@@ -88,13 +92,6 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
           onLoadedMetadata={(event) => setDuration(event.currentTarget.duration)}
           onContextMenu={(event) => event.preventDefault()}
         />
-        <button type="button" className="reel-play" aria-label={t(playing ? "pauseVideo" : "playVideo")} onClick={togglePlayback}>
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            {playing
-              ? <path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor" />
-              : <path d="M8 5.5v13l10-6.5z" fill="currentColor" />}
-          </svg>
-        </button>
         <button type="button" className={"reel-sound" + (muted ? " muted" : "")} aria-label={t(muted ? "soundOn" : "soundOff")} aria-pressed={muted} onClick={toggleSound}>
           <Anim name="volume" size={22} active={!muted} interaction="click-toggle" strokeColor="#fff" />
           {muted && <i aria-hidden="true" />}
@@ -117,8 +114,7 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
             </div>}
           </div>
           <input type="range" min="0" max={duration || 1} step="0.1" value={duration ? Math.min(progress, duration) : 0} disabled={!duration} aria-label={t("videoProgress")} onChange={seek} />
-          <button type="button" className="reel-fullscreen" aria-label={t(fullscreen ? "exitFullscreen" : "enterFullscreen")} onClick={toggleFullscreen}>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+          <button type="button" className="reel-fullscreen" aria-label={t(fullscreen ? "exitFullscreen" : "enterFullscreen"[STRIPPED 56 bytes]"0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
               {fullscreen
                 ? <path d="M8 3v5H3m13-5v5h5M3 16h5v5m13-5h-5v5" />
                 : <path d="M3 8V3h5m8 0h5v5M3 16v5h5m8 0h5v-5" />}
