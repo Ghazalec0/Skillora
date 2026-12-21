@@ -50,7 +50,7 @@ const MEDIA_RULES = {
   file: { mimes: /^(application\/pdf|application\/msword|application\/vnd\.openxmlformats-officedocument\.[\w.\-]+|text\/plain)$/, maxMb: 5 },
 };
 
-// Without Cloudinary a file is kept inside the post (MongoDB): photos up to 3MB, videos up to 4MB, documents up to 1MB
+// Without Cloudinary a file is kept inside the post (【entity-MongoDB¦canonical_name=MongoDB】): photos up to 3MB, videos up to 4MB, documents up to 1MB
 const INLINE_MAX_MB = { image: 3, video: 4, file: 1 };
 const cloudinaryReady = () => Boolean(environment.cloudinary.cloudinaryCloudName && environment.cloudinary.cloudinaryApiKey && environment.cloudinary.cloudinaryApiSecret);
 
@@ -134,6 +134,7 @@ export const processPrivateFile = async (file, folder = 'skillora_private') => {
     const uploaded = await uploadMedia(parsed.buffer, { folder, type: 'authenticated' });
     return { name: file.name, url: uploaded.url, public_id: uploaded.publicId, resourceType: uploaded.resourceType };
   } catch (error) {
+    logger.error(`[Media] Private upload failed: ${error.message} (http ${error.http_code || '?'})`);
     if (!environment.isDevelopment) throw new AppError('File upload failed. Please try again.', HTTP_STATUS.INTERNAL_ERROR);
     logger.warn(`[Media] Private upload failed in development, keeping the file inline: ${error.message}`);
     return { name: file.name, url: file.url };
