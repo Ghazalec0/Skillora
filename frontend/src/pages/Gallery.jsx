@@ -1,4 +1,4 @@
-import { LS, posterOf } from "../utils";
+﻿import { LS, posterOf } from "../utils";
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { api } from "../api";
@@ -109,9 +109,9 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
             <Anim name="heart" size={22} strokeColor={liked ? "#ff4d67" : "#fff"} fillColor={liked ? "#ff4d67" : "transparent"} />
             <span>{fmt(r[3] + (liked ? 1 : 0))}</span>
           </button>
-          <button type="button" className={"reel-stat fav" + (fav ? " on" : "")} aria-label={ar ? "المفضلة" : "Favourite"} aria-pressed={fav} onClick={toggleFav}>
+          <button type="button" className={"reel-stat fav" + (fav ? " on" : "")} aria-label={ar ? "Ø§Ù„Ù…ÙØ¶Ù„Ø©" : "Favourite"} aria-pressed={fav} onClick={toggleFav}>
             <Anim name="star" size={22} strokeColor={fav ? "#38B2A0" : "#fff"} fillColor={fav ? "#38B2A0" : "transparent"} />
-            <span>{ar ? "المفضلة" : "Saved"}</span>
+            <span>{ar ? "Ø§Ù„Ù…ÙØ¶Ù„Ø©" : "Saved"}</span>
           </button>
           <div className="reel-stat reel-views" aria-label={`${t("views")}: ${fmt(s.views)}`}>
             <Anim name="eye" size={21} strokeColor="#fff" />
@@ -126,7 +126,19 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
             </div>}
           </div>
           <input type="range" min="0" max={duration || 1} step="0.1" value={duration ? Math.min(progress, duration) : 0} disabled={!duration} aria-label={t("videoProgress")} onChange={seek} />
-          <button type="button" className="reel-fullscreen" aria-label={t(fullscreen ? "exitFullscreen" : "enterFullscreen"[STRIPPED 44 bytes]"0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+          <button
+            type="button"
+            className="reel-fullscreen"
+            aria-label={t(fullscreen ? "exitFullscreen" : "enterFullscreen")}
+            onClick={toggleFullscreen}
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              aria-hidden="true"
+            >
               {fullscreen
                 ? <path d="M8 3v5H3m13-5v5h5M3 16h5v5m13-5h-5v5" />
                 : <path d="M3 8V3h5m8 0h5v5M3 16v5h5m8 0h5v-5" />}
