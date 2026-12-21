@@ -2,9 +2,12 @@ import AsyncHandler from 'express-async-handler';
 import { HTTP_STATUS } from '../../config/constants.js';
 import { User, Order, Service, Proposal, Ticket, TalentApplication } from '../../models/index.model.js';
 import { revokeSessions, setUserContentHidden } from '../../utils/account.util.js';
-import { commissionOf } from '../../utils/marketplace.util.js';
+import { commissionOf, recalcTrust } from '../../utils/marketplace.util.js';
 import { feOrder, feOrderStatus } from '../../utils/webSerializer.util.js';
-import { fail, findUserByEmail, sameId, send } from './web.shared.js';
+import { escapeRegex, fail, findUserByEmail, sameId, send } from './web.shared.js';
+import { deliverEmail } from '../../queue/email.queue.js';
+import { nameOf } from '../../utils/i18n.util.js';
+import { feRole } from '../../utils/webSerializer.util.js';
 import { withParties } from './web.orderEngine.js';
 
 const DAY = 24 * 60 * 60 * 1000;
@@ -88,6 +91,103 @@ export const unbanUser = AsyncHandler(async (req, res) => {
   await user.save({ validateBeforeSave: false });
   await setUserContentHidden(user._id, false);
   send(res, null, 'User unbanned');
+});
+
+
+// ====================== All users: list, role, e-mail, delete ======================
+
+const ROLE_OF = { admin: 'admin', talent: 'provider', client: 'client' };
+
+export const adminUsers = AsyncHandler(async (req, res) => {
+  const filter = { deletedAt: null };
+  if (ROLE_OF[req.query.role]) filter.role = ROLE_OF[req.query.role];
+  const q = String(req.query.q || '').trim().slice(0, 60);
+  if (q) {
+    const rx = new RegExp(escapeRegex(q), 'i');
+    filter.$or = [{ name: rx }, { email: rx }, { 'i18n.ar.name': rx }, { 'i18n.en.name': rx }];
+  }
+
+  const users = await User.find(filter)
+    .select('name i18n email role talentStatus createdAt isActive blockedAt blockedUntil blockReason deletedAt city avatar')
+    .sort({ createdAt: -1 })
+    .limit(500)
+    .exec();
+
+  const ids = users.map((user) => user._id);
+  const [services, asClient, asTalent] = await Promise.all([
+    Service.aggregate([{ $match: { owner: { $in: ids } } }, { $group: { _id: '$owner', n: { $sum: 1 } } }]),
+    Order.aggregate([{ $match: { client: { $in: ids } } }, { $group: { _id: '$client', n: { $sum: 1 } } }]),
+    Order.aggregate([{ $match: { provider: { $in: ids } } }, { $group: { _id: '$provider', n: { $sum: 1 } } }]),
+  ]);
+  const servicesBy = countBy(services), clientBy = countBy(asClient), talentBy = countBy(asTalent);
+
+  send(
+    res,
+    users.map((user) => {
+      const id = user._id.toString();
+      return {
+        email: user.email,
+        name: nameOf(user, 'en'),
+        na: nameOf(user, 'ar'),
+        role: feRole(user.role),
+        tstatus: user.role === 'provider' ? user.talentStatus || 'none' : undefined,
+        joined: user.createdAt,
+        city: user.city || '',
+        avatar: user.avatar,
+        services: servicesBy.get(id)?.n || 0,
+        orders: (clientBy.get(id)?.n || 0) + (talentBy.get(id)?.n || 0),
+        ban: user.banInfo(),
+        me: sameId(user, req.user._id),
+      };
+    })
+  );
+});
+
+// Admin / talent / client. An admin cannot change their own role, and the last admin cannot be removed.
+export const setUserRole = AsyncHandler(async (req, res) => {
+  const role = ROLE_OF[req.body.role];
+  const user = await User.findOne({ email: String(req.params.email).toLowerCase().trim(), deletedAt: null }).exec();
+  if (!user || !role) throw fail('errPerm', HTTP_STATUS.NOT_FOUND);
+  if (sameId(user, req.user._id)) throw fail('errPerm');
+  if (user.role === role) return send(res, { role: feRole(role) });
+  if (user.role === 'admin' && (await User.countDocuments({ role: 'admin', deletedAt: null, isActive: true })) < 2) throw fail('errLastAdmin', HTTP_STATUS.CONFLICT);
+
+  user.role = role;
+  if (role === 'provider') {
+    user.talentStatus = 'approved'; // made a talent by an admin: no application is needed
+    user.workType = user.workType || 'digital';
+  }
+  await user.save({ validateBeforeSave: false });
+
+  await revokeSessions(user._id); // the person logs in again and gets the new role
+  if (role === 'provider') await recalcTrust(user._id);
+  send(res, { role: feRole(role) }, 'Role changed');
+});
+
+const escapeHtml = (text) => String(text).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+export const emailUser = AsyncHandler(async (req, res) => {
+  const user = await findUserByEmail(req.params.email, 'email name');
+  if (!user) throw fail('errPerm', HTTP_STATUS.NOT_FOUND);
+  const { subject, message } = req.body;
+  const html = `<div style="font-family:Arial,sans-serif;line-height:1.7;max-width:560px;margin:auto"><p>${escapeHtml(message).replace(/\n/g, '<br>')}</p><hr style="border:none;border-top:1px solid #ddd"><p style="color:#777;font-size:12px">Skillora</p></div>`;
+  await deliverEmail({ to: user.email, subject, html });
+  send(res, null, 'Email sent');
+});
+
+// The account is removed from the website: it cannot log in, its posts are hidden and its sessions end.
+// The orders and payments of the person stay (the money history must not disappear), and the e-mail address is freed, so it can sign up again.
+export const deleteUser = AsyncHandler(async (req, res) => {
+  const user = await bannableUser(req);
+  user.softDelete({ adminId: req.user._id });
+  user.email = `deleted-${user._id}@deleted.skillora.invalid`;
+  user.googleId = undefined;
+  user.faceId = undefined;
+  await user.save({ validateBeforeSave: false });
+
+  await revokeSessions(user._id);
+  await setUserContentHidden(user._id, true);
+  send(res, null, 'User deleted');
 });
 
 // ====================== Every order (service orders and job orders) ======================

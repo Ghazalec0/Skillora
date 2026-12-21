@@ -1,4 +1,5 @@
 import { AsyncLocalStorage } from 'node:async_hooks';
+import { localizeName } from './translit.util.js';
 
 // The website sends the language of the page in the Accept-Language header ("ar" or "en").
 // Demo content (and any content that has translations) is stored in both languages in an `i18n` field:
@@ -17,7 +18,11 @@ export const curLang = () => store.getStore()?.lang || 'en';
 
 // Text of a document in a language (falls back to the original field)
 export const tr = (doc, field, lang = curLang()) => doc?.i18n?.[lang]?.[field] || doc?.[field];
-export const nameOf = (user, lang) => tr(user, 'name', lang);
+// A person's name in the language of the page: the stored translation, else the same name written in the other alphabet
+export const nameOf = (user, lang = curLang()) => {
+  const stored = user?.i18n?.[lang]?.name;
+  return stored || localizeName(user?.name, lang === 'original' ? 'en' : lang);
+};
 
 const CITIES = {
   Cairo: 'القاهرة', Giza: 'الجيزة', Alexandria: 'الإسكندرية', Mansoura: 'المنصورة', Tanta: 'طنطا', 'Nasr City': 'مدينة نصر', Maadi: 'المعادي',

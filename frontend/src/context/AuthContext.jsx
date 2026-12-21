@@ -1,4 +1,5 @@
-import { createContext, useContext, useEffect, useState } from "react";
+import { createContext, useContext, useEffect, useRef, useState } from "react";
+import { useLang } from "./LangContext";
 import { auth } from "../api/auth";
 
 const Ctx = createContext(null);
@@ -8,6 +9,9 @@ export function AuthProvider({ children }) {
   const [user, setUser] = useState(null), [loading, setLoading] = useState(true), [pending, setPending] = useState(null), [banInfo, setBanInfo] = useState(null);
   // On first load ask the backend who the current user is (the cookie is sent automatically)
   useEffect(() => { auth.me().then(setUser).catch(() => setUser(null)).finally(() => setLoading(false)); }, []);
+  // The name and the city of the person come from the server in the language of the page, so they are loaded again when the language changes
+  const { lang } = useLang(), firstLang = useRef(true);
+  useEffect(() => { if (firstLang.current) { firstLang.current = false; return; } if (user) auth.me().then(setUser).catch(() => {}); }, [lang]); // eslint-disable-line react-hooks/exhaustive-deps
   // The session ended (expired, password changed, or the account was banned): back to the signed-out state
   useEffect(() => { const out = () => setUser(null); window.addEventListener("sk:session-ended", out); return () => window.removeEventListener("sk:session-ended", out); }, []);
 

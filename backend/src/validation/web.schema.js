@@ -111,6 +111,13 @@ export const banBodySchema = Joi.object({
   days: Joi.number().integer().min(0).max(3650).default(0),
 }).unknown(false);
 
+export const roleBodySchema = Joi.object({ role: Joi.string().valid('admin', 'talent', 'client').required() }).unknown(false);
+
+export const emailBodySchema = Joi.object({
+  subject: Joi.string().trim().min(3).max(120).required().messages({ 'string.min': 'needSubject', 'string.empty': 'needSubject' }),
+  message: Joi.string().trim().min(5).max(3000).required().messages({ 'string.min': 'needMessage', 'string.empty': 'needMessage' }),
+}).unknown(false);
+
 export const profileBodySchema = Joi.object({
   name: Joi.string().trim().min(2).max(100),
   bio: Joi.string().trim().max(500).allow(''),

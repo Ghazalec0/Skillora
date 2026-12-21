@@ -52,7 +52,7 @@ describe("talent bans (demo data)", () => {
   });
   it("the admin page lists talents with numbers and a Ban button", async () => {
     await mountApp("/admin/users", { name: "Admin", email: "admin@skillora.com", role: "admin" });
-    await waitFor(() => expect(screen.getAllByText("Ban talent").length).toBeGreaterThan(0), { timeout: 3000 });
-    expect(screen.getAllByText("Service posts").length).toBeGreaterThan(0);
+    await waitFor(() => expect(screen.getAllByText("Ban").length).toBeGreaterThan(0), { timeout: 3000 });
+    expect(screen.getAllByText(/Service posts/).length).toBeGreaterThan(0);
   });
 });

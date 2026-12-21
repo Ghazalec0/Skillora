@@ -23,13 +23,15 @@ export const fileOk = (f, mb) => !!f && /^image\/(jpeg|png|webp)$/.test(f.type) 
 export const shortId = (id) => (String(id).length > 8 ? String(id).slice(-6).toUpperCase() : id);
 // Photos are resized (longest side 1280px) and saved as JPEG before they are sent: a phone photo of 5MB becomes ~200KB,
 // so publishing is fast and does not depend on a big upload (GIFs and browsers without createImageBitmap keep the original)
-export const compressImage = async (f, max = 1280, quality = 0.82) => {
+export const compressImage = async (f, max = 1280, quality = 0.82, square = false) => {
   if (!/^image\/(jpeg|png|webp)$/.test(f.type) || typeof createImageBitmap !== "function") return readFile(f);
   try {
     const bmp = await createImageBitmap(f, { imageOrientation: "from-image" });
-    const k = Math.min(1, max / Math.max(bmp.width, bmp.height)), c = document.createElement("canvas");
-    c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
-    const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(bmp, 0, 0, c.width, c.height);
+    // square = true: the middle square of the photo (a profile picture is round, so a tall or wide photo must not be squeezed)
+    const side = Math.min(bmp.width, bmp.height), sx = square ? (bmp.width - side) / 2 : 0, sy = square ? (bmp.height - side) / 2 : 0, sw = square ? side : bmp.width, sh = square ? side : bmp.height;
+    const k = Math.min(1, max / Math.max(sw, sh)), c = document.createElement("canvas");
+    c.width = Math.round(sw * k); c.height = Math.round(sh * k);
+    const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(bmp, sx, sy, sw, sh, 0, 0, c.width, c.height);
     const out = c.toDataURL("image/jpeg", quality);
     return out && out.length < f.size * 1.4 ? out : readFile(f);
   } catch { return readFile(f); }

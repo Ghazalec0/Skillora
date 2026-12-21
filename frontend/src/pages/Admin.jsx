@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { api } from "../api";
 import { CATS } from "../mock/data";
 import { useLang } from "../context/LangContext";
+import { useConfirm } from "../context/ConfirmContext";
 import { useToast } from "../context/ToastContext";
 import { Badge, Tabs, stKind } from "../components/Ui";
 import { usePaged } from "../components/Pager";
@@ -97,52 +98,67 @@ export function AdminTalents() {
   );
 }
 
-// Talents with their numbers, plus Ban / Unban. DEMO DATA: the ban itself is stored by the backend later (api.banUser / api.unbanUser).
-// While a talent is banned: the account cannot log in (the login page shows the reason and the duration), and their service posts are hidden
-// from clients and visitors. The admin still sees them, marked "Hidden by ban". When a timed ban ends, everything opens again by itself.
+// Every user of the website, with the actions of the admin: make admin / talent / client, send an e-mail, ban (timed or permanent) and delete.
+// A banned user cannot log in (the login page shows the reason and the duration) and their posts are hidden; when a timed ban ends everything opens again by itself.
+// Deleting removes the account from the website (login, posts, sessions); the orders and payments stay for the money history, and the e-mail can sign up again.
 const DAYS = [1, 3, 7, 14, 30, 90];
+const ROLE_KEY = { admin: "auAdmin", talent: "auTalent", client: "auClient" };
 export function AdminUsers() {
-  const { t, ar, fmt, money } = useLang(), toast = useToast(), [list, setList] = useState(null), [f, setF] = useState("all"), [open, setOpen] = useState(null);
-  const [reason, setReason] = useState(""), [dur, setDur] = useState("0"), [err, setErr] = useState("");
-  const load = () => api.adminTalents().then(setList); useEffect(() => { load(); }, []);
-  const rows = (list || []).filter((x) => f === "all" || (f === "banned" ? !!x.ban : !x.ban)), { items, pager } = usePaged(rows, 7, f);
+  const { t, ar, fmt } = useLang(), toast = useToast(), confirm = useConfirm(), [list, setList] = useState(null), [f, setF] = useState("all"), [q, setQ] = useState(""), [open, setOpen] = useState(null);
+  const [mode, setMode] = useState("ban"), [reason, setReason] = useState(""), [dur, setDur] = useState("0"), [subject, setSubject] = useState(""), [body, setBody] = useState(""), [err, setErr] = useState(""), [busy, setBusy] = useState(false);
+  const load = () => api.adminUsers().then(setList); useEffect(() => { load(); }, []);
+  const needle = q.trim().toLowerCase();
+  const rows = (list || []).filter((x) => (f === "all" || (f === "banned" ? !!x.ban : x.role === f)) && (!needle || `${x.name} ${x.na || ""} ${x.email}`.toLowerCase().includes(needle))), { items, pager } = usePaged(rows, 8, f + needle);
   if (!list) return <p className="mute">{t("loading")}</p>;
-  const reset = () => { setOpen(null); setReason(""); setDur("0"); setErr(""); };
-  const ban = async (x) => {
-    if (reason.trim().length < 5) return setErr("needReason");
-    try { await api.banUser(x.email, { reason: reason.trim(), days: +dur }); toast(t("banDone")); reset(); load(); } catch (e) { setErr(e.message); }
-  };
-  const unban = async (x) => { await api.unbanUser(x.email); toast(t("unbanDone")); load(); };
-  const nums = (x) => [["stServices", fmt(x.services)], ["stOrders", fmt(x.orders)], ["stDone", fmt(x.completed)], ["stProps", fmt(x.proposals)], ["stRating", x.reviews ? `${fmt(x.rating)} (${fmt(x.reviews)})` : "-"], ["stTrust", x.trust ? fmt(x.trust) : "-"], ["stEarned", money(x.earned)]];
+  const reset = () => { setOpen(null); setReason(""); setDur("0"); setSubject(""); setBody(""); setErr(""); };
+  const run = async (fn, done) => { setBusy(true); setErr(""); try { await fn(); toast(t(done)); reset(); await load(); } catch (e) { setErr(e.message); } finally { setBusy(false); } };
+  const toggle = (x, m) => (open === x.email && mode === m ? reset() : (reset(), setOpen(x.email), setMode(m)));
+  const setRole = (x, role) => run(() => api.setUserRole(x.email, role), "auRoleDone");
+  const remove = async (x) => { if (await confirm(t("auDelText"), { tone: "danger", title: t("auDelTitle"), ok: t("auDelete") })) run(() => api.deleteUser(x.email), "auDeleted"); };
+  const count = (role) => (list || []).filter((x) => (role === "banned" ? !!x.ban : role === "all" || x.role === role)).length;
   return (
     <>
       <h1 style={{ marginBottom: 6 }}>{t("nUsers")}</h1>
-      <p className="mute" style={{ margin: "0 0 14px" }}>{t("banDemoNote")}</p>
-      <Tabs value={f} onChange={setF} items={[["all", t("all")], ["active", t("stActive")], ["banned", t("stBanned")]]} />
+      <p className="mute" style={{ margin: "0 0 14px" }}>{t("auNote")}</p>
+      <div className="fld" style={{ maxWidth: 420 }}><input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t("auSearch")} aria-label={t("auSearch")} /></div>
+      <Tabs value={f} onChange={setF} items={[["all", `${t("all")} (${fmt(count("all"))})`], ["admin", `${t("auAdmin")} (${fmt(count("admin"))})`], ["talent", `${t("auTalent")} (${fmt(count("talent"))})`], ["client", `${t("auClient")} (${fmt(count("client"))})`], ["banned", `${t("stBanned")} (${fmt(count("banned"))})`]]} />
       {!items.length && <p className="mute">{t("none")}</p>}
       {items.map((x) => (
         <article className={"ord" + (x.ban ? " banned" : "")} key={x.email}>
           <div className="row sp">
-            <div><h3 style={{ margin: 0 }}>{ar && x.na ? x.na : x.name}</h3><span className="mute" style={{ fontSize: ".85rem" }}>{x.email}</span></div>
+            <div><h3 style={{ margin: 0 }}>{ar ? x.na || x.name : x.name}{x.me && <small className="mute"> ({t("auYou")})</small>}</h3><span className="mute" style={{ fontSize: ".85rem" }}>{x.email}</span></div>
             <div className="row">
-              <Badge kind={x.ban ? "bad" : "ok"}>{x.ban ? (x.ban.permanent ? t("banPermBadge") : t("stBanned")) : t("stActive")}</Badge>
-              {x.ban ? <button className="btn g" onClick={() => unban(x)}>{t("unbanBtn")}</button>
-                : <button className="btn g" onClick={() => (open === x.email ? reset() : (reset(), setOpen(x.email)))}>{open === x.email ? t("cancelBtn") : t("banBtn")}</button>}
+              <Badge kind={x.role === "admin" ? "warn" : x.role === "talent" ? "ok" : ""}>{t(ROLE_KEY[x.role])}</Badge>
+              {x.ban && <Badge kind="bad">{x.ban.permanent ? t("banPermBadge") : t("stBanned")}</Badge>}
             </div>
           </div>
-          <dl className="nums">{nums(x).map(([k, v]) => <div key={k}><dt>{t(k)}</dt><dd>{v}</dd></div>)}</dl>
+          <p className="mute" style={{ margin: "6px 0 0", fontSize: ".85rem" }}>{t("auJoined")}: {fdate(x.joined, ar)} · {t("stServices")}: {fmt(x.services)} · {t("stOrders")}: {fmt(x.orders)}{x.city ? ` · ${x.city}` : ""}</p>
           {x.ban && <div className="notice ban">
             <p style={{ margin: "0 0 4px" }}><b>{t("banReasonL")}:</b> <span dir="auto">{x.ban.reason}</span></p>
-            <p style={{ margin: "0 0 4px" }}><b>{t("banSince")}:</b> {fdate(x.ban.at, ar)} · {x.ban.permanent ? t("banPermanent") : `${t("banUntil")}: ${fdate(x.ban.until, ar)} (${t("banLeft").replace("{n}", fmt(Math.max(1, Math.ceil((x.ban.until - Date.now()) / 864e5))))})`}</p>
-            <p className="mute" style={{ margin: 0, fontSize: ".85rem" }}>{t("banHiddenN").replace("{n}", fmt(x.services))}</p>
+            <p style={{ margin: 0 }}><b>{t("banSince")}:</b> {fdate(x.ban.at, ar)} · {x.ban.permanent ? t("banPermanent") : `${t("banUntil")}: ${fdate(x.ban.until, ar)} (${t("banLeft").replace("{n}", fmt(Math.max(1, Math.ceil((x.ban.until - Date.now()) / 864e5))))})`}</p>
           </div>}
-          {open === x.email && !x.ban && <div style={{ marginTop: 12 }}>
+          <div className="uact">
+            {!x.me && x.role !== "admin" && <button className="btn g sm" disabled={busy} onClick={() => setRole(x, "admin")}>{t("auMkAdmin")}</button>}
+            {!x.me && x.role !== "talent" && <button className="btn g sm" disabled={busy} onClick={() => setRole(x, "talent")}>{t("auMkTalent")}</button>}
+            {!x.me && x.role !== "client" && <button className="btn g sm" disabled={busy} onClick={() => setRole(x, "client")}>{t("auMkClient")}</button>}
+            <button className="btn g sm" onClick={() => toggle(x, "mail")}>{open === x.email && mode === "mail" ? t("cancelBtn") : t("auMail")}</button>
+            {!x.me && x.role !== "admin" && (x.ban ? <button className="btn g sm" disabled={busy} onClick={() => run(() => api.unbanUser(x.email), "unbanDone")}>{t("unbanBtn")}</button> : <button className="btn g sm" onClick={() => toggle(x, "ban")}>{open === x.email && mode === "ban" ? t("cancelBtn") : t("auBan")}</button>)}
+            {!x.me && x.role !== "admin" && <button className="btn g sm danger" disabled={busy} onClick={() => remove(x)}>{t("auDelete")}</button>}
+          </div>
+          {open === x.email && mode === "mail" && <div style={{ marginTop: 12 }}>
+            <div className="fld"><label>{t("auSubject")}</label><input value={subject} onChange={(e) => setSubject(e.target.value)} maxLength={120} /></div>
+            <div className="fld"><label>{t("auMessage")}</label><textarea value={body} onChange={(e) => setBody(e.target.value)} maxLength={3000} /></div>
+            <p className="err" role="alert">{err && t(err)}</p>
+            <button className="btn" disabled={busy} onClick={() => run(() => api.emailUser(x.email, { subject: subject.trim(), message: body.trim() }), "auSent")}>{t("auSend")}</button>
+          </div>}
+          {open === x.email && mode === "ban" && !x.ban && <div style={{ marginTop: 12 }}>
             <div className="fld"><label>{t("banReasonL")}</label><textarea value={reason} onChange={(e) => setReason(e.target.value)} maxLength={300} /></div>
             <div className="fld"><label>{t("banDuration")}</label><Select value={dur} onChange={setDur} label={t("banDuration")} options={[["0", t("banPerm")], ...DAYS.map((d) => [String(d), t("banDays").replace("{n}", fmt(d))])]} /></div>
             <p className="mute" style={{ fontSize: ".85rem" }}>{t("banEffect")}</p>
             <p className="err" role="alert">{err && t(err)}</p>
-            <button className="btn" onClick={() => ban(x)}>{t("banConfirm")}</button>
+            <button className="btn" disabled={busy} onClick={() => (reason.trim().length < 5 ? setErr("needReason") : run(() => api.banUser(x.email, { reason: reason.trim(), days: +dur }), "banDone"))}>{t("banConfirm")}</button>
           </div>}
+          {err && open !== x.email && <p className="err" role="alert">{t(err)}</p>}
         </article>))}
       {pager}
     </>

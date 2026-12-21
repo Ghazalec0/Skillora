@@ -1,5 +1,5 @@
 import { web } from "./http";
-import { USE_MOCK, getCur, setTalentStatus, findUser, banOf, isBanned, setBan, clearBan, bannedCount, allUsers } from "./auth";
+import { USE_MOCK, getCur, setTalentStatus, findUser, banOf, isBanned, setBan, clearBan, bannedCount, allUsers, setUserRoleLocal, removeUserLocal } from "./auth";
 import { tracked } from "./bus";
 import { S, REELS } from "../mock/data";
 import { HOLD_DAYS, MIN_DEPOSIT, commissionOf, readFile } from "../utils";
@@ -242,6 +242,11 @@ const mock = {
   },
   banUser: (email, d) => { if (!isAdmin()) return fail("errPerm"); if (findUser(email)?.role === "admin") return fail("errPerm"); if (!d.reason || d.reason.trim().length < 5) return fail("needReason"); setBan(email, d.reason.trim(), +d.days || 0); return wait(); }, // days: 0 = permanent
   unbanUser: (email) => { if (!isAdmin()) return fail("errPerm"); clearBan(email); return wait(); },
+  // all users: role change, e-mail, delete (demo data)
+  adminUsers: () => wait(allUsers().map((u) => ({ email: u.email, name: u.name, na: u.name, role: u.role, tstatus: u.tstatus, joined: Date.now() - 20 * D, city: u.city || "", avatar: u.avatar, services: S.filter((s) => s.by === u.email).length, orders: 0, ban: banOf(u.email), me: u.email === getCur()?.email }))),
+  setUserRole: (email, role) => { if (!isAdmin() || email === getCur()?.email) return fail("errPerm"); setUserRoleLocal(email, role); return wait({ role }); },
+  emailUser: (email, d) => { if (!isAdmin()) return fail("errPerm"); if (!d.subject || d.subject.trim().length < 3) return fail("needSubject"); if (!d.message || d.message.trim().length < 5) return fail("needMessage"); return wait(); },
+  deleteUser: (email) => { if (!isAdmin() || findUser(email)?.role === "admin") return fail("errPerm"); removeUserLocal(email); return wait(); },
   stats: (r) => {
     const all = [...orders, ...hist], now = Date.now(), day0 = new Date().setHours(0, 0, 0, 0);
     const days = { today: 1, week: 7, month: 30, year: 365, all: 1e5 }[r], from = r === "today" ? day0 : now - days * D, span = now - from;
@@ -299,7 +304,7 @@ const real = {
     return web.post("/talent-applications", { ...rest, selfie: await fileData(files.selfie), extra: await Promise.all((files.extra || []).map(fileData)) });
   },
   reviewApplication: (id, status, reason) => web.patch(`/admin/talent-applications/${id}`, { status, reason }),
-  adminTalents: () => get("/admin/talents"), banUser: (email, d) => web.post(`/admin/users/${encodeURIComponent(email)}/ban`, d), unbanUser: (email) => web.delete(`/admin/users/${encodeURIComponent(email)}/ban`),
+  adminTalents: () => get("/admin/talents"), adminUsers: () => get("/admin/users"), setUserRole: (email, role) => web.patch(`/admin/users/${encodeURIComponent(email)}/role`, { role }), emailUser: (email, d) => web.post(`/admin/users/${encodeURIComponent(email)}/email`, d), deleteUser: (email) => web.delete(`/admin/users/${encodeURIComponent(email)}`), banUser: (email, d) => web.post(`/admin/users/${encodeURIComponent(email)}/ban`, d), unbanUser: (email) => web.delete(`/admin/users/${encodeURIComponent(email)}/ban`),
   allOrders: () => get("/admin/orders"), stats: (r) => get("/admin/stats", { range: r }), matchTalents: (text) => web.post("/match", { text }).then(un),
 };
 export const api = tracked(USE_MOCK ? mock : real);

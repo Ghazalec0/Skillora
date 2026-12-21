@@ -38,6 +38,8 @@ export const clearBan = (email) => { delete bans[email]; saveBans(); };
 export const allUsers = () => users.map(pub);
 let cur = null; // current user (mock session)
 export const getCur = () => cur;
+export const setUserRoleLocal = (email, role) => { const u = users.find((x) => x.email === email); if (u) { u.role = role; if (role === "talent") u.tstatus = "approved"; save(); } };
+export const removeUserLocal = (email) => { users = users.filter((x) => x.email !== email); save(); };
 export const setTalentStatus = (email, st) => { const u = users.find((x) => x.email === email); if (u) { u.tstatus = st; save(); } };
 const save = () => LS.set("sk_users2", users);
 const pub = (u) => ({ name: u.name, email: u.email, role: u.role, bio: u.bio, city: u.city, area: u.area, workType: u.workType, avatar: u.avatar, tstatus: u.role === "talent" ? u.tstatus || "none" : undefined });

@@ -31,7 +31,7 @@ export default function Profile() {
   if (!d) return <p className="mute">{t("loading")}</p>;
   const u = me ? { ...d.user, ...user } : d.user, g = GOVS.find((x) => x[0] === u.city), a = (AREAS[u.city] || []).find((x) => x[0] === u.area), nm = ar && u.na ? u.na : u.name;
   const talent = u.role === "talent", admin = u.role === "admin"; // the admin profile is simple: posts and settings (photo, password, language, mode)
-  const savePhoto = async (e) => { const f = e.target.files[0]; if (!f) return; if (!fileOk(f, 10)) return setErr("errImg"); setErr(""); await saveProfile({ avatar: await compressImage(f, 512) }); toast(t("saved")); };
+  const savePhoto = async (e) => { const f = e.target.files[0]; if (!f) return; if (!fileOk(f, 10)) return setErr("errImg"); setErr(""); await saveProfile({ avatar: await compressImage(f, 512, 0.85, true) }); toast(t("saved")); };
   const saveInfo = async (e) => { e.preventDefault(); const f = e.target; await saveProfile({ name: f.pname.value.trim() || user.name, bio: f.bio.value, city: gov, area: AREAS[gov] ? area : "" }); toast(t("saved")); load(); };
   const savePw = async (e) => {
     e.preventDefault(); const f = e.target, n = f.nw.value;

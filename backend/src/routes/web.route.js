@@ -112,5 +112,9 @@ router.get('/admin/orders', authorize('admin'), admin.allOrders);
 router.get('/admin/stats', authorize('admin'), admin.stats);
 router.post('/admin/users/:email/ban', authorize('admin'), validate(schema.banBodySchema), admin.banUser);
 router.delete('/admin/users/:email/ban', authorize('admin'), admin.unbanUser);
+router.get('/admin/users', authorize('admin'), admin.adminUsers);
+router.patch('/admin/users/:email/role', authorize('admin'), validate(schema.roleBodySchema), admin.setUserRole);
+router.post('/admin/users/:email/email', authorize('admin'), validate(schema.emailBodySchema), admin.emailUser);
+router.delete('/admin/users/:email', authorize('admin'), admin.deleteUser);
 
 export default router;
