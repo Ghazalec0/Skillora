@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useLang } from "../context/LangContext";
 import Anim from "./Anim";
 
-export const PER = 7; // items per page
+export const PER = 8; // items per page
 // usePaged(list) gives the items of the current page and the page buttons. The page goes back to 1 when resetKey changes (filters).
 export function usePaged(list, per = PER, resetKey = "") {
   const [page, setPage] = useState(1);

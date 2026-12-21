@@ -20,7 +20,7 @@ export default function Explore() {
   const set = (k, v) => { const n = new URLSearchParams(p); v ? n.set(k, v) : n.delete(k); setP(n, { replace: true }); };
   const SORTS = { views: (a, b) => b.views - a.views, trust: (a, b) => b.trust - a.trust, cheap: (a, b) => a.price - b.price };
   const sorted = list && SORTS[sort] ? [...list].sort(SORTS[sort]) : list;
-  const { items, pager } = usePaged(sorted || [], 7, q + category + maxPrice + minTrust + sort);
+  const { items, pager } = usePaged(sorted || [], 8, q + category + maxPrice + minTrust + sort);
   return (
     <>
       <div className="flt">
