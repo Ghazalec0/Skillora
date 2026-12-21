@@ -27,6 +27,7 @@ import Loader from "./components/Loader";
 import Footer from "./components/Footer";
 import { Dashboard, AdminOrders, AdminTalents, AdminUsers } from "./pages/Admin";
 import { Login, Register, Verify, Forgot } from "./pages/Auth";
+import { Terms, Privacy } from "./pages/Legal";
 
 // Protected: logged-in users only, optionally limited to some roles. This is for the user experience only; the backend enforces the real rules.
 function Protected({ children, roles }) {
@@ -88,6 +89,8 @@ export default function App() {
           <Route path="/register" element={<Guest><AuthStage><Register /></AuthStage></Guest>} />
           <Route path="/verify" element={<AuthStage><Verify /></AuthStage>} />
           <Route path="/forgot" element={<Guest><AuthStage><Forgot /></AuthStage></Guest>} />
+          <Route path="/terms" element={<Terms />} />
+          <Route path="/privacy" element={<Privacy />} />
           <Route path="/order/new/:id" element={P(<Brief />, ["client"])} />
           <Route path="/orders" element={P(<Orders />, ["client"])} />
           <Route path="/orders/:id" element={P(<OrderDetail />, ["client", "talent"])} />

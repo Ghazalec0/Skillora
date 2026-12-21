@@ -637,7 +637,7 @@ html{scrollbar-width:thin;scrollbar-color:var(--pri) transparent}
 /* Select list lives in <body> now */
 .sel-menu{position:fixed!important;inset-inline:auto;z-index:1000!important;overflow:auto}
 .stage{padding-top:calc(var(--hh) + 24px);min-height:100vh}
-.g-badge{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);flex:none}
+.g-badge{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);flex:none}
 
 /* ---- Loading screen: logo + "illora", ring of dots (small -> big) filling purple -> green ---- */
 .boot-brand{display:flex;align-items:center;gap:6px}
@@ -778,6 +778,10 @@ html{scrollbar-width:thin;scrollbar-color:var(--pri) transparent}
 
 /* ===== Login / register pages: no header, one split card (brand on one side, form on the other) ===== */
 .stage.auth-stage{min-height:100vh;padding:32px 16px;display:grid;place-items:center;position:relative}
+@media (min-width:861px){
+  .stage.auth-stage{padding-top:92px}
+  .auth-tools{top:24px;inset-inline-end:max(18px,calc((100vw - 1020px)/2));margin-bottom:24px}
+}
 .auth-tools{position:absolute;top:18px;inset-inline-end:18px;display:flex;gap:10px;z-index:3}
 .auth-chip{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:999px;cursor:pointer;font-weight:600;font-size:.88rem;color:var(--pri);background:color-mix(in srgb,var(--sf) 60%,transparent);border:1px solid color-mix(in srgb,var(--pri) 45%,var(--line));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .auth-chip.sq{width:38px;padding:0;justify-content:center}
