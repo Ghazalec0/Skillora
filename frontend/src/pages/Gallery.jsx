@@ -114,7 +114,7 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
             </div>}
           </div>
           <input type="range" min="0" max={duration || 1} step="0.1" value={duration ? Math.min(progress, duration) : 0} disabled={!duration} aria-label={t("videoProgress")} onChange={seek} />
-          <button type="button" className="reel-fullscreen" aria-label={t(fullscreen ? "exitFullscreen" : "enterFullscreen"[STRIPPED 56 bytes]"0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+          <button type="button" className="reel-fullscreen" aria-label={t(fullscreen ? "exitFullscreen" : "enterFullscreen")} onClick={toggleFullscreen}> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
               {fullscreen
                 ? <path d="M8 3v5H3m13-5v5h5M3 16h5v5m13-5h-5v5" />
                 : <path d="M3 8V3h5m8 0h5v5M3 16v5h5m8 0h5v-5" />}
