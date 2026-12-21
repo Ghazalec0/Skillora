@@ -874,3 +874,4 @@ html{scrollbar-width:thin;scrollbar-color:var(--pri) transparent}
 .uact{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.btn.sm{padding:6px 12px;font-size:.85rem}.btn.g.danger{color:var(--bad);border-color:var(--bad)}.btn.g.danger:hover{background:color-mix(in srgb,var(--bad) 12%,transparent)}
 /* check design */
 .chk input[type="checkbox"]{accent-color:var(--pri);width:18px;height:18px;cursor:pointer;flex:none}
+.reel-stat.fav.on{color:#38B2A0}
