@@ -52,5 +52,11 @@ export const PAYOUT = [{ k: "mWallet", pct: 0.01, fixed: 0 }, { k: "mInstapay", 
 export const payoutFee = (m, amount) => Math.round(amount * m.pct + m.fixed);
 export const SUPPORT_WHATSAPP = import.meta.env.VITE_SUPPORT_WHATSAPP || "201000000000";
 export const isArabic = (s) => /[\u0600-\u06FF]/.test(s || "");
-// The picture shown before a video plays: the same file name with .jpg (the seed ships one for every video)
-export const posterOf = (url) => (url ? url.replace(/\.mp4(\?.*)?$/i, ".jpg") : undefined);
+// The picture shown before a video plays: a cover link stored after #poster= in the video url,
+// otherwise the same file name with .jpg (the seed ships one for every local video)
+export const posterOf = (url) => {
+  if (!url) return undefined;
+  const i = url.indexOf("#poster=");
+  if (i > -1) return decodeURIComponent(url.slice(i + 8));
+  return url.replace(/\.mp4(\?.*)?$/i, ".jpg");
+};
