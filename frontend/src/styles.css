@@ -892,3 +892,6 @@ html{scrollbar-width:thin;scrollbar-color:var(--pri) transparent}
 /* Search suggestions above the cards */
 .sbx{z-index:1000}
 .sug{z-index:1000}
+
+.sbx{z-index:1500}
+.sug{z-index:1500}
