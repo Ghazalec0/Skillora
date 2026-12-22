@@ -895,3 +895,6 @@ html{scrollbar-width:thin;scrollbar-color:var(--pri) transparent}
 
 .sbx{z-index:1500}
 .sug{z-index:1500}
+
+/* Search list lives in body now, like the dropdown */
+.sug{position:fixed!important;inset-inline:auto;z-index:1500!important}
