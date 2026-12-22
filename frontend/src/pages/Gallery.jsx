@@ -1,4 +1,4 @@
-﻿import { LS, posterOf, audioOf } from "../utils";
+﻿import { LS, posterOf } from "../utils";
 import { useEffect, useRef, useState } from "react";
 import { usePaged } from "../components/Pager";
 import { Link, useLocation, useNavigate } from "react-router-dom";
@@ -97,10 +97,6 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
           onLoadedMetadata={(event) => setDuration(event.currentTarget.duration)}
           onContextMenu={(event) => event.preventDefault()}
         />
-        <button type="button" className={"reel-sound" + (muted ? " muted" : "")} aria-label={t(muted ? "soundOn" : "soundOff")} aria-pressed={muted} onClick={toggleSound}>
-          <Anim name="volume" size={22} active={!muted} interaction="click-toggle" strokeColor="#fff" />
-          {muted && <i aria-hidden="true" />}
-        </button>
         <div className="reel-social">
           <button type="button" className={"reel-stat like" + (liked ? " on" : "")} aria-label={`${t("like")}: ${fmt(r[3] + (liked ? 1 : 0))}`} aria-pressed={liked} disabled={likeDisabled} onClick={() => onLike(s.id)}>
                         {liked ? <span style={{ color: "#ff4d67", fontSize: 24, lineHeight: 1 }}>♥</span> : <Anim name="heart" size={22} strokeColor="#fff" fillColor="transparent" />}
@@ -184,4 +180,5 @@ export function Reels({ services }) {
     {pager}
   </>);
 }
+
 
