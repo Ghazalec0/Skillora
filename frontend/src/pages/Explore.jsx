@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { api } from "../api";
 import { CATS } from "../mock/data";
@@ -26,7 +26,10 @@ export default function Explore() {
   const sorted = !list ? list
     : sort === "fav" ? list.filter((s) => favIds.includes(String(s.id)))
     : SORTS[sort] ? [...list].sort(SORTS[sort]) : list;
-  const { items, pager } = usePaged(sorted || [], 8, q + category + maxPrice + minTrust + sort);
+  const [per, setPer] = useState(() => window.innerWidth <= 640 ? 4 : window.innerWidth <= 1024 ? 6 : 8);
+  useEffect(() => { const onR = () => setPer(window.innerWidth <= 640 ? 4 : window.innerWidth <= 1024 ? 6 : 8); window.addEventListener("resize", onR); return () => window.removeEventListener("resize", onR); }, []);
+  const cardList = (sorted || []).filter((s) => !(s.media || []).some((m) => m.kind === "video"));
+  const { items, pager } = usePaged(cardList, per, q + category + maxPrice + minTrust + sort);
   return (
     <>
       <div className="flt">
@@ -40,9 +43,9 @@ export default function Explore() {
           <button type="button" className={view === "grid" ? "on" : ""} aria-pressed={view === "grid"} onClick={() => set("view", "")}>{t("viewGrid")}</button>
           <button type="button" className={view === "videos" ? "on" : ""} aria-pressed={view === "videos"} onClick={() => set("view", "videos")}><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" style={{ marginInlineEnd: 6, verticalAlign: "-2px" }}><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" /></svg>{t("viewVideos")}</button>
         </div>
-        <Select value={sort} onChange={(v) => set("sort", v)} label={t("sortBy")} options={[["", t("sortDefault")], ["fav", ar ? "المفضلة" : "Favourites"], ["views", t("sortViews")], ["trust", t("sortTrust")], ["cheap", t("sortCheap")]]} />
+        <Select value={sort} onChange={(v) => set("sort", v)} label={t("sortBy")} options={[["", t("sortDefault")], ["fav", ar ? "Ø§Ù„Ù…ÙØ¶Ù„Ø©" : "Favourites"], ["views", t("sortViews")], ["trust", t("sortTrust")], ["cheap", t("sortCheap")]]} />
       </div>
-      {list && (sorted.length ? (view === "videos" ? <Reels services={sorted} /> : <div className="grid">{items.map((s) => <ServiceCard key={s.id} s={s} />)}</div>) : <p className="mute">{sort === "fav" ? (ar ? "لسه معملتش مفضلة، دوس على القلب في أي فيديو وهيظهر هنا." : "No favourites yet. Tap the heart on any video and it will show here.") : t("none")}</p>)}
+      {list && (sorted.length ? (view === "videos" ? <Reels services={sorted} /> : <div className="grid">{items.map((s) => <ServiceCard key={s.id} s={s} />)}</div>) : <p className="mute">{sort === "fav" ? (ar ? "Ù„Ø³Ù‡ Ù…Ø¹Ù…Ù„ØªØ´ Ù…ÙØ¶Ù„Ø©ØŒ Ø¯ÙˆØ³ Ø¹Ù„Ù‰ Ø§Ù„Ù‚Ù„Ø¨ ÙÙŠ Ø£ÙŠ ÙÙŠØ¯ÙŠÙˆ ÙˆÙ‡ÙŠØ¸Ù‡Ø± Ù‡Ù†Ø§." : "No favourites yet. Tap the heart on any video and it will show here.") : t("none")}</p>)}
       {view === "grid" && pager}
     </>
   );
