@@ -8,6 +8,7 @@ import { useToast } from "../context/ToastContext";
 import { useConfirm } from "../context/ConfirmContext";
 import { Badge, Tabs, stKind } from "../components/Ui";
 import MediaPicker from "../components/MediaPicker";
+import CatIcon from "../components/CatIcon";
 import { MediaPreview } from "../components/Media";
 import Select from "../components/Select";
 import { usePaged } from "../components/Pager";
@@ -26,7 +27,7 @@ export function JobBoard() {
       <Tabs value={status} onChange={setStatus} items={[["all", t("allSkills")], ["open", t("jstat").open], ["in_progress", t("jstat").in_progress], ...(mine || user?.role === "admin" ? [["disputed", t("jstat").disputed]] : []), ["completed", t("jstat").completed]]} />
       <div className="flt2">
         <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={t("search")} />
-        <Select value={cat} onChange={setCat} options={[["", t("skillType")], ...CATS.map((c) => [c[0], `${c[1]} ${ar ? c[3] : c[2]}`])]} label={t("skillType")} />
+        <Select value={cat} onChange={setCat} options={[["", t("skillType")], ...CATS.map((c) => [c[0], ar ? c[3] : c[2], <CatIcon cat={c[0]} size={22} />])]} label={t("skillType")} />
       </div>
       {list && (list.length ? items.map((j) => (
         <Link to={`/jobs/${j.id}`} className="bx job" key={j.id}>
@@ -56,7 +57,7 @@ export function PostJob() {
     <form className="bx" style={{ maxWidth: 680, margin: "0 auto" }} onSubmit={submit} noValidate>
       <h1>{id ? t("editJobT") : t("postJobT")}</h1>
       <div className="fld"><label>{t("jobTitle")}</label><input value={f.title} onChange={set("title")} maxLength={90} /></div>
-      <div className="fld"><label>{t("jobCat")}</label><Select value={f.cat} onChange={(v) => setF({ ...f, cat: v })} options={CATS.map((c) => [c[0], `${c[1]} ${ar ? c[3] : c[2]}`])} /></div>
+      <div className="fld"><label>{t("jobCat")}</label><Select value={f.cat} onChange={(v) => setF({ ...f, cat: v })} options={CATS.map((c) => [c[0], ar ? c[3] : c[2], <CatIcon cat={c[0]} size={22} />])} /></div>
       <div className="fld"><label>{t("jobDesc")}</label><textarea value={f.desc} onChange={set("desc")} maxLength={1500} style={{ minHeight: 130 }} /></div>
       <MediaPicker value={media} onChange={setMedia} />
       <div className="row"><div className="fld" style={{ flex: 1 }}><label>{t("budgetMin")} ({t("egp")})</label><input type="number" step="100" min="1" value={f.min} onChange={set("min")} /></div>

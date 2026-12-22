@@ -6,6 +6,7 @@ import { CATS } from "../mock/data";
 import { useLang } from "../context/LangContext";
 import Art from "./Art";
 import Anim from "./Anim";
+import CatIcon from "./CatIcon";
 
 // A search field with suggestions: matching categories (icon) and services (photo, or icon when there is no photo).
 // The list is drawn in <body> (fixed position), like the Select dropdown, so cards can never cover it.
@@ -39,7 +40,7 @@ export default function SearchBox({ value, onChange, onSubmit, placeholder, btn,
       </form>
       {open && pos && (cats.length > 0 || sug.length > 0) && createPortal(
         <ul ref={menu} className="sug" style={{ left: pos.left, width: pos.width, top: pos.top }}>
-          {cats.map((c) => <li key={c[0]}><button type="button" onClick={() => go(`/explore?category=${c[0]}`)}><span className="sug-ic">{c[1]}</span><span>{ar ? c[3] : c[2]}</span></button></li>)}
+          {cats.map((c) => <li key={c[0]}><button type="button" onClick={() => go(`/explore?category=${c[0]}`)}><span className="sug-ic"><CatIcon cat={c[0]} size={22} loop={false} hover /></span><span>{ar ? c[3] : c[2]}</span></button></li>)}
           {sug.map((s) => <li key={s.id}><button type="button" onClick={() => go(`/service/${s.id}`)}><Art hue={s.hue} cat={s.cat} src={`/images/service-${s.id}.jpg`} className="sm" /><span dir="auto">{pick(s)}</span><b>{money(s.price)}</b></button></li>)}
         </ul>, document.body)}
     </div>

@@ -7,6 +7,7 @@ import { useLang } from "../context/LangContext";
 import { useToast } from "../context/ToastContext";
 import { Badge, stKind } from "../components/Ui";
 import Select from "../components/Select";
+import CatIcon from "../components/CatIcon";
 import { PHONE, fileOk, nameOk } from "../utils";
 
 // Talent join request. Instead of the ID number and two card photos, we ask for one photo of the person's face next to the ID card (private, admin-only).
@@ -40,7 +41,7 @@ export default function Apply() {
       {user.tstatus === "rejected" && prev?.reason && <div className="notice" style={{ color: "var(--bad)" }}><b>{t("ast").rejected}:</b> {prev.reason}</div>}
       <div className="fld"><label>{t("fullName4")}</label><input name="name" autoComplete="name" /></div>
       <div className="fld"><label>{t("phone")}</label><input name="phone" inputMode="tel" placeholder="01XXXXXXXXX" /></div>
-      <div className="fld"><label>{t("job")}</label><Select value={job} onChange={setJob} options={[...CATS.map((c) => [c[0], `${c[1]} ${ar ? c[3] : c[2]}`]), ["other", t("others")]]} /></div>
+      <div className="fld"><label>{t("job")}</label><Select value={job} onChange={setJob} options={[...CATS.map((c) => [c[0], ar ? c[3] : c[2], <CatIcon cat={c[0]} size={22} />]), ["other", t("others")]]} /></div>
       {job === "other" && <div className="fld"><label>{t("otherJob")}</label><input name="other" /></div>}
       <div className="fld"><label>{t("bio")}</label><textarea name="bio" maxLength={500} /></div>
       <div className="fld"><label>{t("selfieId")}</label><input name="selfie" type="file" accept="image/*" /><span className="mute" style={{ fontSize: ".85rem" }}>{t("selfieHint")}</span></div>
