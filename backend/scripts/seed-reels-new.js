@@ -44,7 +44,7 @@ for (let i = 0; i < 5; i++) for (const cat of cats) if (T[cat][i]) rows.push([ca
 console.log("New videos:", rows.length, "| unique videos:", new Set(rows.map((r) => r[2])).size, "| unique covers:", new Set(COVERS).size);
 const now = Date.now();
 await col.insertMany(rows.map(([cat, [ar, en], url], i) => {
-  const c = img(COVERS[i]), type = ["social","design","dev","law"].includes(cat) ? "digital" : "onsite";
+  const vid = url.match(/video-files\/(\d+)\//)[1]; const c = `https://images.pexels.com/videos/${vid}/free-video-${vid}.jpg?auto=compress&cs=tinysrgb&w=900`, type = ["social","design","dev","law"].includes(cat) ? "digital" : "onsite";
   const audio = `https://www.soundhelix.com/examples/mp3/SoundHelix-Song-${(i % 16) + 1}.mp3`;
   return {
     i18n: { ar: { title: ar, description: D(ar) }, en: { title: en, description: DE(en) } },
@@ -62,4 +62,5 @@ const total = await col.countDocuments({ "media.kind": "video" });
 console.log("Inserted:", rows.length, "| video cards in DB now:", total);
 await mongoose.disconnect();
 console.log("Done.");
+
 
