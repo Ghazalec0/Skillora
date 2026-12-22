@@ -931,3 +931,7 @@ html{scrollbar-width:thin;scrollbar-color:var(--pri) transparent}
 .photo-btn:hover{background:#0B5B52;color:#fff;transform:translateY(-1px)}
 .photo-btn.danger{border-color:#d64550;color:#d64550}
 .photo-btn.danger:hover{background:#d64550;color:#fff}
+
+.m-vid{aspect-ratio:16/10;background:#0b2e2a}
+.m-vid video{width:100%;height:100%;max-height:none;object-fit:cover}
+.media-preview video,.media-preview img{width:100%;height:100%;object-fit:cover;display:block}

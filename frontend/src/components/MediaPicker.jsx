@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+﻿import { useRef, useState } from "react";
 import { useLang } from "../context/LangContext";
 import { readFile, compressImage } from "../utils";
 import Anim from "./Anim";
@@ -29,9 +29,11 @@ export default function MediaPicker({ value, onChange }) {
       {err && <p className="err" role="alert">{t(err)}</p>}
       <div className="mp">{value.map((m, i) => (
         <div className="mp-i" key={i}>
-          {m.kind === "image" ? <img src={m.url} alt="" /> : m.kind === "video" ? <video src={m.url} muted /> : <span className="mp-f"><Anim name="file" size={18} interaction="hover-replay" /> {m.name}</span>}
+          {m.kind === "image" ? <img src={m.url} alt="" /> : m.kind === "video" ? <video autoPlay muted loop playsInline preload="auto" src={m.url} /> : <span className="mp-f"><Anim name="file" size={18} interaction="hover-replay" /> {m.name}</span>}
           <button type="button" aria-label={t("remove")} onClick={() => onChange(value.filter((_, j) => j !== i))}><Anim name="close" size={16} interaction="hover-replay" strokeColor="currentColor" /></button>
         </div>))}</div>
     </div>
   );
 }
+
+
