@@ -53,18 +53,8 @@ const earningsOf = (order, paid) => roundMoney((paid * order.providerEarnings) /
 
 const credit = (userId, amount) => (amount > 0 ? User.findByIdAndUpdate(userId, { $inc: { walletBalance: amount } }).exec() : null);
 
-const logRefund = (order, amount, note) =>
-  amount > 0
-    ? Payment.create({
-        user: order.client._id || order.client,
-        order: order._id,
-        amount,
-        type: 'refund',
-        gateway: 'admin_adjustment',
-        status: 'success',
-        metadata: { note },
-      })
-    : null;
+const logPayout = (order, userId, amount, type, note) => amount > 0 ? Payment.create({ user: userId, order: order._id, amount, type, gateway: 'wallet', status: 'success', metadata: { note, from: 'Skillora admin' } }) : null;
+const logRefund = (order, amount, note) => logPayout(order, order.client._id || order.client, amount, 'refund', note);
 
 // ---------------- actions ----------------
 
@@ -116,7 +106,7 @@ const completeOrder = async (order, update) => {
   const paid = order.paidAmount || 0;
   const done = await transition(order, ['delivered', 'disputed'], update);
   await setJobStatus(order, 'completed');
-  await credit(order.provider._id || order.provider, earningsOf(order, paid));
+  await credit(order.provider._id || order.provider, earningsOf(order, paid)); await logPayout(order, order.provider._id || order.provider, earningsOf(order, paid), 'earning', update.disputeDecision ? 'Dispute resolved: released to talent by Skillora admin' : 'Order completed: released from escrow by Skillora');
   await removeAutoRelease(order._id);
   await Promise.all([recalcTrust(order.client._id || order.client), recalcTrust(order.provider._id || order.provider)]);
   return done;
@@ -203,8 +193,7 @@ export const resolveDispute = async (order, decision) => {
   const done = await transition(order, 'disputed', { status: 'completed', paymentStatus: 'split', completedAt: new Date(), disputeDecision: 'split' });
   await setJobStatus(order, 'completed');
   await credit(clientId, refund);
-  await credit(providerId, roundMoney(earningsOf(order, paid) / 2));
-  await logRefund(order, refund, 'Dispute split 50/50');
+  const share = roundMoney(earningsOf(order, paid) / 2); await credit(providerId, share); await logRefund(order, refund, 'Dispute split 50/50: refund paid by Skillora admin'); await logPayout(order, providerId, share, 'earning', 'Dispute split 50/50: paid by Skillora admin');
   await Promise.all([recalcTrust(clientId), recalcTrust(providerId)]);
   return done;
 };

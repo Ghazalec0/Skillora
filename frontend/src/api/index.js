@@ -296,7 +296,7 @@ const real = {
   rate: (ref, d) => web.post("/reviews", { ref, ...d }), profileOf: (email) => get(`/users/${encodeURIComponent(email)}/profile`), translate: (text) => web.post("/translate", { text }).then(un),
   feed: (f) => get("/feed", f),
   // The gallery reads each reel as [id, title (en), title (ar), likes, video url] and the service it belongs to
-  reels: () => get("/reels").then((list) => list.map((r) => Object.assign([r.id, r.en, r.ar, r.likes || 0, r.url], { service: r.service }))), earnings: () => get("/earnings"),
+  reels: () => get("/reels").then((list) => list.map((r) => Object.assign([r.id, r.en, r.ar, r.likes || 0, r.url], { service: r.service }))), earnings: () => get("/earnings"), transactions: () => get("/transactions"),
   tickets: () => get("/tickets"), ticket: (id) => get(`/tickets/${id}`), createTicket: (d) => web.post("/tickets", d).then(un), reply: (id, text) => web.post(`/tickets/${id}/messages`, { text }), setStatus: (id, status) => web.patch(`/admin/tickets/${id}/status`, { status }),
   applications: () => get("/admin/talent-applications"), myApplication: () => get("/talent-applications/mine"),
   submitApplication: async (d) => {

@@ -97,6 +97,7 @@ export default function Profile() {
         {talent && <div className="bx"><div className="row sp"><b>{t("accStatus")}</b><Badge kind={stKind(user.tstatus)}>{t("ast")[user.tstatus || "none"]}</Badge></div>
           <div className="row" style={{ marginTop: 8 }}>{user.tstatus !== "approved" && user.tstatus !== "pending" && <Link className="btn" to="/apply">{t("applyNow")}</Link>}<Link className="btn v" to="/earnings">{t("nEarn")}</Link></div></div>}
 
+        {!admin && <div className="bx"><div className="row sp"><b>{ar ? "محفظتي" : "My wallet"}</b><Link className="btn v" to="/wallet">{ar ? "الرصيد والدفعات" : "Balance & payments"}</Link></div></div>}
         {!admin && <div className="bx"><h3>{t("contactUs")}</h3><p className="mute">{t("contactUsD")}</p>
           <a className="btn wa" href={`https://wa.me/${SUPPORT_WHATSAPP}?text=${encodeURIComponent(t("waText"))}`} target="_blank" rel="noopener noreferrer">{WA} {t("waBtn")}</a></div>}
       </>}

@@ -1,4 +1,4 @@
-﻿import express from 'express';
+import express from 'express';
 import { authenticate, authorize, validate, withLock } from '../middlewares/index.middleware.js';
 import objectIdSchema from '../validation/id.schema.js';
 import * as schema from '../validation/web.schema.js';
@@ -93,6 +93,7 @@ router.post('/reviews', validate(schema.rateBodySchema), market.rate);
 
 // talent earnings
 router.get('/earnings', authorize('provider'), discovery.earnings);
+router.get('/transactions', discovery.transactions);
 
 // tickets: support and conference
 router.get('/tickets', account.listTickets);

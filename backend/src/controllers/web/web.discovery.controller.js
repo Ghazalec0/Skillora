@@ -3,7 +3,7 @@ import { Translation } from '../../models/Translation.model.js';
 import crypto from 'node:crypto';
 import AsyncHandler from 'express-async-handler';
 import environment from '../../config/environment.js';
-import { Service, Order } from '../../models/index.model.js';
+import { Service, Order, Payment, User } from '../../models/index.model.js';
 import redisClient from '../../redis/redisClient.js';
 import { logger } from '../../utils/index.util.js';
 import { commissionOf } from '../../utils/marketplace.util.js';
@@ -75,6 +75,8 @@ export const earnings = AsyncHandler(async (req, res) => {
     })
   );
 });
+
+export const transactions = AsyncHandler(async (req, res) => { const [me, list] = await Promise.all([User.findById(req.user._id).select('walletBalance').lean(), Payment.find({ user: req.user._id }).sort({ createdAt: -1 }).limit(200).lean()]); send(res, { balance: me?.walletBalance || 0, list: list.map((x) => ({ id: x._id.toString(), at: new Date(x.createdAt).getTime(), amount: x.amount, type: x.type, gateway: x.gateway, status: x.status, order: x.order?.toString(), note: x.metadata?.note || '', from: x.metadata?.from || '' })) }); });
 
 // ====================== Translation ======================
 // Arabic text becomes English and any other text becomes Arabic.

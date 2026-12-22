@@ -23,6 +23,7 @@ import Profile from "./pages/Profile";
 import Apply from "./pages/Apply";
 import { TicketList, TicketNew, TicketView } from "./pages/Tickets";
 import { Clients, Earnings } from "./pages/Talent";
+import Wallet from "./pages/Wallet";
 import Loader from "./components/Loader";
 import Footer from "./components/Footer";
 import { Dashboard, AdminOrders, AdminTalents, AdminUsers, AdminCategories } from "./pages/Admin";
@@ -106,6 +107,7 @@ export default function App() {
           <Route path="/talent/services/new" element={<Navigate to="/profile" replace />} />
           <Route path="/talent/clients" element={P(<Clients />, ["talent"])} />
           <Route path="/earnings" element={P(<Earnings />, ["talent"])} />
+          <Route path="/wallet" element={P(<Wallet />, ["client", "talent"])} />
           <Route path="/admin" element={P(<Dashboard />, ["admin"])} />
           <Route path="/admin/orders" element={P(<AdminOrders />, ["admin"])} />
           <Route path="/admin/talents" element={P(<AdminTalents />, ["admin"])} />
