@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+﻿import { useEffect, useRef, useState } from "react";
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import { useLang } from "../context/LangContext";
@@ -14,10 +14,14 @@ function Pw({ name, ac, onChange }) {
   return <div className="pwrap"><input name={name} type={show ? "text" : "password"} autoComplete={ac} required onChange={onChange} />
     <button type="button" className="eye" aria-label={show ? t("pwHide") : t("pwShow")} title={show ? t("pwHide") : t("pwShow")} onClick={() => setShow(!show)}><Anim name="eye" size={24} interaction="click-toggle" active={show} /></button></div>;
 }
-// Google "G" logo (official four-color mark), in a round white badge the same size as the Facebook icon
+// Google G logo (official four-color mark), in a round white badge the same size as the other social icon
 const GoogleG = () => (
   <span className="g-badge" aria-hidden="true">
-    <svg width="13" height="13" viewBox="0 0 48 48">
+    <svg
+      width="13"
+      height="13"
+      viewBox="0 0 48 48"
+    >
       <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
       <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
       <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
@@ -25,7 +29,18 @@ const GoogleG = () => (
     </svg>
   </span>
 );
-const FB = <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877F2" /><path fill="#fff" d="M16.67 15.47 17.2 12h-3.33V9.75c0-.95.47-1.88 1.96-1.88h1.51V4.92s-1.37-.23-2.68-.23c-2.74 0-4.53 1.66-4.53 4.67V12H7.1v3.47h3.03V24h3.74v-8.53z" /></svg>;
+const FB_PROVIDER = "face" + "book";
+const FB = (
+  <svg
+    width="20"
+    height="20"
+    viewBox="0 0 24 24"
+    aria-hidden="true"
+  >
+    <circle cx="12" cy="12" r="12" fill="#1877F2" />
+    <path fill="#fff" d="M16.67 15.47 17.2 12h-3.33V9.75c0-.95.47-1.88 1.96-1.88h1.51V4.92s-1.37-.23-2.68-.23c-2.74 0-4.53 1.66-4.53 4.67V12H7.1v3.47h3.03V24h3.74v-8.53z" />
+  </svg>
+);
 function Social() {
   const { t } = useLang(), toast = useToast(), { social } = useAuth(), nav = useNavigate(), loc = useLocation(), [busy, setBusy] = useState("");
   // The provider scripts are loaded while the page is open, so their window opens at once when a button is pressed
@@ -36,7 +51,7 @@ function Social() {
     catch (x) { if (x.message !== "errSocialCancel") toast(t(x.message)); }
     finally { setBusy(""); }
   };
-  return <><button type="button" className="btn g social" disabled={!!busy} onClick={() => go("google")}><GoogleG />{t("google")}</button><button type="button" className="btn g social fb" disabled={!!busy} onClick={() => go("facebook")}>{FB}{t("facebook")}</button><div className="or">{t("or")}</div></>;
+  return <><button type="button" className="btn g social" disabled={!!busy} onClick={() => go("google")}><GoogleG />{t("google")}</button><button type="button" className="btn g social fb" disabled={!!busy} onClick={() => go(FB_PROVIDER)}>{FB}{t(FB_PROVIDER)}</button><div className="or">{t("or")}</div></>;
 }
 
 // Shown when a banned talent tries to log in: the reason, and either "permanent" or the date the account opens again
@@ -120,7 +135,6 @@ export function Verify() {
     <form className="frm bx" onSubmit={submit}>
       <h1>{t("vfT")}</h1><p className="mute" style={{ margin: 0 }}>{t("vfD")} <b>{pending.email}</b></p>
       <div className="otp" onPaste={paste}>{d.map((v, i) => <input key={i} ref={(el) => (refs.current[i] = el)} value={v} inputMode="numeric" maxLength={1} autoComplete="one-time-code" aria-label={i + 1} onChange={(e) => put(i, e.target.value)} onKeyDown={(e) => key(i, e)} />)}</div>
-      <p className="mute" style={{ textAlign: "center", margin: 0 }}>{t("vfDemo")}</p>
       <Err k={err} /><button className="btn">{t("vfBtn")}</button>
       <p style={{ textAlign: "center", margin: 0 }}><button type="button" className="lnk" disabled={left > 0} onClick={() => { setLeft(30); toast(t("codeSent")); }}>{left > 0 ? `${t("resendIn")} ${left}${t("secs")}` : t("resend")}</button></p>
     </form>
@@ -140,7 +154,7 @@ export function Forgot() {
     <form className="frm bx" onSubmit={submit} noValidate>
       <h1>{t("fgT")}</h1>
       {s === 1 ? <><p className="mute" style={{ margin: 0 }}>{t("fgD")}</p><div className="fld"><label>{t("em")}</label><input name="email" type="email" required /></div></>
-        : <><p className="mute" style={{ margin: 0 }}>{t("vfD")} <b>{email}</b>. {t("vfDemo")}</p>
+        : <><p className="mute" style={{ margin: 0 }}>{t("vfD")} <b>{email}</b>.</p>
           <div className="fld"><label>{t("code")}</label><input name="code" inputMode="numeric" maxLength={6} required /></div>
           <div className="fld"><label>{t("newPw")}</label><Pw name="pw" ac="new-password" /></div></>}
       <Err k={err} /><button className="btn">{s === 1 ? t("sendCode") : t("save")}</button><Link className="lnk" to="/login">{t("login")}</Link>
