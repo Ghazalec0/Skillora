@@ -1,4 +1,4 @@
-﻿import { HTTP_STATUS, MARKETPLACE } from '../../config/constants.js';
+import { HTTP_STATUS, MARKETPLACE } from '../../config/constants.js';
 import environment from '../../config/environment.js';
 import { Order, User, Payment, JobPost, Ticket } from '../../models/index.model.js';
 import { escrowQueue, notificationQueue } from '../../queue/index.queue.js';
@@ -181,7 +181,6 @@ export const disputeOrder = async (order, req, reason) => {
 export const resolveDispute = async (order, decision) => {
   if (order.status !== 'disputed') throw fail('errPerm');
   if (!['release', 'refund', 'split'].includes(decision)) throw fail('errPerm', HTTP_STATUS.BAD_REQUEST);
-  if (order.disputeHoldUntil && order.disputeHoldUntil.getTime() > Date.now()) throw fail('errHold', HTTP_STATUS.BAD_REQUEST);
 
   const paid = order.paidAmount || 0;
   const clientId = order.client._id || order.client;
