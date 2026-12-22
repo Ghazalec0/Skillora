@@ -98,7 +98,7 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
         </button>
         <div className="reel-social">
           <button type="button" className={"reel-stat like" + (liked ? " on" : "")} aria-label={`${t("like")}: ${fmt(r[3] + (liked ? 1 : 0))}`} aria-pressed={liked} disabled={likeDisabled} onClick={() => onLike(s.id)}>
-            <Anim name="heart" size={22} strokeColor={liked ? "#38B2A0" : "#fff"} fillColor={liked ? "#38B2A0" : "transparent"} />
+            <Anim name="heart" size={22} strokeColor={liked ? "#ff4d67" : "#fff"} fillColor={liked ? "#ff4d67" : "transparent"} />
             <span>{fmt(r[3] + (liked ? 1 : 0))}</span>
           </button>
           <div className="reel-stat reel-views" aria-label={`${t("views")}: ${fmt(s.views)}`}>
