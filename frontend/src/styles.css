@@ -898,3 +898,7 @@ html{scrollbar-width:thin;scrollbar-color:var(--pri) transparent}
 
 /* Search list lives in body now, like the dropdown */
 .sug{position:fixed!important;inset-inline:auto;z-index:1500!important}
+
+/* Layer order: dropdown 1000, header 1100, search 1200, lightbox 2000, loader 3000 */
+.sug{z-index:1200!important}
+.boot{z-index:3000}
