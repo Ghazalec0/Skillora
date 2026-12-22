@@ -7,6 +7,7 @@ import { useLang } from "../context/LangContext";
 import ServiceCard from "../components/ServiceCard";
 import SearchBox from "../components/SearchBox";
 import Select from "../components/Select";
+import CatIcon from "../components/CatIcon";
 import { usePaged } from "../components/Pager";
 import { Reels } from "./Gallery";
 
@@ -30,7 +31,7 @@ export default function Explore() {
     <>
       <div className="flt">
         <SearchBox className="sbar" value={text} onChange={(v) => { setText(v); set("q", v); }} onSubmit={(e) => { e.preventDefault(); set("q", text); }} placeholder={t("search")} btn={t("go")} />
-        <Select value={category} onChange={(v) => set("category", v)} options={[["", t("skillType")], ...CATS.map((c) => [c[0], `${c[1]} ${ar ? c[3] : c[2]}`])]} label={t("skillType")} />
+        <Select value={category} onChange={(v) => set("category", v)} options={[["", t("skillType")], ...CATS.map((c) => [c[0], ar ? c[3] : c[2], <CatIcon cat={c[0]} size={22} />])]} label={t("skillType")} />
         <label className="mute">{t("maxp")}: {fmt(maxPrice)}<input type="range" min="300" max="10000" step="100" style={{ "--v": (maxPrice - 300) / 97 + "%" }} value={maxPrice} onChange={(e) => set("maxPrice", e.target.value)} /></label>
         <label className="mute">{t("trust")}: {fmt(minTrust)}<input type="range" min="0" max="95" step="5" style={{ "--v": minTrust / 0.95 + "%" }} value={minTrust} onChange={(e) => set("minTrust", e.target.value)} /></label>
       </div>

@@ -910,3 +910,10 @@ html{scrollbar-width:thin;scrollbar-color:var(--pri) transparent}
 
 .sug .art.sm .lottie{width:40px!important;height:40px!important;margin:0}
 .sug .art.sm .lottie svg{width:100%!important;height:100%!important}
+
+/* Category icons in the dropdown */
+.sel-menu li{display:flex;align-items:center;gap:10px}
+.sel-cur{display:inline-flex;align-items:center;gap:10px;min-width:0}
+.sel-ic{width:34px;height:34px;flex:none;display:grid;place-items:center;border-radius:10px;background:var(--ps)}
+.sel-ic .lottie{width:24px!important;height:24px!important}
+.sel-ic .lottie svg{width:100%!important;height:100%!important}

@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 
 // A modern dropdown: rounded, with hover and an open animation. The list is drawn in <body> (fixed position) and opens below.
-// options: [[value, label], ...]
+// options: [[value, label, icon?], ...] — icon is any node, shown in a small square before the label.
 export default function Select({ value, onChange, options, placeholder = "", label }) {
   const [open, setOpen] = useState(false), [pos, setPos] = useState(null), box = useRef(), menu = useRef();
   const place = () => {
@@ -21,11 +21,11 @@ export default function Select({ value, onChange, options, placeholder = "", lab
   return (
     <div className={"sel" + (open ? " open" : "")} ref={box}>
       <button type="button" className="sel-btn" aria-haspopup="listbox" aria-expanded={open} aria-label={label} onClick={() => setOpen(!open)}>
-        <span className={cur ? "" : "mute"}>{cur ? cur[1] : placeholder}</span><i className="chev" />
+        <span className={"sel-cur" + (cur ? "" : " mute")}>{cur?.[2] && <span className="sel-ic">{cur[2]}</span>}{cur ? cur[1] : placeholder}</span><i className="chev" />
       </button>
       {open && pos && createPortal(
         <ul ref={menu} className="sel-menu" role="listbox" style={{ left: pos.left, width: pos.width, top: pos.top, maxHeight: pos.max }}>
-          {options.map(([v, l]) => <li key={v} role="option" aria-selected={String(v) === String(value)} className={String(v) === String(value) ? "on" : ""} onClick={() => { onChange(v); setOpen(false); }}>{l}</li>)}
+          {options.map(([v, l, ic]) => <li key={v} role="option" aria-selected={String(v) === String(value)} className={String(v) === String(value) ? "on" : ""} onClick={() => { onChange(v); setOpen(false); }}>{ic && <span className="sel-ic">{ic}</span>}<span>{l}</span></li>)}
         </ul>, document.body)}
     </div>
   );
