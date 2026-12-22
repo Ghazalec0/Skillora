@@ -902,3 +902,8 @@ html{scrollbar-width:thin;scrollbar-color:var(--pri) transparent}
 /* Layer order: dropdown 1000, header 1100, search 1200, lightbox 2000, loader 3000 */
 .sug{z-index:1200!important}
 .boot{z-index:3000}
+
+/* Center the icons inside the search suggestion squares */
+.sug-ic,.sug .art.sm{display:grid;place-items:center;padding:0;line-height:1}
+.sug-ic>*,.sug .art.sm>*{display:grid;place-items:center;margin:auto}
+.sug .art.sm svg{display:block;margin:auto}
