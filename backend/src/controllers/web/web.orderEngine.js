@@ -1,6 +1,6 @@
-import { HTTP_STATUS, MARKETPLACE } from '../../config/constants.js';
+﻿import { HTTP_STATUS, MARKETPLACE } from '../../config/constants.js';
 import environment from '../../config/environment.js';
-import { Order, User, Payment, JobPost } from '../../models/index.model.js';
+import { Order, User, Payment, JobPost, Ticket } from '../../models/index.model.js';
 import { escrowQueue, notificationQueue } from '../../queue/index.queue.js';
 import {
   capturePayPalOrder, createPayPalCheckout, createPaymobOrderAndKey, createStripeCheckoutSession, getStripeCheckoutSession,
@@ -152,6 +152,28 @@ export const disputeOrder = async (order, req, reason) => {
   });
   await setJobStatus(order, 'disputed');
   await removeAutoRelease(order._id);
+
+  // The dispute also opens a conference ticket, so the admin sees it in Tickets and can reply to both sides
+  const existing = await Ticket.findOne({ order: order._id, type: 'conference', status: { $ne: 'closed' } }).select('_id').lean().exec();
+  if (!existing) {
+    const title = (order.service?.title || order.title || 'طلب').toString();
+    const ticket = await Ticket.create({
+      user: req.user._id,
+      type: 'conference',
+      subject: `نزاع: ${title}`.slice(0, 120),
+      status: 'open',
+      order: order._id,
+      ...(order.job ? { job: order.job._id || order.job } : {}),
+      participants: [order.client._id || order.client, order.provider._id || order.provider],
+      messages: [{ sender: req.user._id, senderRole: req.user.role, message: reason.trim() }],
+    });
+    const admins = await User.find({ role: 'admin' }).select('_id').lean().exec();
+    const recipients = [...admins.map((a) => a._id), order.client._id || order.client, order.provider._id || order.provider]
+      .filter((p, i, all) => !sameId(p, req.user._id) && all.findIndex((q) => sameId(q, p)) === i);
+    await Promise.all(recipients.map((p) => notificationQueue.add('ticket-reply-notification', {
+      recipientId: p.toString(), ticketId: ticket._id.toString(), subject: ticket.subject, messageSnippet: reason.trim().slice(0, 100),
+    }).catch(() => {})));
+  }
   return updated;
 };
 
@@ -333,3 +355,4 @@ export const confirmPayment = async (req) => {
   }
   return { status: outcome, orderId: payment.order };
 };
+
