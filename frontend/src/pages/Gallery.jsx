@@ -1,5 +1,6 @@
 ﻿import { LS, posterOf } from "../utils";
 import { useEffect, useRef, useState } from "react";
+import { usePaged } from "../components/Pager";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { api } from "../api";
 import { S } from "../mock/data";
@@ -159,20 +160,23 @@ export function Reels({ services }) {
       return next;
     });
   };
-  if (!list) return null;
   // Same order as the cards; a service without a video simply has no reel
   // A reel belongs to a service (the server sends it as r.service); the demo data uses the service id as the reel id
   const byService = new Map();
-  list.forEach((r) => { const k = String(r.service?.id ?? r[0]); byService.set(k, [...(byService.get(k) || []), r]); });
-  const rows = services ? services.flatMap((x) => byService.get(String(x.id)) || []) : list;
+  (list || []).forEach((r) => { const k = String(r.service?.id ?? r[0]); byService.set(k, [...(byService.get(k) || []), r]); });
+  const rows = services ? services.flatMap((x) => byService.get(String(x.id)) || []) : (list || []);
+  // The arena is divided like the cards: 8 videos per page
+  const { items: pageRows, pager } = usePaged(rows, 8, services ? services.map((x) => x.id).join(",") : "");
+  if (!list) return null;
   if (!rows.length) return <p className="mute">{t("noVideos")}</p>;
-  return (
+  return (<>
     <div className="reels">
-      {rows.map((r) => {
+      {pageRows.map((r) => {
         const s = r.service || S.find((x) => x.id === r[0]);
         if (!s) return null;
         return <GalleryReel key={r[0]} r={r} s={s} ar={ar} nm={nm} fmt={fmt} t={t} liked={!!liked[s.id]} likeDisabled={loading} onLike={toggleLike} canTranslate={!!user} />;
       })}
     </div>
-  );
+    {pager}
+  </>);
 }
