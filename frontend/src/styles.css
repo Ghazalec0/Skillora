@@ -907,3 +907,6 @@ html{scrollbar-width:thin;scrollbar-color:var(--pri) transparent}
 .sug-ic,.sug .art.sm{display:grid;place-items:center;padding:0;line-height:1}
 .sug-ic>*,.sug .art.sm>*{display:grid;place-items:center;margin:auto}
 .sug .art.sm svg{display:block;margin:auto}
+
+.sug .art.sm .lottie{width:40px!important;height:40px!important;margin:0}
+.sug .art.sm .lottie svg{width:100%!important;height:100%!important}
