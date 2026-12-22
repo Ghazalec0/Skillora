@@ -73,10 +73,10 @@ export default function Profile() {
       {cropSrc && <AvatarCrop src={cropSrc} onCancel={() => setCropSrc("")} onDone={async (url) => { setCropSrc(""); await saveProfile({ avatar: url }); toast(t("saved")); load(); }} />}
       {tab === "settings" && me && <>
         {admin && <div className="bx"><h3>{t("profInfo")}</h3>
-          <div className="row"><Avatar user={user} size={64} /><label className="lnk" style={{ cursor: "pointer" }}>{t("changePhoto")}<input type="file" accept="image/*" hidden onChange={savePhoto} /></label>{user.avatar && <button type="button" className="lnk" onClick={removePhoto}>{t("deletePhoto")}</button>}</div>
+          <div className="row"><Avatar user={user} size={64} /><label className="photo-btn">{t("changePhoto")}<input type="file" accept="image/*" hidden onChange={savePhoto} /></label>{user.avatar && <button type="button" className="photo-btn danger" onClick={removePhoto}>{t("deletePhoto")}</button>}</div>
           <p className="err" role="alert">{err && t(err)}</p></div>}
         {!admin && <form className="bx" onSubmit={saveInfo}><h3>{t("profInfo")}</h3>
-          <div className="row"><Avatar user={user} size={64} /><label className="lnk" style={{ cursor: "pointer" }}>{t("changePhoto")}<input type="file" accept="image/*" hidden onChange={savePhoto} /></label>{user.avatar && <button type="button" className="lnk" onClick={removePhoto}>{t("deletePhoto")}</button>}</div>
+          <div className="row"><Avatar user={user} size={64} /><label className="photo-btn">{t("changePhoto")}<input type="file" accept="image/*" hidden onChange={savePhoto} /></label>{user.avatar && <button type="button" className="photo-btn danger" onClick={removePhoto}>{t("deletePhoto")}</button>}</div>
           <p className="err" role="alert">{err && t(err)}</p>
           <div className="fld"><label>{t("nameL")}</label><input name="pname" defaultValue={user.name} /></div>
           <div className="fld"><label>{t("bio")}</label><textarea name="bio" maxLength={500} defaultValue={user.bio || ""} /></div>

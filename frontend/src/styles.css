@@ -925,3 +925,9 @@ html{scrollbar-width:thin;scrollbar-color:var(--pri) transparent}
 .crop-box:active{cursor:grabbing}
 .crop-box img{position:absolute;left:50%;top:50%;max-width:none;user-select:none;pointer-events:none}
 .crop-ring{position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 999px rgba(0,0,0,.45);border:2px solid rgba(255,255,255,.9);pointer-events:none}
+
+/* Change / delete photo buttons */
+.photo-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:999px;border:1.5px solid #0B5B52;background:transparent;color:#0B5B52;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;transition:background .18s,color .18s,transform .18s}
+.photo-btn:hover{background:#0B5B52;color:#fff;transform:translateY(-1px)}
+.photo-btn.danger{border-color:#d64550;color:#d64550}
+.photo-btn.danger:hover{background:#d64550;color:#fff}
