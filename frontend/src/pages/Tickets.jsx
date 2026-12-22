@@ -51,7 +51,7 @@ export function TicketNew() {
 }
 
 export function TicketView() {
-  const { id } = useParams(), { user } = useAuth(), { t, ar } = useLang(), toast = useToast(), confirm = useConfirm(), [tk, setTk] = useState(null), [err, setErr] = useState("");
+  const { id } = useParams(), { user } = useAuth(), { t, ar, money } = useLang(), toast = useToast(), confirm = useConfirm(), [tk, setTk] = useState(null), [err, setErr] = useState("");
   const load = () => api.ticket(id).then(setTk); useEffect(() => { load(); }, [id]);
   const admin = user.role === "admin";
   const run = async (fn, msg) => { try { await fn(); setErr(""); if (msg) toast(t(msg)); load(); } catch (x) { setErr(x.message); } };
