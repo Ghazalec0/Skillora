@@ -59,7 +59,8 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
   };
   const toggleFullscreen = () => {
     if (document.fullscreenElement) document.exitFullscreen();
-    else if (stageRef.current?.requestFullscreen) stageRef.current.requestFullscreen();
+    else if (stageRef.current?.requestFullscreen) stageRef.current.requestFullscreen().catch(() => videoRef.current?.webkitEnterFullscreen?.());
+    else if (videoRef.current?.webkitEnterFullscreen) videoRef.current.webkitEnterFullscreen();
   };
   const seek = (event) => {
     const video = videoRef.current, value = Number(event.target.value);
@@ -166,7 +167,9 @@ export function Reels({ services }) {
   (list || []).forEach((r) => { const k = String(r.service?.id ?? r[0]); byService.set(k, [...(byService.get(k) || []), r]); });
   const rows = services ? services.flatMap((x) => byService.get(String(x.id)) || []) : (list || []);
   // The arena is divided like the cards: 8 videos per page
-  const { items: pageRows, pager } = usePaged(rows, 8, services ? services.map((x) => x.id).join(",") : "");
+  const [per, setPer] = useState(() => window.innerWidth <= 640 ? 4 : window.innerWidth <= 1024 ? 6 : 8);
+  useEffect(() => { const onR = () => setPer(window.innerWidth <= 640 ? 4 : window.innerWidth <= 1024 ? 6 : 8); window.addEventListener("resize", onR); return () => window.removeEventListener("resize", onR); }, []);
+  const { items: pageRows, pager } = usePaged(rows, per, services ? services.map((x) => x.id).join(",") : "");
   if (!list) return null;
   if (!rows.length) return <p className="mute">{t("noVideos")}</p>;
   return (<>
@@ -180,6 +183,8 @@ export function Reels({ services }) {
     {pager}
   </>);
 }
+
+
 
 
 
