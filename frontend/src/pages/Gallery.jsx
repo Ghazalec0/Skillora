@@ -85,6 +85,7 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
           ref={videoRef}
           src={r[4]}
           muted={muted}
+          autoPlay
           loop
           playsInline
           preload="auto"
@@ -179,6 +180,7 @@ export function Reels({ services }) {
     {pager}
   </>);
 }
+
 
 
 
