@@ -84,17 +84,16 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
         <video
           ref={videoRef}
           src={r[4]}
-          poster={posterOf(r[4])}
           muted={muted}
           loop
           playsInline
-          preload="metadata"
+          preload="auto"
           aria-label={title}
           onClick={togglePlayback}
           onPlay={() => setPlaying(true)}
           onPause={() => setPlaying(false)}
           onTimeUpdate={(event) => setProgress(event.currentTarget.currentTime)}
-          onLoadedMetadata={(event) => setDuration(event.currentTarget.duration)}
+          onLoadedMetadata={(event) => { setDuration(event.currentTarget.duration); if (event.currentTarget.paused) event.currentTarget.currentTime = 0.1; }}
           onContextMenu={(event) => event.preventDefault()}
         />
         <div className="reel-social">
@@ -180,5 +179,6 @@ export function Reels({ services }) {
     {pager}
   </>);
 }
+
 
 
