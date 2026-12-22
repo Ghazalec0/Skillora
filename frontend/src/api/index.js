@@ -1,7 +1,7 @@
 import { web } from "./http";
 import { USE_MOCK, getCur, setTalentStatus, findUser, banOf, isBanned, setBan, clearBan, bannedCount, allUsers, setUserRoleLocal, removeUserLocal } from "./auth";
 import { tracked } from "./bus";
-import { S, REELS } from "../mock/data";
+import { S, REELS, CATS } from "../mock/data";
 import { HOLD_DAYS, MIN_DEPOSIT, commissionOf, readFile } from "../utils";
 
 const wait = (v, ms = 200) => new Promise((r) => setTimeout(() => r(v), ms)), un = (r) => r.data.data, D = 864e5, NOW = Date.now();
@@ -304,6 +304,7 @@ const real = {
     return web.post("/talent-applications", { ...rest, selfie: await fileData(files.selfie), extra: await Promise.all((files.extra || []).map(fileData)) });
   },
   reviewApplication: (id, status, reason) => web.patch(`/admin/talent-applications/${id}`, { status, reason }),
+  categories: () => get("/categories"), createCategory: (d) => web.post("/admin/categories", d).then(un), deleteCategory: (k) => web.delete(`/admin/categories/${k}`),
   adminTalents: () => get("/admin/talents"), adminUsers: () => get("/admin/users"), setUserRole: (email, role) => web.patch(`/admin/users/${encodeURIComponent(email)}/role`, { role }), emailUser: (email, d) => web.post(`/admin/users/${encodeURIComponent(email)}/email`, d), deleteUser: (email) => web.delete(`/admin/users/${encodeURIComponent(email)}`), banUser: (email, d) => web.post(`/admin/users/${encodeURIComponent(email)}/ban`, d), unbanUser: (email) => web.delete(`/admin/users/${encodeURIComponent(email)}/ban`),
   allOrders: () => get("/admin/orders"), stats: (r) => get("/admin/stats", { range: r }), matchTalents: (text) => web.post("/match", { text }).then(un),
 };

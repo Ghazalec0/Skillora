@@ -11,5 +11,6 @@ export * from "./JobPost.model.js"
      
  export * from "./Payment.model.js"  
  export * from "./User.model.js"
+export * from "./Category.model.js"
  export * from "./AdvisorChat.model.js"
 export * from "./Translation.model.js"

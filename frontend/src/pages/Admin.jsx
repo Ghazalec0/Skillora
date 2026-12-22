@@ -164,3 +164,37 @@ export function AdminUsers() {
     </>
   );
 }
+
+
+export function AdminCategories() {
+  const { t, ar } = useLang(), toast = useToast(), [list, setList] = useState(null), [f, setF] = useState({ key: "", en: "", ar: "" }), [err, setErr] = useState("");
+  const load = () => api.categories().then(setList).catch(() => setList(CATS.map((c) => ({ key: c[0], en: c[2], ar: c[3] }))));
+  useEffect(() => { load(); }, []);
+  const add = async () => {
+    setErr("");
+    try { await api.createCategory({ key: f.key.trim().toLowerCase(), en: f.en.trim(), ar: f.ar.trim() }); setF({ key: "", en: "", ar: "" }); toast(t("catAdded")); load(); }
+    catch (e) { setErr(e.message); }
+  };
+  const del = async (k) => { await api.deleteCategory(k); toast(t("catDeleted")); load(); };
+  return (
+    <>
+      <h1 style={{ marginBottom: 14 }}>{t("nCats")}</h1>
+      <div className="bx" style={{ marginBottom: 14 }}>
+        <h3>{t("addCat")}</h3>
+        <div className="row" style={{ gap: 10, flexWrap: "wrap" }}>
+          <div className="fld" style={{ flex: 1, minWidth: 160 }}><label>{t("catKey")}</label><input value={f.key} onChange={(e) => setF({ ...f, key: e.target.value })} placeholder="video" /></div>
+          <div className="fld" style={{ flex: 1, minWidth: 160 }}><label>{t("catEn")}</label><input value={f.en} onChange={(e) => setF({ ...f, en: e.target.value })} placeholder="Video editing" /></div>
+          <div className="fld" style={{ flex: 1, minWidth: 160 }}><label>{t("catAr")}</label><input value={f.ar} onChange={(e) => setF({ ...f, ar: e.target.value })} /></div>
+        </div>
+        {err && <p className="err">{t(err)}</p>}
+        <button className="btn" disabled={!f.key.trim() || !f.en.trim() || !f.ar.trim()} onClick={add}>{t("addCat")}</button>
+      </div>
+      {!list ? <p className="mute">{t("loading")}</p> : list.map((c) => (
+        <article className="ord" key={c.key}>
+          <div className="row sp"><h3>{ar ? c.ar : c.en}</h3><button className="btn g" onClick={() => del(c.key)}>{t("delete") || "Delete"}</button></div>
+          <p className="mute" style={{ margin: 0 }}>{c.key} · {c.en} · {c.ar}</p>
+        </article>
+      ))}
+    </>
+  );
+}

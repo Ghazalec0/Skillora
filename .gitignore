@@ -5,3 +5,6 @@ node_modules/
 note.txt
 dist/
 *.log
+
+skillora.zip
+backend/fake-*.txt

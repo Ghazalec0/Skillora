@@ -25,7 +25,7 @@ import { TicketList, TicketNew, TicketView } from "./pages/Tickets";
 import { Clients, Earnings } from "./pages/Talent";
 import Loader from "./components/Loader";
 import Footer from "./components/Footer";
-import { Dashboard, AdminOrders, AdminTalents, AdminUsers } from "./pages/Admin";
+import { Dashboard, AdminOrders, AdminTalents, AdminUsers, AdminCategories } from "./pages/Admin";
 import { Login, Register, Verify, Forgot } from "./pages/Auth";
 import { Terms, Privacy } from "./pages/Legal";
 
@@ -110,6 +110,7 @@ export default function App() {
           <Route path="/admin/orders" element={P(<AdminOrders />, ["admin"])} />
           <Route path="/admin/talents" element={P(<AdminTalents />, ["admin"])} />
           <Route path="/admin/users" element={P(<AdminUsers />, ["admin"])} />
+          <Route path="/admin/categories" element={P(<AdminCategories />, ["admin"])} />
           <Route path="*" element={<NotFound />} />
         </Routes>
         </ErrorBoundary>

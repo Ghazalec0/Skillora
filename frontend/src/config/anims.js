@@ -37,6 +37,7 @@ import zap from "react-useanimations/lib/zap";
 import gift from "react-useanimations/lib/gift";
 import coffee from "react-useanimations/lib/coffee";
 import star2 from "react-useanimations/lib/star";
+import trendingUp from "react-useanimations/lib/trendingUp";
 
 export const ANIMS = {
   // UI
@@ -44,5 +45,5 @@ export const ANIMS = {
   star, heart, close: xSquare, eye: visibility, logout: logOut, search: searchToX, menu: menu2, playPause, volume, prev: chevronLeft, next: chevronRight, pulse: activity,
   // skill categories (fallbacks)
   "cat-design": penTool, "cat-dev": code, "cat-wood": tool, "cat-plumb": droplet, "cat-photo": camera, "cat-law": award, "cat-fit": zap, "cat-event": gift, "cat-cake": coffee,
-  "cat-other": star2,
+  "cat-social": trendingUp, "cat-other": star2,
 };

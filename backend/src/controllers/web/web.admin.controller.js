@@ -1,6 +1,6 @@
 import AsyncHandler from 'express-async-handler';
 import { HTTP_STATUS } from '../../config/constants.js';
-import { User, Order, Service, Proposal, Ticket, TalentApplication } from '../../models/index.model.js';
+import { User, Order, Service, Proposal, Ticket, TalentApplication, Category } from '../../models/index.model.js';
 import { revokeSessions, setUserContentHidden } from '../../utils/account.util.js';
 import { commissionOf, recalcTrust } from '../../utils/marketplace.util.js';
 import { feOrder, feOrderStatus } from '../../utils/webSerializer.util.js';
@@ -257,4 +257,34 @@ export const stats = AsyncHandler(async (req, res) => {
   const revenue = inRange.filter((order) => order.status === 'completed').reduce((sum, order) => sum + commissionOf(order.totalPrice), 0);
 
   send(res, { total: inRange.length, prev: previous.length, by, series, labels, revenue, banned, pendingApps, openTickets });
+});
+
+
+// ====================== Categories (admin adds, everyone reads) ======================
+const DEFAULT_CATS = [
+  ["design", "Graphic design", "\u062a\u0635\u0645\u064a\u0645 \u062c\u0631\u0627\u0641\u064a\u0643"], ["dev", "Programming", "\u0628\u0631\u0645\u062c\u0629"],
+  ["wood", "Carpentry", "\u0646\u062c\u0627\u0631\u0629"], ["plumb", "Plumbing", "\u0633\u0628\u0627\u0643\u0629"],
+  ["photo", "Photography", "\u062a\u0635\u0648\u064a\u0631"], ["law", "Legal", "\u0645\u062d\u0627\u0645\u0627\u0629"],
+  ["fit", "Personal training", "\u062a\u062f\u0631\u064a\u0628 \u0634\u062e\u0635\u064a"], ["event", "Event planning", "\u062a\u0646\u0638\u064a\u0645 \u0641\u0639\u0627\u0644\u064a\u0627\u062a"],
+  ["cake", "Cake maker", "\u0635\u0646\u0627\u0639\u0629 \u0627\u0644\u0643\u064a\u0643 \u0648\u0627\u0644\u062d\u0644\u0648\u064a\u0627\u062a"],
+  ["social", "Social marketing", "\u062a\u0633\u0648\u064a\u0642 \u0633\u0648\u0634\u064a\u0627\u0644 \u0645\u064a\u062f\u064a\u0627"],
+];
+const catOut = (c) => ({ key: c.key, en: c.en, ar: c.ar, icon: c.icon || "" });
+export const listCategories = AsyncHandler(async (_req, res) => {
+  for (let i = 0; i < DEFAULT_CATS.length; i++) {
+    const [key, en, ar] = DEFAULT_CATS[i];
+    await Category.updateOne({ key }, { $setOnInsert: { key, en, ar, sort: i } }, { upsert: true });
+  }
+  const list = await Category.find({}).sort({ sort: 1, createdAt: 1 }).lean().exec();
+  return send(res, list.map(catOut));
+});
+export const createCategory = AsyncHandler(async (req, res) => {
+  const { key, en, ar, icon } = req.body;
+  if (await Category.exists({ key })) throw fail("errCatExists", HTTP_STATUS.CONFLICT || 409);
+  const c = await Category.create({ key, en, ar, icon: icon || "", sort: 50 });
+  return send(res, catOut(c), "OK", HTTP_STATUS.CREATED || 201);
+});
+export const deleteCategory = AsyncHandler(async (req, res) => {
+  await Category.deleteOne({ key: String(req.params.key).toLowerCase() });
+  return send(res, null);
 });

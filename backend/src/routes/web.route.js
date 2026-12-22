@@ -31,6 +31,7 @@ const id = validate(objectIdSchema, 'params');
 
 // ---------------- public (token optional) ----------------
 router.get('/config', discovery.publicConfig);
+router.get('/categories', admin.listCategories);
 router.get('/advisor/status', advisor.advisorStatus);
 router.get('/services', optionalAuth, market.listServices);
 router.get('/services/:id', optionalAuth, id, market.getService);
@@ -108,6 +109,8 @@ router.patch('/admin/talent-applications/:id', authorize('admin'), id, validate(
 
 // admin
 router.get('/admin/talents', authorize('admin'), admin.adminTalents);
+router.post('/admin/categories', authorize('admin'), validate(schema.categoryBodySchema), admin.createCategory);
+router.delete('/admin/categories/:key', authorize('admin'), admin.deleteCategory);
 router.get('/admin/orders', authorize('admin'), admin.allOrders);
 router.get('/admin/stats', authorize('admin'), admin.stats);
 router.post('/admin/users/:email/ban', authorize('admin'), validate(schema.banBodySchema), admin.banUser);

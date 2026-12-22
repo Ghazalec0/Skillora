@@ -141,3 +141,10 @@ export const advisorBodySchema = Joi.object({
 export const translateBodySchema = Joi.object({
   text: Joi.string().trim().min(1).max(5000).required(),
 }).unknown(false);
+
+export const categoryBodySchema = Joi.object({
+  key: Joi.string().trim().lowercase().pattern(/^[a-z][a-z0-9-]{1,30}$/).required(),
+  en: Joi.string().trim().min(2).max(60).required(),
+  ar: Joi.string().trim().min(2).max(60).required(),
+  icon: Joi.string().trim().max(8).allow("").default(""),
+}).unknown(false);
