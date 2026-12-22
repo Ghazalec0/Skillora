@@ -42,8 +42,8 @@ export default function Explore() {
         </div>
         <Select value={sort} onChange={(v) => set("sort", v)} label={t("sortBy")} options={[["", t("sortDefault")], ["fav", ar ? "المفضلة" : "Favourites"], ["views", t("sortViews")], ["trust", t("sortTrust")], ["cheap", t("sortCheap")]]} />
       </div>
-      {list && (sorted.length ? (view === "videos" ? <Reels services={sorted} /> : <div className="grid">{items.map((s) => <ServiceCard key={s.id} s={s} />)}</div>) : <p className="mute">{sort === "fav" ? (ar ? "لسه معملتش مفضلة، دوس على القلب في أي فيديو وهيظهر هنا." : "No favourites yet. Tap the heart on any video and it will show here.") : t("none")}</p>)}
-      {view === "grid" && pager}
+      {list && (sorted.length ? (view === "videos" ? <Reels services={items} /> : <div className="grid">{items.map((s) => <ServiceCard key={s.id} s={s} />)}</div>) : <p className="mute">{sort === "fav" ? (ar ? "لسه معملتش مفضلة، دوس على القلب في أي فيديو وهيظهر هنا." : "No favourites yet. Tap the heart on any video and it will show here.") : t("none")}</p>)}
+      {pager}
     </>
   );
 }
