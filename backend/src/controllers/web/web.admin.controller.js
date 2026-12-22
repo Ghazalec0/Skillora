@@ -1,4 +1,4 @@
-import AsyncHandler from 'express-async-handler';
+﻿import AsyncHandler from 'express-async-handler';
 import { HTTP_STATUS } from '../../config/constants.js';
 import { User, Order, Service, Proposal, Ticket, TalentApplication, Category } from '../../models/index.model.js';
 import { revokeSessions, setUserContentHidden } from '../../utils/account.util.js';
@@ -198,6 +198,7 @@ export const allOrders = AsyncHandler(async (req, res) => {
     res,
     orders.map((order) => ({
       ...feOrder(order),
+      ...(order.status === 'disputed' ? { status: 'disputed' } : {}),
       live: !!order.service,
       clientEmail: order.client?.email || null,
       talentEmail: order.provider?.email || null,
@@ -288,3 +289,4 @@ export const deleteCategory = AsyncHandler(async (req, res) => {
   await Category.deleteOne({ key: String(req.params.key).toLowerCase() });
   return send(res, null);
 });
+

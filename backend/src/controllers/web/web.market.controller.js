@@ -1,4 +1,4 @@
-import AsyncHandler from 'express-async-handler';
+﻿import AsyncHandler from 'express-async-handler';
 import { nameOf, searchOr } from '../../utils/i18n.util.js';
 import { HTTP_STATUS } from '../../config/constants.js';
 import { Service, Order, JobPost, Proposal, Review, Chat, Message } from '../../models/index.model.js';
@@ -469,6 +469,15 @@ export const resolveJobDispute = AsyncHandler(async (req, res) => {
   ok(res);
 });
 
+// Admin decision on a service order dispute (the order id itself, not a job)
+export const resolveOrderDispute = AsyncHandler(async (req, res) => {
+  assertId(req.params.id);
+  const order = await Order.findById(req.params.id).exec();
+  if (!order) throw fail('errPerm', HTTP_STATUS.NOT_FOUND);
+  await engine.resolveDispute(order, req.body.decision);
+  ok(res);
+});
+
 // ====================== Ratings ======================
 
 export const rate = AsyncHandler(async (req, res) => {
@@ -496,3 +505,4 @@ export const rate = AsyncHandler(async (req, res) => {
   await recalcTrust(review.reviewee);
   ok(res, null, 'Review saved', HTTP_STATUS.CREATED);
 });
+

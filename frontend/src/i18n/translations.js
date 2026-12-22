@@ -1,4 +1,4 @@
-export const L={en:{explore:'Explore',gallery:'Skillora Gallery',orders:'My orders',login:'Log in',egp:'EGP',
+﻿export const L={en:{explore:'Explore',gallery:'Skillora Gallery',orders:'My orders',login:'Log in',egp:'EGP',
 h1:'Hire local skills. Your money waits until the work is delivered.',sub:'Skillora holds your payment in escrow and releases it to the talent only after you confirm delivery.',
 search:'What do you need done?',go:'Search',cats:'Browse by skill',feat:'Popular services',safe:'How your money stays safe',
 s1t:'You pay Skillora',s1d:'Your payment is held in escrow and never goes straight to the talent.',
@@ -10,32 +10,32 @@ ts:'Trust score',jobs:'jobs done',by:'by',startO:'Start an order',brT:'Describe 
 brB:'Build my brief',brD:'Demo output',bs:'Summary',bd:'Deliverables',bst:'Style',btl:'Timeline',bbu:'Suggested budget',
 bdl:['Main file in editable format','Two revision rounds','Final files for print and web'],bsy:'Bold, bright, youthful, clear shapes',bdy:'5 working days',
 send:'Send brief and pay with Paymob',sent:'Order created. Waiting for Paymob confirmation.',
-ordT:'My orders',rel:'Auto-release in',hrs:'hours',wa:'We’ll send a WhatsApp reminder 12 hours before release.',
+ordT:'My orders',rel:'Auto-release in',hrs:'hours',wa:'Weâ€™ll send a WhatsApp reminder 12 hours before release.',
 vn:'Voice note from the talent',conf:'Confirm delivery',rev:'Ask for a revision',dsp:'Open a dispute',
 dspd:'Funds are frozen. An admin will review the chat, files and brief.',revd:'Revision requested. The timer is paused.',
 rld:'Funds released to the talent.',paid:'Paymob confirmed. Your money is now in escrow.',
 rlT:'Short videos from real talents',galT:'Skillora Gallery',like:'Like',ord:'Order like this',
 lgT:'Welcome back',em:'Email',pw:'Password',cont:'Continue',otpT:'Enter the code we emailed you',otpH:'The code works for 10 minutes.',
-fr:'Starting at',signup:'Sign up',logout:'Log out',rgT:'Create your account',rgS:'Join Skillora to hire or offer skills.',iHire:'I want to hire',iHireD:'Find and order trusted services',iWork:'I want to work',iWorkD:'Offer my skills and get paid safely',nameL:'Full name',terms1:'I agree to the Terms and Privacy Policy',haveAcc:'Already have an account?',noAcc:'New to Skillora?',create:'Create account',or:'or',google:'Continue with Google',socialD:'Google sign-in needs OAuth set up on the backend. Demo only.',pwShow:'Show',pwHide:'Hide',strength:['Too weak','Weak','Okay','Strong','Very strong'],rules:'Use 8 to 26 characters with upper and lower case letters, a number and one of @ # $ ! % * ? &',errEmail:'Enter a valid email address.',errPw:'Use 8 to 26 characters with upper and lower case letters, a number and one of @ # $ ! % * ? &',errName:'Enter your name.',errTerms:'Accept the terms to continue.',errExists:'This email is already registered. Log in instead.',errCred:'Incorrect email or password.',errLock:'Too many attempts. Try again in 30 seconds.',remember:'Remember me',forgot:'Forgot password?',vfT:'Verify your email',vfD:'We sent a 6-digit code to',vfDemo:'Demo code: 123456',vfBtn:'Verify and continue',resend:'Resend code',resendIn:'Resend in',secs:'s',errCode:'That code isn’t right. Try again.',errTries:'Too many wrong codes. Request a new one.',codeSent:'A new code was sent.',fgT:'Reset your password',fgD:'Enter your email and we’ll send you a code.',sendCode:'Send code',code:'Code',newPw:'New password',save:'Save new password',pwDone:'Password updated. You can log in now.',obT:'Set up your talent profile',obD:'Clients see this first. You can edit it later.',skills:'Your skills',bio:'Short bio',city:'City',finish:'Finish',skip:'Skip for now',welcome:'Welcome to Skillora',need:'Log in to continue.',out:'You’re logged out.'},
-ar:{explore:'استكشف',gallery:'Skillora Gallery',orders:'طلباتي',login:'دخول',egp:'ج.م',
-h1:'وظّف مهارة موثوقة. فلوسك محجوزة لحد ما الشغل يتسلم.',sub:'سكيلورا بتحجز مبلغك في الضمان، ومبيوصلش لصاحب المهارة غير بعد ما تأكد الاستلام.',
-search:'محتاج إيه؟',go:'بحث',cats:'تصفح حسب المهارة',feat:'خدمات مطلوبة',safe:'إزاي فلوسك بتفضل في أمان',
-s1t:'بتدفع لسكيلورا',s1d:'مبلغك بيتحجز في الضمان ومبيروحش مباشرة لصاحب المهارة.',
-s2t:'صاحب المهارة بيسلّم',s2d:'الملفات والملاحظات الصوتية والمحادثة كلها جوه الطلب، فكل حاجة متسجلة.',
-s3t:'بتوافق وهو بيستلم',s3d:'أكد الاستلام، أو الفلوس بتتحول لوحدها بعد 48 ساعة.',
-live:'حالة الدفع لحظة بلحظة',st:['تم إنشاء الفاتورة','بانتظار Paymob','الفلوس في الضمان','تم التسليم','تم تحويل الفلوس'],
-all:'كل المهارات',maxp:'أقصى سعر',trust:'أقل درجة ثقة',none:'مفيش خدمات مطابقة. جرّب مهارة تانية أو سعر أعلى.',
-ts:'درجة الثقة',jobs:'شغل منفّذ',by:'بواسطة',startO:'ابدأ طلب',brT:'اوصف اللي محتاجه',brP:'اكتب بطريقتك، بالمصري أو بالإنجليزي',
-brB:'جهّز الـ Brief',brD:'مثال تجريبي',bs:'الملخص',bd:'المطلوب تسليمه',bst:'الستايل',btl:'المدة',bbu:'الميزانية المقترحة',
-bdl:['الملف الأساسي بصيغة قابلة للتعديل','جولتين تعديل','الملفات النهائية للطباعة والويب'],bsy:'جريء، ألوان زاهية، شبابي، أشكال واضحة',bdy:'5 أيام عمل',
-send:'ابعت الـ Brief وادفع عبر Paymob',sent:'تم إنشاء الطلب. بانتظار تأكيد Paymob.',
-ordT:'طلباتي',rel:'تحويل تلقائي بعد',hrs:'ساعة',wa:'هنبعتلك تذكير واتساب قبل التحويل بـ 12 ساعة.',
-vn:'ملاحظة صوتية من صاحب المهارة',conf:'تأكيد الاستلام',rev:'اطلب تعديل',dsp:'افتح نزاع',
-dspd:'الفلوس اتجمّدت. الأدمن هيراجع المحادثة والملفات والـ Brief.',revd:'تم طلب التعديل. العداد متوقف.',
-rld:'تم تحويل الفلوس لصاحب المهارة.',paid:'Paymob أكد الدفع. فلوسك دلوقتي في الضمان.',
-rlT:'فيديوهات قصيرة من مواهب حقيقية',galT:'Skillora Gallery',like:'إعجاب',ord:'اطلب زي كده',
-lgT:'أهلا بيك تاني',em:'البريد الإلكتروني',pw:'كلمة المرور',cont:'متابعة',otpT:'اكتب الكود اللي وصلك على الإيميل',otpH:'الكود صالح 10 دقائق.',
-fr:'يبدأ من',signup:'إنشاء حساب',logout:'خروج',rgT:'أنشئ حسابك',rgS:'انضم لسكيلورا لتوظّف مهارة أو تعرض مهارتك.',iHire:'عايز أوظّف',iHireD:'ادور على خدمات موثوقة واطلبها',iWork:'عايز أشتغل',iWorkD:'اعرض مهارتي واقبض بأمان',nameL:'الاسم بالكامل',terms1:'أوافق على الشروط وسياسة الخصوصية',haveAcc:'عندك حساب؟',noAcc:'جديد على سكيلورا؟',create:'إنشاء الحساب',or:'أو',google:'المتابعة بحساب جوجل',socialD:'الدخول بجوجل محتاج إعداد OAuth في الباك إند. تجريبي فقط.',pwShow:'إظهار',pwHide:'إخفاء',strength:['ضعيفة جدا','ضعيفة','مقبولة','قوية','قوية جدا'],rules:'استخدم من 8 لـ 26 حرف: حروف كبيرة وصغيرة ورقم ورمز واحد من @ # $ ! % * ? &',errEmail:'اكتب بريد إلكتروني صحيح.',errPw:'استخدم من 8 لـ 26 حرف: حروف كبيرة وصغيرة ورقم ورمز واحد من @ # $ ! % * ? &',errName:'اكتب اسمك.',errTerms:'وافق على الشروط للمتابعة.',errExists:'البريد ده مسجل قبل كده. سجّل دخول بدل كده.',errCred:'البريد أو كلمة المرور غير صحيحة.',errLock:'محاولات كتير. جرّب بعد 30 ثانية.',remember:'تذكرني',forgot:'نسيت كلمة المرور؟',vfT:'أكّد بريدك الإلكتروني',vfD:'بعتنا كود من 6 أرقام على',vfDemo:'كود التجربة: 123456',vfBtn:'تأكيد ومتابعة',resend:'إعادة إرسال الكود',resendIn:'إعادة الإرسال بعد',secs:'ث',errCode:'الكود غلط. جرّب تاني.',errTries:'محاولات غلط كتير. اطلب كود جديد.',codeSent:'اتبعت كود جديد.',fgT:'إعادة تعيين كلمة المرور',fgD:'اكتب بريدك وهنبعتلك كود.',sendCode:'ابعت الكود',code:'الكود',newPw:'كلمة المرور الجديدة',save:'حفظ كلمة المرور',pwDone:'تم تغيير كلمة المرور. تقدر تسجّل دخول دلوقتي.',obT:'جهّز بروفايلك كصاحب مهارة',obD:'العملاء بيشوفوا ده الأول. تقدر تعدّله بعدين.',skills:'مهاراتك',bio:'نبذة قصيرة',city:'المدينة',finish:'إنهاء',skip:'تخطي دلوقتي',welcome:'أهلا بيك في سكيلورا',need:'سجّل دخول للمتابعة.',out:'تم تسجيل الخروج.'}};
+fr:'Starting at',signup:'Sign up',logout:'Log out',rgT:'Create your account',rgS:'Join Skillora to hire or offer skills.',iHire:'I want to hire',iHireD:'Find and order trusted services',iWork:'I want to work',iWorkD:'Offer my skills and get paid safely',nameL:'Full name',terms1:'I agree to the Terms and Privacy Policy',haveAcc:'Already have an account?',noAcc:'New to Skillora?',create:'Create account',or:'or',google:'Continue with Google',socialD:'Google sign-in needs OAuth set up on the backend. Demo only.',pwShow:'Show',pwHide:'Hide',strength:['Too weak','Weak','Okay','Strong','Very strong'],rules:'Use 8 to 26 characters with upper and lower case letters, a number and one of @ # $ ! % * ? &',errEmail:'Enter a valid email address.',errPw:'Use 8 to 26 characters with upper and lower case letters, a number and one of @ # $ ! % * ? &',errName:'Enter your name.',errTerms:'Accept the terms to continue.',errExists:'This email is already registered. Log in instead.',errCred:'Incorrect email or password.',errLock:'Too many attempts. Try again in 30 seconds.',remember:'Remember me',forgot:'Forgot password?',vfT:'Verify your email',vfD:'We sent a 6-digit code to',vfDemo:'Demo code: 123456',vfBtn:'Verify and continue',resend:'Resend code',resendIn:'Resend in',secs:'s',errCode:'That code isnâ€™t right. Try again.',errTries:'Too many wrong codes. Request a new one.',codeSent:'A new code was sent.',fgT:'Reset your password',fgD:'Enter your email and weâ€™ll send you a code.',sendCode:'Send code',code:'Code',newPw:'New password',save:'Save new password',pwDone:'Password updated. You can log in now.',obT:'Set up your talent profile',obD:'Clients see this first. You can edit it later.',skills:'Your skills',bio:'Short bio',city:'City',finish:'Finish',skip:'Skip for now',welcome:'Welcome to Skillora',need:'Log in to continue.',out:'Youâ€™re logged out.'},
+ar:{explore:'Ø§Ø³ØªÙƒØ´Ù',gallery:'Skillora Gallery',orders:'Ø·Ù„Ø¨Ø§ØªÙŠ',login:'Ø¯Ø®ÙˆÙ„',egp:'Ø¬.Ù…',
+h1:'ÙˆØ¸Ù‘Ù Ù…Ù‡Ø§Ø±Ø© Ù…ÙˆØ«ÙˆÙ‚Ø©. ÙÙ„ÙˆØ³Ùƒ Ù…Ø­Ø¬ÙˆØ²Ø© Ù„Ø­Ø¯ Ù…Ø§ Ø§Ù„Ø´ØºÙ„ ÙŠØªØ³Ù„Ù….',sub:'Ø³ÙƒÙŠÙ„ÙˆØ±Ø§ Ø¨ØªØ­Ø¬Ø² Ù…Ø¨Ù„ØºÙƒ ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†ØŒ ÙˆÙ…Ø¨ÙŠÙˆØµÙ„Ø´ Ù„ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© ØºÙŠØ± Ø¨Ø¹Ø¯ Ù…Ø§ ØªØ£ÙƒØ¯ Ø§Ù„Ø§Ø³ØªÙ„Ø§Ù….',
+search:'Ù…Ø­ØªØ§Ø¬ Ø¥ÙŠÙ‡ØŸ',go:'Ø¨Ø­Ø«',cats:'ØªØµÙØ­ Ø­Ø³Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©',feat:'Ø®Ø¯Ù…Ø§Øª Ù…Ø·Ù„ÙˆØ¨Ø©',safe:'Ø¥Ø²Ø§ÙŠ ÙÙ„ÙˆØ³Ùƒ Ø¨ØªÙØ¶Ù„ ÙÙŠ Ø£Ù…Ø§Ù†',
+s1t:'Ø¨ØªØ¯ÙØ¹ Ù„Ø³ÙƒÙŠÙ„ÙˆØ±Ø§',s1d:'Ù…Ø¨Ù„ØºÙƒ Ø¨ÙŠØªØ­Ø¬Ø² ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù† ÙˆÙ…Ø¨ÙŠØ±ÙˆØ­Ø´ Ù…Ø¨Ø§Ø´Ø±Ø© Ù„ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©.',
+s2t:'ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© Ø¨ÙŠØ³Ù„Ù‘Ù…',s2d:'Ø§Ù„Ù…Ù„ÙØ§Øª ÙˆØ§Ù„Ù…Ù„Ø§Ø­Ø¸Ø§Øª Ø§Ù„ØµÙˆØªÙŠØ© ÙˆØ§Ù„Ù…Ø­Ø§Ø¯Ø«Ø© ÙƒÙ„Ù‡Ø§ Ø¬ÙˆÙ‡ Ø§Ù„Ø·Ù„Ø¨ØŒ ÙÙƒÙ„ Ø­Ø§Ø¬Ø© Ù…ØªØ³Ø¬Ù„Ø©.',
+s3t:'Ø¨ØªÙˆØ§ÙÙ‚ ÙˆÙ‡Ùˆ Ø¨ÙŠØ³ØªÙ„Ù…',s3d:'Ø£ÙƒØ¯ Ø§Ù„Ø§Ø³ØªÙ„Ø§Ù…ØŒ Ø£Ùˆ Ø§Ù„ÙÙ„ÙˆØ³ Ø¨ØªØªØ­ÙˆÙ„ Ù„ÙˆØ­Ø¯Ù‡Ø§ Ø¨Ø¹Ø¯ 48 Ø³Ø§Ø¹Ø©.',
+live:'Ø­Ø§Ù„Ø© Ø§Ù„Ø¯ÙØ¹ Ù„Ø­Ø¸Ø© Ø¨Ù„Ø­Ø¸Ø©',st:['ØªÙ… Ø¥Ù†Ø´Ø§Ø¡ Ø§Ù„ÙØ§ØªÙˆØ±Ø©','Ø¨Ø§Ù†ØªØ¸Ø§Ø± Paymob','Ø§Ù„ÙÙ„ÙˆØ³ ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†','ØªÙ… Ø§Ù„ØªØ³Ù„ÙŠÙ…','ØªÙ… ØªØ­ÙˆÙŠÙ„ Ø§Ù„ÙÙ„ÙˆØ³'],
+all:'ÙƒÙ„ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª',maxp:'Ø£Ù‚ØµÙ‰ Ø³Ø¹Ø±',trust:'Ø£Ù‚Ù„ Ø¯Ø±Ø¬Ø© Ø«Ù‚Ø©',none:'Ù…ÙÙŠØ´ Ø®Ø¯Ù…Ø§Øª Ù…Ø·Ø§Ø¨Ù‚Ø©. Ø¬Ø±Ù‘Ø¨ Ù…Ù‡Ø§Ø±Ø© ØªØ§Ù†ÙŠØ© Ø£Ùˆ Ø³Ø¹Ø± Ø£Ø¹Ù„Ù‰.',
+ts:'Ø¯Ø±Ø¬Ø© Ø§Ù„Ø«Ù‚Ø©',jobs:'Ø´ØºÙ„ Ù…Ù†ÙÙ‘Ø°',by:'Ø¨ÙˆØ§Ø³Ø·Ø©',startO:'Ø§Ø¨Ø¯Ø£ Ø·Ù„Ø¨',brT:'Ø§ÙˆØµÙ Ø§Ù„Ù„ÙŠ Ù…Ø­ØªØ§Ø¬Ù‡',brP:'Ø§ÙƒØªØ¨ Ø¨Ø·Ø±ÙŠÙ‚ØªÙƒØŒ Ø¨Ø§Ù„Ù…ØµØ±ÙŠ Ø£Ùˆ Ø¨Ø§Ù„Ø¥Ù†Ø¬Ù„ÙŠØ²ÙŠ',
+brB:'Ø¬Ù‡Ù‘Ø² Ø§Ù„Ù€ Brief',brD:'Ù…Ø«Ø§Ù„ ØªØ¬Ø±ÙŠØ¨ÙŠ',bs:'Ø§Ù„Ù…Ù„Ø®Øµ',bd:'Ø§Ù„Ù…Ø·Ù„ÙˆØ¨ ØªØ³Ù„ÙŠÙ…Ù‡',bst:'Ø§Ù„Ø³ØªØ§ÙŠÙ„',btl:'Ø§Ù„Ù…Ø¯Ø©',bbu:'Ø§Ù„Ù…ÙŠØ²Ø§Ù†ÙŠØ© Ø§Ù„Ù…Ù‚ØªØ±Ø­Ø©',
+bdl:['Ø§Ù„Ù…Ù„Ù Ø§Ù„Ø£Ø³Ø§Ø³ÙŠ Ø¨ØµÙŠØºØ© Ù‚Ø§Ø¨Ù„Ø© Ù„Ù„ØªØ¹Ø¯ÙŠÙ„','Ø¬ÙˆÙ„ØªÙŠÙ† ØªØ¹Ø¯ÙŠÙ„','Ø§Ù„Ù…Ù„ÙØ§Øª Ø§Ù„Ù†Ù‡Ø§Ø¦ÙŠØ© Ù„Ù„Ø·Ø¨Ø§Ø¹Ø© ÙˆØ§Ù„ÙˆÙŠØ¨'],bsy:'Ø¬Ø±ÙŠØ¡ØŒ Ø£Ù„ÙˆØ§Ù† Ø²Ø§Ù‡ÙŠØ©ØŒ Ø´Ø¨Ø§Ø¨ÙŠØŒ Ø£Ø´ÙƒØ§Ù„ ÙˆØ§Ø¶Ø­Ø©',bdy:'5 Ø£ÙŠØ§Ù… Ø¹Ù…Ù„',
+send:'Ø§Ø¨Ø¹Øª Ø§Ù„Ù€ Brief ÙˆØ§Ø¯ÙØ¹ Ø¹Ø¨Ø± Paymob',sent:'ØªÙ… Ø¥Ù†Ø´Ø§Ø¡ Ø§Ù„Ø·Ù„Ø¨. Ø¨Ø§Ù†ØªØ¸Ø§Ø± ØªØ£ÙƒÙŠØ¯ Paymob.',
+ordT:'Ø·Ù„Ø¨Ø§ØªÙŠ',rel:'ØªØ­ÙˆÙŠÙ„ ØªÙ„Ù‚Ø§Ø¦ÙŠ Ø¨Ø¹Ø¯',hrs:'Ø³Ø§Ø¹Ø©',wa:'Ù‡Ù†Ø¨Ø¹ØªÙ„Ùƒ ØªØ°ÙƒÙŠØ± ÙˆØ§ØªØ³Ø§Ø¨ Ù‚Ø¨Ù„ Ø§Ù„ØªØ­ÙˆÙŠÙ„ Ø¨Ù€ 12 Ø³Ø§Ø¹Ø©.',
+vn:'Ù…Ù„Ø§Ø­Ø¸Ø© ØµÙˆØªÙŠØ© Ù…Ù† ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©',conf:'ØªØ£ÙƒÙŠØ¯ Ø§Ù„Ø§Ø³ØªÙ„Ø§Ù…',rev:'Ø§Ø·Ù„Ø¨ ØªØ¹Ø¯ÙŠÙ„',dsp:'Ø§ÙØªØ­ Ù†Ø²Ø§Ø¹',
+dspd:'Ø§Ù„ÙÙ„ÙˆØ³ Ø§ØªØ¬Ù…Ù‘Ø¯Øª. Ø§Ù„Ø£Ø¯Ù…Ù† Ù‡ÙŠØ±Ø§Ø¬Ø¹ Ø§Ù„Ù…Ø­Ø§Ø¯Ø«Ø© ÙˆØ§Ù„Ù…Ù„ÙØ§Øª ÙˆØ§Ù„Ù€ Brief.',revd:'ØªÙ… Ø·Ù„Ø¨ Ø§Ù„ØªØ¹Ø¯ÙŠÙ„. Ø§Ù„Ø¹Ø¯Ø§Ø¯ Ù…ØªÙˆÙ‚Ù.',
+rld:'ØªÙ… ØªØ­ÙˆÙŠÙ„ Ø§Ù„ÙÙ„ÙˆØ³ Ù„ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©.',paid:'Paymob Ø£ÙƒØ¯ Ø§Ù„Ø¯ÙØ¹. ÙÙ„ÙˆØ³Ùƒ Ø¯Ù„ÙˆÙ‚ØªÙŠ ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†.',
+rlT:'ÙÙŠØ¯ÙŠÙˆÙ‡Ø§Øª Ù‚ØµÙŠØ±Ø© Ù…Ù† Ù…ÙˆØ§Ù‡Ø¨ Ø­Ù‚ÙŠÙ‚ÙŠØ©',galT:'Skillora Gallery',like:'Ø¥Ø¹Ø¬Ø§Ø¨',ord:'Ø§Ø·Ù„Ø¨ Ø²ÙŠ ÙƒØ¯Ù‡',
+lgT:'Ø£Ù‡Ù„Ø§ Ø¨ÙŠÙƒ ØªØ§Ù†ÙŠ',em:'Ø§Ù„Ø¨Ø±ÙŠØ¯ Ø§Ù„Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ',pw:'ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ±',cont:'Ù…ØªØ§Ø¨Ø¹Ø©',otpT:'Ø§ÙƒØªØ¨ Ø§Ù„ÙƒÙˆØ¯ Ø§Ù„Ù„ÙŠ ÙˆØµÙ„Ùƒ Ø¹Ù„Ù‰ Ø§Ù„Ø¥ÙŠÙ…ÙŠÙ„',otpH:'Ø§Ù„ÙƒÙˆØ¯ ØµØ§Ù„Ø­ 10 Ø¯Ù‚Ø§Ø¦Ù‚.',
+fr:'ÙŠØ¨Ø¯Ø£ Ù…Ù†',signup:'Ø¥Ù†Ø´Ø§Ø¡ Ø­Ø³Ø§Ø¨',logout:'Ø®Ø±ÙˆØ¬',rgT:'Ø£Ù†Ø´Ø¦ Ø­Ø³Ø§Ø¨Ùƒ',rgS:'Ø§Ù†Ø¶Ù… Ù„Ø³ÙƒÙŠÙ„ÙˆØ±Ø§ Ù„ØªÙˆØ¸Ù‘Ù Ù…Ù‡Ø§Ø±Ø© Ø£Ùˆ ØªØ¹Ø±Ø¶ Ù…Ù‡Ø§Ø±ØªÙƒ.',iHire:'Ø¹Ø§ÙŠØ² Ø£ÙˆØ¸Ù‘Ù',iHireD:'Ø§Ø¯ÙˆØ± Ø¹Ù„Ù‰ Ø®Ø¯Ù…Ø§Øª Ù…ÙˆØ«ÙˆÙ‚Ø© ÙˆØ§Ø·Ù„Ø¨Ù‡Ø§',iWork:'Ø¹Ø§ÙŠØ² Ø£Ø´ØªØºÙ„',iWorkD:'Ø§Ø¹Ø±Ø¶ Ù…Ù‡Ø§Ø±ØªÙŠ ÙˆØ§Ù‚Ø¨Ø¶ Ø¨Ø£Ù…Ø§Ù†',nameL:'Ø§Ù„Ø§Ø³Ù… Ø¨Ø§Ù„ÙƒØ§Ù…Ù„',terms1:'Ø£ÙˆØ§ÙÙ‚ Ø¹Ù„Ù‰ Ø§Ù„Ø´Ø±ÙˆØ· ÙˆØ³ÙŠØ§Ø³Ø© Ø§Ù„Ø®ØµÙˆØµÙŠØ©',haveAcc:'Ø¹Ù†Ø¯Ùƒ Ø­Ø³Ø§Ø¨ØŸ',noAcc:'Ø¬Ø¯ÙŠØ¯ Ø¹Ù„Ù‰ Ø³ÙƒÙŠÙ„ÙˆØ±Ø§ØŸ',create:'Ø¥Ù†Ø´Ø§Ø¡ Ø§Ù„Ø­Ø³Ø§Ø¨',or:'Ø£Ùˆ',google:'Ø§Ù„Ù…ØªØ§Ø¨Ø¹Ø© Ø¨Ø­Ø³Ø§Ø¨ Ø¬ÙˆØ¬Ù„',socialD:'Ø§Ù„Ø¯Ø®ÙˆÙ„ Ø¨Ø¬ÙˆØ¬Ù„ Ù…Ø­ØªØ§Ø¬ Ø¥Ø¹Ø¯Ø§Ø¯ OAuth ÙÙŠ Ø§Ù„Ø¨Ø§Ùƒ Ø¥Ù†Ø¯. ØªØ¬Ø±ÙŠØ¨ÙŠ ÙÙ‚Ø·.',pwShow:'Ø¥Ø¸Ù‡Ø§Ø±',pwHide:'Ø¥Ø®ÙØ§Ø¡',strength:['Ø¶Ø¹ÙŠÙØ© Ø¬Ø¯Ø§','Ø¶Ø¹ÙŠÙØ©','Ù…Ù‚Ø¨ÙˆÙ„Ø©','Ù‚ÙˆÙŠØ©','Ù‚ÙˆÙŠØ© Ø¬Ø¯Ø§'],rules:'Ø§Ø³ØªØ®Ø¯Ù… Ù…Ù† 8 Ù„Ù€ 26 Ø­Ø±Ù: Ø­Ø±ÙˆÙ ÙƒØ¨ÙŠØ±Ø© ÙˆØµØºÙŠØ±Ø© ÙˆØ±Ù‚Ù… ÙˆØ±Ù…Ø² ÙˆØ§Ø­Ø¯ Ù…Ù† @ # $ ! % * ? &',errEmail:'Ø§ÙƒØªØ¨ Ø¨Ø±ÙŠØ¯ Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ ØµØ­ÙŠØ­.',errPw:'Ø§Ø³ØªØ®Ø¯Ù… Ù…Ù† 8 Ù„Ù€ 26 Ø­Ø±Ù: Ø­Ø±ÙˆÙ ÙƒØ¨ÙŠØ±Ø© ÙˆØµØºÙŠØ±Ø© ÙˆØ±Ù‚Ù… ÙˆØ±Ù…Ø² ÙˆØ§Ø­Ø¯ Ù…Ù† @ # $ ! % * ? &',errName:'Ø§ÙƒØªØ¨ Ø§Ø³Ù…Ùƒ.',errTerms:'ÙˆØ§ÙÙ‚ Ø¹Ù„Ù‰ Ø§Ù„Ø´Ø±ÙˆØ· Ù„Ù„Ù…ØªØ§Ø¨Ø¹Ø©.',errExists:'Ø§Ù„Ø¨Ø±ÙŠØ¯ Ø¯Ù‡ Ù…Ø³Ø¬Ù„ Ù‚Ø¨Ù„ ÙƒØ¯Ù‡. Ø³Ø¬Ù‘Ù„ Ø¯Ø®ÙˆÙ„ Ø¨Ø¯Ù„ ÙƒØ¯Ù‡.',errCred:'Ø§Ù„Ø¨Ø±ÙŠØ¯ Ø£Ùˆ ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ± ØºÙŠØ± ØµØ­ÙŠØ­Ø©.',errLock:'Ù…Ø­Ø§ÙˆÙ„Ø§Øª ÙƒØªÙŠØ±. Ø¬Ø±Ù‘Ø¨ Ø¨Ø¹Ø¯ 30 Ø«Ø§Ù†ÙŠØ©.',remember:'ØªØ°ÙƒØ±Ù†ÙŠ',forgot:'Ù†Ø³ÙŠØª ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ±ØŸ',vfT:'Ø£ÙƒÙ‘Ø¯ Ø¨Ø±ÙŠØ¯Ùƒ Ø§Ù„Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ',vfD:'Ø¨Ø¹ØªÙ†Ø§ ÙƒÙˆØ¯ Ù…Ù† 6 Ø£Ø±Ù‚Ø§Ù… Ø¹Ù„Ù‰',vfDemo:'ÙƒÙˆØ¯ Ø§Ù„ØªØ¬Ø±Ø¨Ø©: 123456',vfBtn:'ØªØ£ÙƒÙŠØ¯ ÙˆÙ…ØªØ§Ø¨Ø¹Ø©',resend:'Ø¥Ø¹Ø§Ø¯Ø© Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„ÙƒÙˆØ¯',resendIn:'Ø¥Ø¹Ø§Ø¯Ø© Ø§Ù„Ø¥Ø±Ø³Ø§Ù„ Ø¨Ø¹Ø¯',secs:'Ø«',errCode:'Ø§Ù„ÙƒÙˆØ¯ ØºÙ„Ø·. Ø¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ.',errTries:'Ù…Ø­Ø§ÙˆÙ„Ø§Øª ØºÙ„Ø· ÙƒØªÙŠØ±. Ø§Ø·Ù„Ø¨ ÙƒÙˆØ¯ Ø¬Ø¯ÙŠØ¯.',codeSent:'Ø§ØªØ¨Ø¹Øª ÙƒÙˆØ¯ Ø¬Ø¯ÙŠØ¯.',fgT:'Ø¥Ø¹Ø§Ø¯Ø© ØªØ¹ÙŠÙŠÙ† ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ±',fgD:'Ø§ÙƒØªØ¨ Ø¨Ø±ÙŠØ¯Ùƒ ÙˆÙ‡Ù†Ø¨Ø¹ØªÙ„Ùƒ ÙƒÙˆØ¯.',sendCode:'Ø§Ø¨Ø¹Øª Ø§Ù„ÙƒÙˆØ¯',code:'Ø§Ù„ÙƒÙˆØ¯',newPw:'ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ± Ø§Ù„Ø¬Ø¯ÙŠØ¯Ø©',save:'Ø­ÙØ¸ ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ±',pwDone:'ØªÙ… ØªØºÙŠÙŠØ± ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ±. ØªÙ‚Ø¯Ø± ØªØ³Ø¬Ù‘Ù„ Ø¯Ø®ÙˆÙ„ Ø¯Ù„ÙˆÙ‚ØªÙŠ.',obT:'Ø¬Ù‡Ù‘Ø² Ø¨Ø±ÙˆÙØ§ÙŠÙ„Ùƒ ÙƒØµØ§Ø­Ø¨ Ù…Ù‡Ø§Ø±Ø©',obD:'Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡ Ø¨ÙŠØ´ÙˆÙÙˆØ§ Ø¯Ù‡ Ø§Ù„Ø£ÙˆÙ„. ØªÙ‚Ø¯Ø± ØªØ¹Ø¯Ù‘Ù„Ù‡ Ø¨Ø¹Ø¯ÙŠÙ†.',skills:'Ù…Ù‡Ø§Ø±Ø§ØªÙƒ',bio:'Ù†Ø¨Ø°Ø© Ù‚ØµÙŠØ±Ø©',city:'Ø§Ù„Ù…Ø¯ÙŠÙ†Ø©',finish:'Ø¥Ù†Ù‡Ø§Ø¡',skip:'ØªØ®Ø·ÙŠ Ø¯Ù„ÙˆÙ‚ØªÙŠ',welcome:'Ø£Ù‡Ù„Ø§ Ø¨ÙŠÙƒ ÙÙŠ Ø³ÙƒÙŠÙ„ÙˆØ±Ø§',need:'Ø³Ø¬Ù‘Ù„ Ø¯Ø®ÙˆÙ„ Ù„Ù„Ù…ØªØ§Ø¨Ø¹Ø©.',out:'ØªÙ… ØªØ³Ø¬ÙŠÙ„ Ø§Ù„Ø®Ø±ÙˆØ¬.'}};
 
 // Strings for the pages added in the React port (order flow, payment policy)
 Object.assign(L.en, {
@@ -49,13 +49,13 @@ Object.assign(L.en, {
   notFound: 'Page not found', back: 'Back to home', loading: 'Loading...', total: 'Total',
 });
 Object.assign(L.ar, {
-  orderSteps: ['تم إرسال الـ Brief', 'تم القبول', 'تم الدفع (ضمان)', 'تم التسليم', 'مكتمل'],
-  briefSend: 'ابعت الـ Brief (بدون دفع دلوقتي)', briefSent: 'تم إرسال الـ Brief. هتدفع بعد ما صاحب المهارة يقبل.',
-  payT: 'الدفع الآمن', policyT: 'وثيقة الدفع',
-  policy: ['مبلغك بيتحجز في الضمان وبيتحول لصاحب المهارة بعد ما تأكد الاستلام.', 'لو معملتش حاجة 48 ساعة بعد التسليم، الفلوس بتتحول تلقائيا.', 'تقدر تلغي مجانا قبل الدفع.', 'بعد الدفع، الإلغاء بيحتاج تذكرة. لو اتوافق عليه بتسترد المبلغ بعد خصم الرسوم الإدارية.'],
-  agree: 'قرأت وثيقة الدفع وأوافق عليها', needAgree: 'وافق على وثيقة الدفع للمتابعة.',
-  payNow: 'ادفع عبر Paymob', toPay: 'اذهب للدفع', cancelO: 'إلغاء الطلب', cancelled: 'تم إلغاء الطلب.', demoAcc: 'تجربة: صاحب المهارة يقبل',
-  waitT: 'بانتظار قبول صاحب المهارة للـ Brief.', notFound: 'الصفحة غير موجودة', back: 'الرجوع للرئيسية', loading: 'جاري التحميل...', total: 'الإجمالي',
+  orderSteps: ['ØªÙ… Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„Ù€ Brief', 'ØªÙ… Ø§Ù„Ù‚Ø¨ÙˆÙ„', 'ØªÙ… Ø§Ù„Ø¯ÙØ¹ (Ø¶Ù…Ø§Ù†)', 'ØªÙ… Ø§Ù„ØªØ³Ù„ÙŠÙ…', 'Ù…ÙƒØªÙ…Ù„'],
+  briefSend: 'Ø§Ø¨Ø¹Øª Ø§Ù„Ù€ Brief (Ø¨Ø¯ÙˆÙ† Ø¯ÙØ¹ Ø¯Ù„ÙˆÙ‚ØªÙŠ)', briefSent: 'ØªÙ… Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„Ù€ Brief. Ù‡ØªØ¯ÙØ¹ Ø¨Ø¹Ø¯ Ù…Ø§ ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© ÙŠÙ‚Ø¨Ù„.',
+  payT: 'Ø§Ù„Ø¯ÙØ¹ Ø§Ù„Ø¢Ù…Ù†', policyT: 'ÙˆØ«ÙŠÙ‚Ø© Ø§Ù„Ø¯ÙØ¹',
+  policy: ['Ù…Ø¨Ù„ØºÙƒ Ø¨ÙŠØªØ­Ø¬Ø² ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù† ÙˆØ¨ÙŠØªØ­ÙˆÙ„ Ù„ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© Ø¨Ø¹Ø¯ Ù…Ø§ ØªØ£ÙƒØ¯ Ø§Ù„Ø§Ø³ØªÙ„Ø§Ù….', 'Ù„Ùˆ Ù…Ø¹Ù…Ù„ØªØ´ Ø­Ø§Ø¬Ø© 48 Ø³Ø§Ø¹Ø© Ø¨Ø¹Ø¯ Ø§Ù„ØªØ³Ù„ÙŠÙ…ØŒ Ø§Ù„ÙÙ„ÙˆØ³ Ø¨ØªØªØ­ÙˆÙ„ ØªÙ„Ù‚Ø§Ø¦ÙŠØ§.', 'ØªÙ‚Ø¯Ø± ØªÙ„ØºÙŠ Ù…Ø¬Ø§Ù†Ø§ Ù‚Ø¨Ù„ Ø§Ù„Ø¯ÙØ¹.', 'Ø¨Ø¹Ø¯ Ø§Ù„Ø¯ÙØ¹ØŒ Ø§Ù„Ø¥Ù„ØºØ§Ø¡ Ø¨ÙŠØ­ØªØ§Ø¬ ØªØ°ÙƒØ±Ø©. Ù„Ùˆ Ø§ØªÙˆØ§ÙÙ‚ Ø¹Ù„ÙŠÙ‡ Ø¨ØªØ³ØªØ±Ø¯ Ø§Ù„Ù…Ø¨Ù„Øº Ø¨Ø¹Ø¯ Ø®ØµÙ… Ø§Ù„Ø±Ø³ÙˆÙ… Ø§Ù„Ø¥Ø¯Ø§Ø±ÙŠØ©.'],
+  agree: 'Ù‚Ø±Ø£Øª ÙˆØ«ÙŠÙ‚Ø© Ø§Ù„Ø¯ÙØ¹ ÙˆØ£ÙˆØ§ÙÙ‚ Ø¹Ù„ÙŠÙ‡Ø§', needAgree: 'ÙˆØ§ÙÙ‚ Ø¹Ù„Ù‰ ÙˆØ«ÙŠÙ‚Ø© Ø§Ù„Ø¯ÙØ¹ Ù„Ù„Ù…ØªØ§Ø¨Ø¹Ø©.',
+  payNow: 'Ø§Ø¯ÙØ¹ Ø¹Ø¨Ø± Paymob', toPay: 'Ø§Ø°Ù‡Ø¨ Ù„Ù„Ø¯ÙØ¹', cancelO: 'Ø¥Ù„ØºØ§Ø¡ Ø§Ù„Ø·Ù„Ø¨', cancelled: 'ØªÙ… Ø¥Ù„ØºØ§Ø¡ Ø§Ù„Ø·Ù„Ø¨.', demoAcc: 'ØªØ¬Ø±Ø¨Ø©: ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© ÙŠÙ‚Ø¨Ù„',
+  waitT: 'Ø¨Ø§Ù†ØªØ¸Ø§Ø± Ù‚Ø¨ÙˆÙ„ ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© Ù„Ù„Ù€ Brief.', notFound: 'Ø§Ù„ØµÙØ­Ø© ØºÙŠØ± Ù…ÙˆØ¬ÙˆØ¯Ø©', back: 'Ø§Ù„Ø±Ø¬ÙˆØ¹ Ù„Ù„Ø±Ø¦ÙŠØ³ÙŠØ©', loading: 'Ø¬Ø§Ø±ÙŠ Ø§Ù„ØªØ­Ù…ÙŠÙ„...', total: 'Ø§Ù„Ø¥Ø¬Ù…Ø§Ù„ÙŠ',
 });
 
 // Strings for profile, tickets, talent and admin pages (documentation sections 6.3 to 6.8)
@@ -70,7 +70,7 @@ Object.assign(L.en, {
   errName4: 'Enter your full four-part name.', errPhone: 'Enter an Egyptian mobile number (11 digits).', errJob: 'Write your profession.', errBio: 'Write at least 20 characters about your work.', errNid: 'Enter a valid 14-digit national ID.', errIdImg: 'Upload both ID photos (JPG, PNG or WebP, up to 5MB each).',
   appSent: 'Request sent. We will review it soon.', fullName4: 'Full name (four parts)', phone: 'Phone number', job: 'Profession', others: 'Other', otherJob: 'Your profession', nid: 'National ID number', idFront: 'ID photo, front', idBack: 'ID photo, back', extraFiles: 'CV or previous work (optional)',
   privacyNote: 'Your national ID and ID photos are private. Only the admin team can see them.', consent: 'I agree to the processing of my ID data for verification.', submitApp: 'Send request',
-  chatT: 'Chat', noMsgs: 'No messages yet.', ost: { brief_sent: 'Brief sent', awaiting_payment: 'Awaiting payment', in_escrow: 'In escrow', delivered: 'Delivered', completed: 'Completed', cancelled: 'Cancelled', refunded: 'Refunded' },
+  chatT: 'Chat', noMsgs: 'No messages yet.', ost: { brief_sent: 'Brief sent', awaiting_payment: 'Awaiting payment', in_escrow: 'In escrow', delivered: 'Delivered', completed: 'Completed', cancelled: 'Cancelled', refunded: 'Refunded', disputed: 'Disputed' },
   confirmDel: 'Delete this service?', addService: 'Add a service', noServices: 'You have not added any service yet.', delete: 'Delete', titleEn: 'Title (English)', titleAr: 'Title (Arabic)', category: 'Category', photos: 'Photo', publish: 'Publish',
   oracleT: 'Suggested price', oracleD: 'Typical prices for this category on Skillora. Only you can see this.', budget: 'Budget', balanced: 'Balanced', premium: 'Premium', lowPrice: 'Your price is far below the market. Check it before publishing.',
   chat: 'Chat', client: 'Client', acceptBrief: 'Accept brief', awaitPay: 'Waiting for the client to pay.', deliverWork: 'Deliver the work', noOrders: 'No orders yet.', order: 'Order',
@@ -80,32 +80,32 @@ Object.assign(L.en, {
   reqCancel: 'Request cancellation', refunded: 'Order refunded after an approved cancellation.',
 });
 Object.assign(L.ar, {
-  nTickets: 'التذاكر', nMyServices: 'خدماتي', nClients: 'عملائي', nEarn: 'الأرباح', nDash: 'لوحة التحكم', nAllOrders: 'كل الطلبات', nApps: 'طلبات الانضمام', nProfile: 'الملف الشخصي',
-  ast: { none: 'لم يتقدم', pending: 'قيد المراجعة', approved: 'معتمد', rejected: 'مرفوض' }, gateMsg: 'تقدر تنشر خدمات وتستقبل طلبات بعد ما الأدمن يعتمد حسابك.', applyNow: 'قدّم كصاحب مهارة',
-  errImg: 'استخدم صورة JPG أو PNG أو WebP حتى 2MB.', saved: 'تم الحفظ.', changePhoto: 'تغيير الصورة', save2: 'حفظ التعديلات', settings: 'الإعدادات', language: 'اللغة', themeBtn: 'فاتح / داكن', accStatus: 'حالة الحساب', rating: 'التقييم', reviewsT: 'التقييمات',
-  tst: { open: 'مفتوحة', in_progress: 'قيد المعالجة', closed: 'مغلقة' }, ttype: { support: 'دعم فني', cancellation: 'طلب إلغاء', dispute: 'نزاع' },
-  newTicket: 'تذكرة جديدة', subject: 'الموضوع', type: 'النوع', status: 'الحالة', updated: 'آخر تحديث', noTickets: 'مفيش تذاكر لسه.', relOrder: 'الطلب المرتبط', refundEst: 'المبلغ المتوقع استرداده', price: 'السعر', adminFee: 'الرسوم الإدارية', refund: 'المسترد', refundNote: 'لو الأدمن وافق، بتسترد السعر بعد خصم الرسوم الإدارية.',
-  message: 'الرسالة', send: 'إرسال', needOrder: 'اختر الطلب المرتبط.', errBrief: 'اكتب اللي محتاجه في 10 حروف على الأقل.', errSocialCancel: 'تم إلغاء الدخول.', errSocialOff: 'طريقة الدخول دي لسه مش متفعّلة. ادخل بالإيميل وكلمة السر دلوقتي.', errSocialLoad: 'مقدرناش نفتح نافذة الدخول. اتأكد من الإنترنت وجرّب تاني.', errCover: 'اكتب 20 حرف على الأقل عشان العميل يعرف ليه إنت مناسب.', needText: 'املأ كل الحقول.', ticketSent: 'تم إرسال التذكرة.', support: 'الدعم', confirmClose: 'إغلاق التذكرة؟ التذكرة المغلقة لا يمكن إعادة فتحها.', approveRefund: 'الموافقة على الاسترداد', decline: 'رفض', closedNote: 'التذكرة مغلقة ولا يمكن إعادة فتحها. تقدر تفتح تذكرة جديدة.', tClosed: 'التذكرة مغلقة.',
-  applyT: 'انضم كصاحب مهارة', applyD: 'عرّفنا بشغلك. الفريق بيراجع كل طلب.', pendingMsg: 'بنراجع طلبك. هنبلغك لما يتم اعتماده.',
-  errName4: 'اكتب اسمك رباعي.', errPhone: 'اكتب رقم موبايل مصري (11 رقم).', errJob: 'اكتب مهنتك.', errBio: 'اكتب 20 حرف على الأقل عن شغلك.', errNid: 'اكتب رقم قومي صحيح من 14 رقم.', errIdImg: 'ارفع صورتي البطاقة (JPG أو PNG أو WebP حتى 5MB لكل صورة).',
-  appSent: 'تم إرسال الطلب. هنراجعه قريبا.', fullName4: 'الاسم الرباعي', phone: 'رقم الهاتف', job: 'المهنة', others: 'أخرى', otherJob: 'اكتب مهنتك', nid: 'الرقم القومي', idFront: 'صورة البطاقة (وجه)', idBack: 'صورة البطاقة (ظهر)', extraFiles: 'سيرة ذاتية أو أعمال سابقة (اختياري)',
-  privacyNote: 'الرقم القومي وصور البطاقة خاصة. فريق الإدارة فقط هو اللي يشوفها.', consent: 'أوافق على معالجة بيانات بطاقتي للتحقق.', submitApp: 'إرسال الطلب',
-  chatT: 'المحادثة', noMsgs: 'مفيش رسائل لسه.', ost: { brief_sent: 'تم إرسال الـ Brief', awaiting_payment: 'بانتظار الدفع', in_escrow: 'في الضمان', delivered: 'تم التسليم', completed: 'مكتمل', cancelled: 'ملغي', refunded: 'تم الاسترداد' },
-  confirmDel: 'حذف الخدمة؟', addService: 'إضافة خدمة', noServices: 'لسه مضفتش أي خدمة.', delete: 'حذف', titleEn: 'العنوان (إنجليزي)', titleAr: 'العنوان (عربي)', category: 'الفئة', photos: 'صورة', publish: 'نشر',
-  oracleT: 'السعر المقترح', oracleD: 'الأسعار المعتادة لهذه الفئة على سكيلورا. أنت فقط اللي بتشوفها.', budget: 'اقتصادي', balanced: 'متوازن', premium: 'مميز', lowPrice: 'سعرك أقل بكتير من السوق. راجعه قبل النشر.',
-  chat: 'المحادثة', client: 'العميل', acceptBrief: 'قبول الـ Brief', awaitPay: 'بانتظار دفع العميل.', deliverWork: 'تسليم الشغل', noOrders: 'مفيش طلبات لسه.', order: 'الطلب',
-  last30: 'آخر 30 يوم', lastYear: 'آخر سنة', allTime: 'كل الوقت', paidOut: 'تم تحويله', held: 'محجوز في الضمان', commission: 'العمولة', net: 'الصافي', date: 'التاريخ',
-  today: 'اليوم', last7: 'آخر 7 أيام', sinceLaunch: 'منذ الإطلاق', totalOrders: 'الطلبات', vsPrev: 'مقارنة بالفترة السابقة', openTickets: 'تذاكر مفتوحة', ordersOverTime: 'الطلبات عبر الزمن', byStatus: 'الطلبات حسب الحالة',
-  service: 'الخدمة', talent: 'صاحب المهارة', hide: 'إخفاء', review: 'مراجعة', rejectReason: 'سبب الرفض (يظهر لصاحب المهارة)', approve: 'اعتماد', reject: 'رفض', needReason: 'اكتب سببا من 5 أحرف على الأقل.',
-  reqCancel: 'طلب إلغاء', refunded: 'تم استرداد الطلب بعد الموافقة على الإلغاء.',
+  nTickets: 'Ø§Ù„ØªØ°Ø§ÙƒØ±', nMyServices: 'Ø®Ø¯Ù…Ø§ØªÙŠ', nClients: 'Ø¹Ù…Ù„Ø§Ø¦ÙŠ', nEarn: 'Ø§Ù„Ø£Ø±Ø¨Ø§Ø­', nDash: 'Ù„ÙˆØ­Ø© Ø§Ù„ØªØ­ÙƒÙ…', nAllOrders: 'ÙƒÙ„ Ø§Ù„Ø·Ù„Ø¨Ø§Øª', nApps: 'Ø·Ù„Ø¨Ø§Øª Ø§Ù„Ø§Ù†Ø¶Ù…Ø§Ù…', nProfile: 'Ø§Ù„Ù…Ù„Ù Ø§Ù„Ø´Ø®ØµÙŠ',
+  ast: { none: 'Ù„Ù… ÙŠØªÙ‚Ø¯Ù…', pending: 'Ù‚ÙŠØ¯ Ø§Ù„Ù…Ø±Ø§Ø¬Ø¹Ø©', approved: 'Ù…Ø¹ØªÙ…Ø¯', rejected: 'Ù…Ø±ÙÙˆØ¶' }, gateMsg: 'ØªÙ‚Ø¯Ø± ØªÙ†Ø´Ø± Ø®Ø¯Ù…Ø§Øª ÙˆØªØ³ØªÙ‚Ø¨Ù„ Ø·Ù„Ø¨Ø§Øª Ø¨Ø¹Ø¯ Ù…Ø§ Ø§Ù„Ø£Ø¯Ù…Ù† ÙŠØ¹ØªÙ…Ø¯ Ø­Ø³Ø§Ø¨Ùƒ.', applyNow: 'Ù‚Ø¯Ù‘Ù… ÙƒØµØ§Ø­Ø¨ Ù…Ù‡Ø§Ø±Ø©',
+  errImg: 'Ø§Ø³ØªØ®Ø¯Ù… ØµÙˆØ±Ø© JPG Ø£Ùˆ PNG Ø£Ùˆ WebP Ø­ØªÙ‰ 2MB.', saved: 'ØªÙ… Ø§Ù„Ø­ÙØ¸.', changePhoto: 'ØªØºÙŠÙŠØ± Ø§Ù„ØµÙˆØ±Ø©', save2: 'Ø­ÙØ¸ Ø§Ù„ØªØ¹Ø¯ÙŠÙ„Ø§Øª', settings: 'Ø§Ù„Ø¥Ø¹Ø¯Ø§Ø¯Ø§Øª', language: 'Ø§Ù„Ù„ØºØ©', themeBtn: 'ÙØ§ØªØ­ / Ø¯Ø§ÙƒÙ†', accStatus: 'Ø­Ø§Ù„Ø© Ø§Ù„Ø­Ø³Ø§Ø¨', rating: 'Ø§Ù„ØªÙ‚ÙŠÙŠÙ…', reviewsT: 'Ø§Ù„ØªÙ‚ÙŠÙŠÙ…Ø§Øª',
+  tst: { open: 'Ù…ÙØªÙˆØ­Ø©', in_progress: 'Ù‚ÙŠØ¯ Ø§Ù„Ù…Ø¹Ø§Ù„Ø¬Ø©', closed: 'Ù…ØºÙ„Ù‚Ø©' }, ttype: { support: 'Ø¯Ø¹Ù… ÙÙ†ÙŠ', cancellation: 'Ø·Ù„Ø¨ Ø¥Ù„ØºØ§Ø¡', dispute: 'Ù†Ø²Ø§Ø¹' },
+  newTicket: 'ØªØ°ÙƒØ±Ø© Ø¬Ø¯ÙŠØ¯Ø©', subject: 'Ø§Ù„Ù…ÙˆØ¶ÙˆØ¹', type: 'Ø§Ù„Ù†ÙˆØ¹', status: 'Ø§Ù„Ø­Ø§Ù„Ø©', updated: 'Ø¢Ø®Ø± ØªØ­Ø¯ÙŠØ«', noTickets: 'Ù…ÙÙŠØ´ ØªØ°Ø§ÙƒØ± Ù„Ø³Ù‡.', relOrder: 'Ø§Ù„Ø·Ù„Ø¨ Ø§Ù„Ù…Ø±ØªØ¨Ø·', refundEst: 'Ø§Ù„Ù…Ø¨Ù„Øº Ø§Ù„Ù…ØªÙˆÙ‚Ø¹ Ø§Ø³ØªØ±Ø¯Ø§Ø¯Ù‡', price: 'Ø§Ù„Ø³Ø¹Ø±', adminFee: 'Ø§Ù„Ø±Ø³ÙˆÙ… Ø§Ù„Ø¥Ø¯Ø§Ø±ÙŠØ©', refund: 'Ø§Ù„Ù…Ø³ØªØ±Ø¯', refundNote: 'Ù„Ùˆ Ø§Ù„Ø£Ø¯Ù…Ù† ÙˆØ§ÙÙ‚ØŒ Ø¨ØªØ³ØªØ±Ø¯ Ø§Ù„Ø³Ø¹Ø± Ø¨Ø¹Ø¯ Ø®ØµÙ… Ø§Ù„Ø±Ø³ÙˆÙ… Ø§Ù„Ø¥Ø¯Ø§Ø±ÙŠØ©.',
+  message: 'Ø§Ù„Ø±Ø³Ø§Ù„Ø©', send: 'Ø¥Ø±Ø³Ø§Ù„', needOrder: 'Ø§Ø®ØªØ± Ø§Ù„Ø·Ù„Ø¨ Ø§Ù„Ù…Ø±ØªØ¨Ø·.', errBrief: 'Ø§ÙƒØªØ¨ Ø§Ù„Ù„ÙŠ Ù…Ø­ØªØ§Ø¬Ù‡ ÙÙŠ 10 Ø­Ø±ÙˆÙ Ø¹Ù„Ù‰ Ø§Ù„Ø£Ù‚Ù„.', errSocialCancel: 'ØªÙ… Ø¥Ù„ØºØ§Ø¡ Ø§Ù„Ø¯Ø®ÙˆÙ„.', errSocialOff: 'Ø·Ø±ÙŠÙ‚Ø© Ø§Ù„Ø¯Ø®ÙˆÙ„ Ø¯ÙŠ Ù„Ø³Ù‡ Ù…Ø´ Ù…ØªÙØ¹Ù‘Ù„Ø©. Ø§Ø¯Ø®Ù„ Ø¨Ø§Ù„Ø¥ÙŠÙ…ÙŠÙ„ ÙˆÙƒÙ„Ù…Ø© Ø§Ù„Ø³Ø± Ø¯Ù„ÙˆÙ‚ØªÙŠ.', errSocialLoad: 'Ù…Ù‚Ø¯Ø±Ù†Ø§Ø´ Ù†ÙØªØ­ Ù†Ø§ÙØ°Ø© Ø§Ù„Ø¯Ø®ÙˆÙ„. Ø§ØªØ£ÙƒØ¯ Ù…Ù† Ø§Ù„Ø¥Ù†ØªØ±Ù†Øª ÙˆØ¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ.', errCover: 'Ø§ÙƒØªØ¨ 20 Ø­Ø±Ù Ø¹Ù„Ù‰ Ø§Ù„Ø£Ù‚Ù„ Ø¹Ø´Ø§Ù† Ø§Ù„Ø¹Ù…ÙŠÙ„ ÙŠØ¹Ø±Ù Ù„ÙŠÙ‡ Ø¥Ù†Øª Ù…Ù†Ø§Ø³Ø¨.', needText: 'Ø§Ù…Ù„Ø£ ÙƒÙ„ Ø§Ù„Ø­Ù‚ÙˆÙ„.', ticketSent: 'ØªÙ… Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„ØªØ°ÙƒØ±Ø©.', support: 'Ø§Ù„Ø¯Ø¹Ù…', confirmClose: 'Ø¥ØºÙ„Ø§Ù‚ Ø§Ù„ØªØ°ÙƒØ±Ø©ØŸ Ø§Ù„ØªØ°ÙƒØ±Ø© Ø§Ù„Ù…ØºÙ„Ù‚Ø© Ù„Ø§ ÙŠÙ…ÙƒÙ† Ø¥Ø¹Ø§Ø¯Ø© ÙØªØ­Ù‡Ø§.', approveRefund: 'Ø§Ù„Ù…ÙˆØ§ÙÙ‚Ø© Ø¹Ù„Ù‰ Ø§Ù„Ø§Ø³ØªØ±Ø¯Ø§Ø¯', decline: 'Ø±ÙØ¶', closedNote: 'Ø§Ù„ØªØ°ÙƒØ±Ø© Ù…ØºÙ„Ù‚Ø© ÙˆÙ„Ø§ ÙŠÙ…ÙƒÙ† Ø¥Ø¹Ø§Ø¯Ø© ÙØªØ­Ù‡Ø§. ØªÙ‚Ø¯Ø± ØªÙØªØ­ ØªØ°ÙƒØ±Ø© Ø¬Ø¯ÙŠØ¯Ø©.', tClosed: 'Ø§Ù„ØªØ°ÙƒØ±Ø© Ù…ØºÙ„Ù‚Ø©.',
+  applyT: 'Ø§Ù†Ø¶Ù… ÙƒØµØ§Ø­Ø¨ Ù…Ù‡Ø§Ø±Ø©', applyD: 'Ø¹Ø±Ù‘ÙÙ†Ø§ Ø¨Ø´ØºÙ„Ùƒ. Ø§Ù„ÙØ±ÙŠÙ‚ Ø¨ÙŠØ±Ø§Ø¬Ø¹ ÙƒÙ„ Ø·Ù„Ø¨.', pendingMsg: 'Ø¨Ù†Ø±Ø§Ø¬Ø¹ Ø·Ù„Ø¨Ùƒ. Ù‡Ù†Ø¨Ù„ØºÙƒ Ù„Ù…Ø§ ÙŠØªÙ… Ø§Ø¹ØªÙ…Ø§Ø¯Ù‡.',
+  errName4: 'Ø§ÙƒØªØ¨ Ø§Ø³Ù…Ùƒ Ø±Ø¨Ø§Ø¹ÙŠ.', errPhone: 'Ø§ÙƒØªØ¨ Ø±Ù‚Ù… Ù…ÙˆØ¨Ø§ÙŠÙ„ Ù…ØµØ±ÙŠ (11 Ø±Ù‚Ù…).', errJob: 'Ø§ÙƒØªØ¨ Ù…Ù‡Ù†ØªÙƒ.', errBio: 'Ø§ÙƒØªØ¨ 20 Ø­Ø±Ù Ø¹Ù„Ù‰ Ø§Ù„Ø£Ù‚Ù„ Ø¹Ù† Ø´ØºÙ„Ùƒ.', errNid: 'Ø§ÙƒØªØ¨ Ø±Ù‚Ù… Ù‚ÙˆÙ…ÙŠ ØµØ­ÙŠØ­ Ù…Ù† 14 Ø±Ù‚Ù….', errIdImg: 'Ø§Ø±ÙØ¹ ØµÙˆØ±ØªÙŠ Ø§Ù„Ø¨Ø·Ø§Ù‚Ø© (JPG Ø£Ùˆ PNG Ø£Ùˆ WebP Ø­ØªÙ‰ 5MB Ù„ÙƒÙ„ ØµÙˆØ±Ø©).',
+  appSent: 'ØªÙ… Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„Ø·Ù„Ø¨. Ù‡Ù†Ø±Ø§Ø¬Ø¹Ù‡ Ù‚Ø±ÙŠØ¨Ø§.', fullName4: 'Ø§Ù„Ø§Ø³Ù… Ø§Ù„Ø±Ø¨Ø§Ø¹ÙŠ', phone: 'Ø±Ù‚Ù… Ø§Ù„Ù‡Ø§ØªÙ', job: 'Ø§Ù„Ù…Ù‡Ù†Ø©', others: 'Ø£Ø®Ø±Ù‰', otherJob: 'Ø§ÙƒØªØ¨ Ù…Ù‡Ù†ØªÙƒ', nid: 'Ø§Ù„Ø±Ù‚Ù… Ø§Ù„Ù‚ÙˆÙ…ÙŠ', idFront: 'ØµÙˆØ±Ø© Ø§Ù„Ø¨Ø·Ø§Ù‚Ø© (ÙˆØ¬Ù‡)', idBack: 'ØµÙˆØ±Ø© Ø§Ù„Ø¨Ø·Ø§Ù‚Ø© (Ø¸Ù‡Ø±)', extraFiles: 'Ø³ÙŠØ±Ø© Ø°Ø§ØªÙŠØ© Ø£Ùˆ Ø£Ø¹Ù…Ø§Ù„ Ø³Ø§Ø¨Ù‚Ø© (Ø§Ø®ØªÙŠØ§Ø±ÙŠ)',
+  privacyNote: 'Ø§Ù„Ø±Ù‚Ù… Ø§Ù„Ù‚ÙˆÙ…ÙŠ ÙˆØµÙˆØ± Ø§Ù„Ø¨Ø·Ø§Ù‚Ø© Ø®Ø§ØµØ©. ÙØ±ÙŠÙ‚ Ø§Ù„Ø¥Ø¯Ø§Ø±Ø© ÙÙ‚Ø· Ù‡Ùˆ Ø§Ù„Ù„ÙŠ ÙŠØ´ÙˆÙÙ‡Ø§.', consent: 'Ø£ÙˆØ§ÙÙ‚ Ø¹Ù„Ù‰ Ù…Ø¹Ø§Ù„Ø¬Ø© Ø¨ÙŠØ§Ù†Ø§Øª Ø¨Ø·Ø§Ù‚ØªÙŠ Ù„Ù„ØªØ­Ù‚Ù‚.', submitApp: 'Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„Ø·Ù„Ø¨',
+  chatT: 'Ø§Ù„Ù…Ø­Ø§Ø¯Ø«Ø©', noMsgs: 'Ù…ÙÙŠØ´ Ø±Ø³Ø§Ø¦Ù„ Ù„Ø³Ù‡.', ost: { brief_sent: 'ØªÙ… Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„Ù€ Brief', awaiting_payment: 'Ø¨Ø§Ù†ØªØ¸Ø§Ø± Ø§Ù„Ø¯ÙØ¹', in_escrow: 'ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†', delivered: 'ØªÙ… Ø§Ù„ØªØ³Ù„ÙŠÙ…', completed: 'Ù…ÙƒØªÙ…Ù„', cancelled: 'Ù…Ù„ØºÙŠ', refunded: 'ØªÙ… Ø§Ù„Ø§Ø³ØªØ±Ø¯Ø§Ø¯' },
+  confirmDel: 'Ø­Ø°Ù Ø§Ù„Ø®Ø¯Ù…Ø©ØŸ', addService: 'Ø¥Ø¶Ø§ÙØ© Ø®Ø¯Ù…Ø©', noServices: 'Ù„Ø³Ù‡ Ù…Ø¶ÙØªØ´ Ø£ÙŠ Ø®Ø¯Ù…Ø©.', delete: 'Ø­Ø°Ù', titleEn: 'Ø§Ù„Ø¹Ù†ÙˆØ§Ù† (Ø¥Ù†Ø¬Ù„ÙŠØ²ÙŠ)', titleAr: 'Ø§Ù„Ø¹Ù†ÙˆØ§Ù† (Ø¹Ø±Ø¨ÙŠ)', category: 'Ø§Ù„ÙØ¦Ø©', photos: 'ØµÙˆØ±Ø©', publish: 'Ù†Ø´Ø±',
+  oracleT: 'Ø§Ù„Ø³Ø¹Ø± Ø§Ù„Ù…Ù‚ØªØ±Ø­', oracleD: 'Ø§Ù„Ø£Ø³Ø¹Ø§Ø± Ø§Ù„Ù…Ø¹ØªØ§Ø¯Ø© Ù„Ù‡Ø°Ù‡ Ø§Ù„ÙØ¦Ø© Ø¹Ù„Ù‰ Ø³ÙƒÙŠÙ„ÙˆØ±Ø§. Ø£Ù†Øª ÙÙ‚Ø· Ø§Ù„Ù„ÙŠ Ø¨ØªØ´ÙˆÙÙ‡Ø§.', budget: 'Ø§Ù‚ØªØµØ§Ø¯ÙŠ', balanced: 'Ù…ØªÙˆØ§Ø²Ù†', premium: 'Ù…Ù…ÙŠØ²', lowPrice: 'Ø³Ø¹Ø±Ùƒ Ø£Ù‚Ù„ Ø¨ÙƒØªÙŠØ± Ù…Ù† Ø§Ù„Ø³ÙˆÙ‚. Ø±Ø§Ø¬Ø¹Ù‡ Ù‚Ø¨Ù„ Ø§Ù„Ù†Ø´Ø±.',
+  chat: 'Ø§Ù„Ù…Ø­Ø§Ø¯Ø«Ø©', client: 'Ø§Ù„Ø¹Ù…ÙŠÙ„', acceptBrief: 'Ù‚Ø¨ÙˆÙ„ Ø§Ù„Ù€ Brief', awaitPay: 'Ø¨Ø§Ù†ØªØ¸Ø§Ø± Ø¯ÙØ¹ Ø§Ù„Ø¹Ù…ÙŠÙ„.', deliverWork: 'ØªØ³Ù„ÙŠÙ… Ø§Ù„Ø´ØºÙ„', noOrders: 'Ù…ÙÙŠØ´ Ø·Ù„Ø¨Ø§Øª Ù„Ø³Ù‡.', order: 'Ø§Ù„Ø·Ù„Ø¨',
+  last30: 'Ø¢Ø®Ø± 30 ÙŠÙˆÙ…', lastYear: 'Ø¢Ø®Ø± Ø³Ù†Ø©', allTime: 'ÙƒÙ„ Ø§Ù„ÙˆÙ‚Øª', paidOut: 'ØªÙ… ØªØ­ÙˆÙŠÙ„Ù‡', held: 'Ù…Ø­Ø¬ÙˆØ² ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†', commission: 'Ø§Ù„Ø¹Ù…ÙˆÙ„Ø©', net: 'Ø§Ù„ØµØ§ÙÙŠ', date: 'Ø§Ù„ØªØ§Ø±ÙŠØ®',
+  today: 'Ø§Ù„ÙŠÙˆÙ…', last7: 'Ø¢Ø®Ø± 7 Ø£ÙŠØ§Ù…', sinceLaunch: 'Ù…Ù†Ø° Ø§Ù„Ø¥Ø·Ù„Ø§Ù‚', totalOrders: 'Ø§Ù„Ø·Ù„Ø¨Ø§Øª', vsPrev: 'Ù…Ù‚Ø§Ø±Ù†Ø© Ø¨Ø§Ù„ÙØªØ±Ø© Ø§Ù„Ø³Ø§Ø¨Ù‚Ø©', openTickets: 'ØªØ°Ø§ÙƒØ± Ù…ÙØªÙˆØ­Ø©', ordersOverTime: 'Ø§Ù„Ø·Ù„Ø¨Ø§Øª Ø¹Ø¨Ø± Ø§Ù„Ø²Ù…Ù†', byStatus: 'Ø§Ù„Ø·Ù„Ø¨Ø§Øª Ø­Ø³Ø¨ Ø§Ù„Ø­Ø§Ù„Ø©',
+  service: 'Ø§Ù„Ø®Ø¯Ù…Ø©', talent: 'ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©', hide: 'Ø¥Ø®ÙØ§Ø¡', review: 'Ù…Ø±Ø§Ø¬Ø¹Ø©', rejectReason: 'Ø³Ø¨Ø¨ Ø§Ù„Ø±ÙØ¶ (ÙŠØ¸Ù‡Ø± Ù„ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©)', approve: 'Ø§Ø¹ØªÙ…Ø§Ø¯', reject: 'Ø±ÙØ¶', needReason: 'Ø§ÙƒØªØ¨ Ø³Ø¨Ø¨Ø§ Ù…Ù† 5 Ø£Ø­Ø±Ù Ø¹Ù„Ù‰ Ø§Ù„Ø£Ù‚Ù„.',
+  reqCancel: 'Ø·Ù„Ø¨ Ø¥Ù„ØºØ§Ø¡', refunded: 'ØªÙ… Ø§Ø³ØªØ±Ø¯Ø§Ø¯ Ø§Ù„Ø·Ù„Ø¨ Ø¨Ø¹Ø¯ Ø§Ù„Ù…ÙˆØ§ÙÙ‚Ø© Ø¹Ù„Ù‰ Ø§Ù„Ø¥Ù„ØºØ§Ø¡.',
 });
 
 Object.assign(L.en, { lightMode: 'Light mode', darkMode: 'Dark mode' });
-Object.assign(L.ar, { lightMode: 'الوضع الفاتح', darkMode: 'الوضع الداكن' });
+Object.assign(L.ar, { lightMode: 'Ø§Ù„ÙˆØ¶Ø¹ Ø§Ù„ÙØ§ØªØ­', darkMode: 'Ø§Ù„ÙˆØ¶Ø¹ Ø§Ù„Ø¯Ø§ÙƒÙ†' });
 
 // Jobs, proposals, escrow dispute hold, budget suggestion
 Object.assign(L.en, {
-  nJobs: 'Jobs', nPostJob: 'Post a job', nProposals: 'My proposals', jobsSub: 'Open jobs from clients. Send a proposal in the client’s budget range.',
+  nJobs: 'Jobs', nPostJob: 'Post a job', nProposals: 'My proposals', jobsSub: 'Open jobs from clients. Send a proposal in the clientâ€™s budget range.',
   jstat: { open: 'Open', in_progress: 'In progress', completed: 'Completed', cancelled: 'Cancelled', disputed: 'Disputed' }, jobSteps: ['Open', 'In progress', 'Completed'],
   tabAll: 'All jobs', tabMine: 'My jobs', tabMineT: 'Jobs I proposed on', budgetL: 'Budget', proposalsN: 'proposals', postedOn: 'Posted', noJobs: 'No jobs match.', viewsN: 'views',
   postJobT: 'Post a job', editJobT: 'Edit job', jobTitle: 'Job title', jobDesc: 'Describe the work', jobCat: 'Category', budgetMin: 'Minimum budget', budgetMax: 'Maximum budget', publishJob: 'Post job', saveJob: 'Save changes',
@@ -121,30 +121,30 @@ Object.assign(L.en, {
   fundEsc: 'Fund escrow', fundedMsg: 'Escrow funded.', waitFund: 'Waiting for the client to fund the escrow.', deliverJob: 'Mark as delivered', delivered: 'Marked as delivered.', confirmRel: 'Confirm and release funds', released: 'Funds released.',
   openDsp: 'Open a dispute', dspReason: 'What went wrong?', dspSend: 'Send dispute', dspBanner: 'A dispute is open. The money stays in escrow.', holdUntil: 'Funds are held until', daysLeft: 'days left', dspBy: 'Opened by', dspClient: 'the client', dspTalent: 'the talent',
   resolveT: 'Resolve the dispute', rRelease: 'Release to talent', rRefund: 'Refund client', rSplit: 'Split 50/50', holdLocked: 'Decisions open when the hold period ends.',
-  errNotApproved: 'Only approved talents can send proposals.', errJobClosed: 'This job is no longer open.', errRange: 'Your price must be inside the client’s budget range.', errHasProposal: 'You already sent a proposal for this job.',
+  errNotApproved: 'Only approved talents can send proposals.', errJobClosed: 'This job is no longer open.', errRange: 'Your price must be inside the clientâ€™s budget range.', errHasProposal: 'You already sent a proposal for this job.',
   errJobLocked: 'This job can no longer be changed.', errHold: 'The hold period has not ended yet.', errPerm: 'You are not allowed to do this.',
   editService: 'Edit service', saveService: 'Save', views: 'views', onlyClients: 'Log in as a client to start an order.',
 });
 Object.assign(L.ar, {
-  nJobs: 'الوظائف', nPostJob: 'انشر وظيفة', nProposals: 'عروضي', jobsSub: 'وظائف مفتوحة من العملاء. قدّم عرضك داخل ميزانية العميل.',
-  jstat: { open: 'مفتوحة', in_progress: 'قيد التنفيذ', completed: 'مكتملة', cancelled: 'ملغية', disputed: 'نزاع' }, jobSteps: ['مفتوحة', 'قيد التنفيذ', 'مكتملة'],
-  tabAll: 'كل الوظائف', tabMine: 'وظائفي', tabMineT: 'وظائف قدمت عليها', budgetL: 'الميزانية', proposalsN: 'عروض', postedOn: 'نُشرت', noJobs: 'مفيش وظائف مطابقة.', viewsN: 'مشاهدة',
-  postJobT: 'انشر وظيفة', editJobT: 'تعديل الوظيفة', jobTitle: 'عنوان الوظيفة', jobDesc: 'اوصف الشغل', jobCat: 'الفئة', budgetMin: 'أقل ميزانية', budgetMax: 'أعلى ميزانية', publishJob: 'نشر الوظيفة', saveJob: 'حفظ التعديلات',
-  errJT: 'اكتب عنوانا من 8 أحرف على الأقل.', errJD: 'اوصف الشغل في 30 حرفا على الأقل.', errBud: 'اكتب نطاق ميزانية صحيح: الحد الأدنى أكبر من صفر والأقصى مش أقل منه.',
-  aiT: 'اقتراح الميزانية', aiBtn: 'اقترح ميزانية', aiRange: 'النطاق المقترح', aiUse: 'استخدم هذا النطاق', aiConf: 'درجة الثقة', confLvl: { low: 'منخفضة', medium: 'متوسطة', high: 'عالية' },
-  aiBasisData: 'مبني على {n} وظيفة وخدمة مشابهة على سكيلورا.', aiBasisBench: 'مبني على أسعار السوق المرجعية. مفيش بيانات كفاية على سكيلورا لهذه الفئة لسه.', aiFactors: 'تم التعديل بسبب', fUrgent: 'موعد مستعجل', fScope: 'نطاق شغل أكبر', fSimple: 'نطاق بسيط', fLong: 'وصف مفصّل',
-  aiNote: 'ده تقدير يساعدك تحدد نطاقا عادلا. القرار النهائي للميزانية ليك.', aiLow: 'أعلى ميزانية عندك أقل بكتير من النطاق المقترح. ممكن توصلك عروض قليلة.',
-  propT: 'العروض', sendProp: 'قدّم عرضا', yourPrice: 'سعرك', days: 'مدة التسليم (أيام)', coverMsg: 'ليه أنت الشخص المناسب', rangeHint: 'لازم يكون بين {min} و{max}.', propSent: 'تم تقديم العرض.', withdraw: 'سحب',
-  accept: 'قبول العرض', pstat: { pending: 'قيد الانتظار', accepted: 'مقبول', rejected: 'لم يُختر', withdrawn: 'مسحوب' }, accepted: 'تم قبول العرض. الوظيفة دلوقتي قيد التنفيذ.',
-  closedProps: 'الوظيفة دي لم تعد تستقبل عروضا.', yourProp: 'عرضك', hiddenProps: 'العميل والأدمن بس يقدروا يشوفوا كل العروض.', noProps: 'مفيش عروض لسه.', loginToPropose: 'سجّل دخول كصاحب مهارة لتقديم عرض.',
-  editJob: 'تعديل', deleteJob: 'حذف', confirmDelJob: 'حذف الوظيفة وعروضها؟',
-  escT: 'الضمان', esc: { none: 'لم يُموَّل', held: 'محجوز في الضمان', released: 'تم تحويله لصاحب المهارة', refunded: 'تم رده للعميل', split: 'مقسوم 50/50' },
-  fundEsc: 'موّل الضمان', fundedMsg: 'تم تمويل الضمان.', waitFund: 'بانتظار العميل لتمويل الضمان.', deliverJob: 'تم التسليم', delivered: 'تم تسجيل التسليم.', confirmRel: 'تأكيد وتحويل الفلوس', released: 'تم تحويل الفلوس.',
-  openDsp: 'افتح نزاع', dspReason: 'إيه اللي حصل؟', dspSend: 'إرسال النزاع', dspBanner: 'فيه نزاع مفتوح. الفلوس بتفضل في الضمان.', holdUntil: 'الفلوس محجوزة حتى', daysLeft: 'يوم متبقي', dspBy: 'فتحه', dspClient: 'العميل', dspTalent: 'صاحب المهارة',
-  resolveT: 'حل النزاع', rRelease: 'تحويل لصاحب المهارة', rRefund: 'رد للعميل', rSplit: 'تقسيم 50/50', holdLocked: 'القرار بيتفتح لما فترة الحجز تخلص.',
-  errNotApproved: 'أصحاب المهارات المعتمدين بس يقدروا يقدّموا عروضا.', errJobClosed: 'الوظيفة دي لم تعد مفتوحة.', errRange: 'سعرك لازم يكون داخل نطاق ميزانية العميل.', errHasProposal: 'أنت قدّمت عرضا لهذه الوظيفة قبل كده.',
-  errJobLocked: 'الوظيفة دي لم يعد ممكنا تعديلها.', errHold: 'فترة الحجز لسه ما انتهتش.', errPerm: 'غير مسموح لك بالإجراء ده.',
-  editService: 'تعديل الخدمة', saveService: 'حفظ', views: 'مشاهدة', onlyClients: 'سجّل دخول كعميل لبدء طلب.',
+  nJobs: 'Ø§Ù„ÙˆØ¸Ø§Ø¦Ù', nPostJob: 'Ø§Ù†Ø´Ø± ÙˆØ¸ÙŠÙØ©', nProposals: 'Ø¹Ø±ÙˆØ¶ÙŠ', jobsSub: 'ÙˆØ¸Ø§Ø¦Ù Ù…ÙØªÙˆØ­Ø© Ù…Ù† Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡. Ù‚Ø¯Ù‘Ù… Ø¹Ø±Ø¶Ùƒ Ø¯Ø§Ø®Ù„ Ù…ÙŠØ²Ø§Ù†ÙŠØ© Ø§Ù„Ø¹Ù…ÙŠÙ„.',
+  jstat: { open: 'Ù…ÙØªÙˆØ­Ø©', in_progress: 'Ù‚ÙŠØ¯ Ø§Ù„ØªÙ†ÙÙŠØ°', completed: 'Ù…ÙƒØªÙ…Ù„Ø©', cancelled: 'Ù…Ù„ØºÙŠØ©', disputed: 'Ù†Ø²Ø§Ø¹' }, jobSteps: ['Ù…ÙØªÙˆØ­Ø©', 'Ù‚ÙŠØ¯ Ø§Ù„ØªÙ†ÙÙŠØ°', 'Ù…ÙƒØªÙ…Ù„Ø©'],
+  tabAll: 'ÙƒÙ„ Ø§Ù„ÙˆØ¸Ø§Ø¦Ù', tabMine: 'ÙˆØ¸Ø§Ø¦ÙÙŠ', tabMineT: 'ÙˆØ¸Ø§Ø¦Ù Ù‚Ø¯Ù…Øª Ø¹Ù„ÙŠÙ‡Ø§', budgetL: 'Ø§Ù„Ù…ÙŠØ²Ø§Ù†ÙŠØ©', proposalsN: 'Ø¹Ø±ÙˆØ¶', postedOn: 'Ù†ÙØ´Ø±Øª', noJobs: 'Ù…ÙÙŠØ´ ÙˆØ¸Ø§Ø¦Ù Ù…Ø·Ø§Ø¨Ù‚Ø©.', viewsN: 'Ù…Ø´Ø§Ù‡Ø¯Ø©',
+  postJobT: 'Ø§Ù†Ø´Ø± ÙˆØ¸ÙŠÙØ©', editJobT: 'ØªØ¹Ø¯ÙŠÙ„ Ø§Ù„ÙˆØ¸ÙŠÙØ©', jobTitle: 'Ø¹Ù†ÙˆØ§Ù† Ø§Ù„ÙˆØ¸ÙŠÙØ©', jobDesc: 'Ø§ÙˆØµÙ Ø§Ù„Ø´ØºÙ„', jobCat: 'Ø§Ù„ÙØ¦Ø©', budgetMin: 'Ø£Ù‚Ù„ Ù…ÙŠØ²Ø§Ù†ÙŠØ©', budgetMax: 'Ø£Ø¹Ù„Ù‰ Ù…ÙŠØ²Ø§Ù†ÙŠØ©', publishJob: 'Ù†Ø´Ø± Ø§Ù„ÙˆØ¸ÙŠÙØ©', saveJob: 'Ø­ÙØ¸ Ø§Ù„ØªØ¹Ø¯ÙŠÙ„Ø§Øª',
+  errJT: 'Ø§ÙƒØªØ¨ Ø¹Ù†ÙˆØ§Ù†Ø§ Ù…Ù† 8 Ø£Ø­Ø±Ù Ø¹Ù„Ù‰ Ø§Ù„Ø£Ù‚Ù„.', errJD: 'Ø§ÙˆØµÙ Ø§Ù„Ø´ØºÙ„ ÙÙŠ 30 Ø­Ø±ÙØ§ Ø¹Ù„Ù‰ Ø§Ù„Ø£Ù‚Ù„.', errBud: 'Ø§ÙƒØªØ¨ Ù†Ø·Ø§Ù‚ Ù…ÙŠØ²Ø§Ù†ÙŠØ© ØµØ­ÙŠØ­: Ø§Ù„Ø­Ø¯ Ø§Ù„Ø£Ø¯Ù†Ù‰ Ø£ÙƒØ¨Ø± Ù…Ù† ØµÙØ± ÙˆØ§Ù„Ø£Ù‚ØµÙ‰ Ù…Ø´ Ø£Ù‚Ù„ Ù…Ù†Ù‡.',
+  aiT: 'Ø§Ù‚ØªØ±Ø§Ø­ Ø§Ù„Ù…ÙŠØ²Ø§Ù†ÙŠØ©', aiBtn: 'Ø§Ù‚ØªØ±Ø­ Ù…ÙŠØ²Ø§Ù†ÙŠØ©', aiRange: 'Ø§Ù„Ù†Ø·Ø§Ù‚ Ø§Ù„Ù…Ù‚ØªØ±Ø­', aiUse: 'Ø§Ø³ØªØ®Ø¯Ù… Ù‡Ø°Ø§ Ø§Ù„Ù†Ø·Ø§Ù‚', aiConf: 'Ø¯Ø±Ø¬Ø© Ø§Ù„Ø«Ù‚Ø©', confLvl: { low: 'Ù…Ù†Ø®ÙØ¶Ø©', medium: 'Ù…ØªÙˆØ³Ø·Ø©', high: 'Ø¹Ø§Ù„ÙŠØ©' },
+  aiBasisData: 'Ù…Ø¨Ù†ÙŠ Ø¹Ù„Ù‰ {n} ÙˆØ¸ÙŠÙØ© ÙˆØ®Ø¯Ù…Ø© Ù…Ø´Ø§Ø¨Ù‡Ø© Ø¹Ù„Ù‰ Ø³ÙƒÙŠÙ„ÙˆØ±Ø§.', aiBasisBench: 'Ù…Ø¨Ù†ÙŠ Ø¹Ù„Ù‰ Ø£Ø³Ø¹Ø§Ø± Ø§Ù„Ø³ÙˆÙ‚ Ø§Ù„Ù…Ø±Ø¬Ø¹ÙŠØ©. Ù…ÙÙŠØ´ Ø¨ÙŠØ§Ù†Ø§Øª ÙƒÙØ§ÙŠØ© Ø¹Ù„Ù‰ Ø³ÙƒÙŠÙ„ÙˆØ±Ø§ Ù„Ù‡Ø°Ù‡ Ø§Ù„ÙØ¦Ø© Ù„Ø³Ù‡.', aiFactors: 'ØªÙ… Ø§Ù„ØªØ¹Ø¯ÙŠÙ„ Ø¨Ø³Ø¨Ø¨', fUrgent: 'Ù…ÙˆØ¹Ø¯ Ù…Ø³ØªØ¹Ø¬Ù„', fScope: 'Ù†Ø·Ø§Ù‚ Ø´ØºÙ„ Ø£ÙƒØ¨Ø±', fSimple: 'Ù†Ø·Ø§Ù‚ Ø¨Ø³ÙŠØ·', fLong: 'ÙˆØµÙ Ù…ÙØµÙ‘Ù„',
+  aiNote: 'Ø¯Ù‡ ØªÙ‚Ø¯ÙŠØ± ÙŠØ³Ø§Ø¹Ø¯Ùƒ ØªØ­Ø¯Ø¯ Ù†Ø·Ø§Ù‚Ø§ Ø¹Ø§Ø¯Ù„Ø§. Ø§Ù„Ù‚Ø±Ø§Ø± Ø§Ù„Ù†Ù‡Ø§Ø¦ÙŠ Ù„Ù„Ù…ÙŠØ²Ø§Ù†ÙŠØ© Ù„ÙŠÙƒ.', aiLow: 'Ø£Ø¹Ù„Ù‰ Ù…ÙŠØ²Ø§Ù†ÙŠØ© Ø¹Ù†Ø¯Ùƒ Ø£Ù‚Ù„ Ø¨ÙƒØªÙŠØ± Ù…Ù† Ø§Ù„Ù†Ø·Ø§Ù‚ Ø§Ù„Ù…Ù‚ØªØ±Ø­. Ù…Ù…ÙƒÙ† ØªÙˆØµÙ„Ùƒ Ø¹Ø±ÙˆØ¶ Ù‚Ù„ÙŠÙ„Ø©.',
+  propT: 'Ø§Ù„Ø¹Ø±ÙˆØ¶', sendProp: 'Ù‚Ø¯Ù‘Ù… Ø¹Ø±Ø¶Ø§', yourPrice: 'Ø³Ø¹Ø±Ùƒ', days: 'Ù…Ø¯Ø© Ø§Ù„ØªØ³Ù„ÙŠÙ… (Ø£ÙŠØ§Ù…)', coverMsg: 'Ù„ÙŠÙ‡ Ø£Ù†Øª Ø§Ù„Ø´Ø®Øµ Ø§Ù„Ù…Ù†Ø§Ø³Ø¨', rangeHint: 'Ù„Ø§Ø²Ù… ÙŠÙƒÙˆÙ† Ø¨ÙŠÙ† {min} Ùˆ{max}.', propSent: 'ØªÙ… ØªÙ‚Ø¯ÙŠÙ… Ø§Ù„Ø¹Ø±Ø¶.', withdraw: 'Ø³Ø­Ø¨',
+  accept: 'Ù‚Ø¨ÙˆÙ„ Ø§Ù„Ø¹Ø±Ø¶', pstat: { pending: 'Ù‚ÙŠØ¯ Ø§Ù„Ø§Ù†ØªØ¸Ø§Ø±', accepted: 'Ù…Ù‚Ø¨ÙˆÙ„', rejected: 'Ù„Ù… ÙŠÙØ®ØªØ±', withdrawn: 'Ù…Ø³Ø­ÙˆØ¨' }, accepted: 'ØªÙ… Ù‚Ø¨ÙˆÙ„ Ø§Ù„Ø¹Ø±Ø¶. Ø§Ù„ÙˆØ¸ÙŠÙØ© Ø¯Ù„ÙˆÙ‚ØªÙŠ Ù‚ÙŠØ¯ Ø§Ù„ØªÙ†ÙÙŠØ°.',
+  closedProps: 'Ø§Ù„ÙˆØ¸ÙŠÙØ© Ø¯ÙŠ Ù„Ù… ØªØ¹Ø¯ ØªØ³ØªÙ‚Ø¨Ù„ Ø¹Ø±ÙˆØ¶Ø§.', yourProp: 'Ø¹Ø±Ø¶Ùƒ', hiddenProps: 'Ø§Ù„Ø¹Ù…ÙŠÙ„ ÙˆØ§Ù„Ø£Ø¯Ù…Ù† Ø¨Ø³ ÙŠÙ‚Ø¯Ø±ÙˆØ§ ÙŠØ´ÙˆÙÙˆØ§ ÙƒÙ„ Ø§Ù„Ø¹Ø±ÙˆØ¶.', noProps: 'Ù…ÙÙŠØ´ Ø¹Ø±ÙˆØ¶ Ù„Ø³Ù‡.', loginToPropose: 'Ø³Ø¬Ù‘Ù„ Ø¯Ø®ÙˆÙ„ ÙƒØµØ§Ø­Ø¨ Ù…Ù‡Ø§Ø±Ø© Ù„ØªÙ‚Ø¯ÙŠÙ… Ø¹Ø±Ø¶.',
+  editJob: 'ØªØ¹Ø¯ÙŠÙ„', deleteJob: 'Ø­Ø°Ù', confirmDelJob: 'Ø­Ø°Ù Ø§Ù„ÙˆØ¸ÙŠÙØ© ÙˆØ¹Ø±ÙˆØ¶Ù‡Ø§ØŸ',
+  escT: 'Ø§Ù„Ø¶Ù…Ø§Ù†', esc: { none: 'Ù„Ù… ÙŠÙÙ…ÙˆÙŽÙ‘Ù„', held: 'Ù…Ø­Ø¬ÙˆØ² ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†', released: 'ØªÙ… ØªØ­ÙˆÙŠÙ„Ù‡ Ù„ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©', refunded: 'ØªÙ… Ø±Ø¯Ù‡ Ù„Ù„Ø¹Ù…ÙŠÙ„', split: 'Ù…Ù‚Ø³ÙˆÙ… 50/50' },
+  fundEsc: 'Ù…ÙˆÙ‘Ù„ Ø§Ù„Ø¶Ù…Ø§Ù†', fundedMsg: 'ØªÙ… ØªÙ…ÙˆÙŠÙ„ Ø§Ù„Ø¶Ù…Ø§Ù†.', waitFund: 'Ø¨Ø§Ù†ØªØ¸Ø§Ø± Ø§Ù„Ø¹Ù…ÙŠÙ„ Ù„ØªÙ…ÙˆÙŠÙ„ Ø§Ù„Ø¶Ù…Ø§Ù†.', deliverJob: 'ØªÙ… Ø§Ù„ØªØ³Ù„ÙŠÙ…', delivered: 'ØªÙ… ØªØ³Ø¬ÙŠÙ„ Ø§Ù„ØªØ³Ù„ÙŠÙ….', confirmRel: 'ØªØ£ÙƒÙŠØ¯ ÙˆØªØ­ÙˆÙŠÙ„ Ø§Ù„ÙÙ„ÙˆØ³', released: 'ØªÙ… ØªØ­ÙˆÙŠÙ„ Ø§Ù„ÙÙ„ÙˆØ³.',
+  openDsp: 'Ø§ÙØªØ­ Ù†Ø²Ø§Ø¹', dspReason: 'Ø¥ÙŠÙ‡ Ø§Ù„Ù„ÙŠ Ø­ØµÙ„ØŸ', dspSend: 'Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„Ù†Ø²Ø§Ø¹', dspBanner: 'ÙÙŠÙ‡ Ù†Ø²Ø§Ø¹ Ù…ÙØªÙˆØ­. Ø§Ù„ÙÙ„ÙˆØ³ Ø¨ØªÙØ¶Ù„ ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†.', holdUntil: 'Ø§Ù„ÙÙ„ÙˆØ³ Ù…Ø­Ø¬ÙˆØ²Ø© Ø­ØªÙ‰', daysLeft: 'ÙŠÙˆÙ… Ù…ØªØ¨Ù‚ÙŠ', dspBy: 'ÙØªØ­Ù‡', dspClient: 'Ø§Ù„Ø¹Ù…ÙŠÙ„', dspTalent: 'ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©',
+  resolveT: 'Ø­Ù„ Ø§Ù„Ù†Ø²Ø§Ø¹', rRelease: 'ØªØ­ÙˆÙŠÙ„ Ù„ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©', rRefund: 'Ø±Ø¯ Ù„Ù„Ø¹Ù…ÙŠÙ„', rSplit: 'ØªÙ‚Ø³ÙŠÙ… 50/50', holdLocked: 'Ø§Ù„Ù‚Ø±Ø§Ø± Ø¨ÙŠØªÙØªØ­ Ù„Ù…Ø§ ÙØªØ±Ø© Ø§Ù„Ø­Ø¬Ø² ØªØ®Ù„Øµ.',
+  errNotApproved: 'Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª Ø§Ù„Ù…Ø¹ØªÙ…Ø¯ÙŠÙ† Ø¨Ø³ ÙŠÙ‚Ø¯Ø±ÙˆØ§ ÙŠÙ‚Ø¯Ù‘Ù…ÙˆØ§ Ø¹Ø±ÙˆØ¶Ø§.', errJobClosed: 'Ø§Ù„ÙˆØ¸ÙŠÙØ© Ø¯ÙŠ Ù„Ù… ØªØ¹Ø¯ Ù…ÙØªÙˆØ­Ø©.', errRange: 'Ø³Ø¹Ø±Ùƒ Ù„Ø§Ø²Ù… ÙŠÙƒÙˆÙ† Ø¯Ø§Ø®Ù„ Ù†Ø·Ø§Ù‚ Ù…ÙŠØ²Ø§Ù†ÙŠØ© Ø§Ù„Ø¹Ù…ÙŠÙ„.', errHasProposal: 'Ø£Ù†Øª Ù‚Ø¯Ù‘Ù…Øª Ø¹Ø±Ø¶Ø§ Ù„Ù‡Ø°Ù‡ Ø§Ù„ÙˆØ¸ÙŠÙØ© Ù‚Ø¨Ù„ ÙƒØ¯Ù‡.',
+  errJobLocked: 'Ø§Ù„ÙˆØ¸ÙŠÙØ© Ø¯ÙŠ Ù„Ù… ÙŠØ¹Ø¯ Ù…Ù…ÙƒÙ†Ø§ ØªØ¹Ø¯ÙŠÙ„Ù‡Ø§.', errHold: 'ÙØªØ±Ø© Ø§Ù„Ø­Ø¬Ø² Ù„Ø³Ù‡ Ù…Ø§ Ø§Ù†ØªÙ‡ØªØ´.', errPerm: 'ØºÙŠØ± Ù…Ø³Ù…ÙˆØ­ Ù„Ùƒ Ø¨Ø§Ù„Ø¥Ø¬Ø±Ø§Ø¡ Ø¯Ù‡.',
+  editService: 'ØªØ¹Ø¯ÙŠÙ„ Ø§Ù„Ø®Ø¯Ù…Ø©', saveService: 'Ø­ÙØ¸', views: 'Ù…Ø´Ø§Ù‡Ø¯Ø©', onlyClients: 'Ø³Ø¬Ù‘Ù„ Ø¯Ø®ÙˆÙ„ ÙƒØ¹Ù…ÙŠÙ„ Ù„Ø¨Ø¯Ø¡ Ø·Ù„Ø¨.',
 });
 
 // Smart match (hero search)
@@ -153,20 +153,20 @@ Object.assign(L.en, {
   editQuery: 'Describe what you need', understood: 'What we understood', urgentFlag: 'Urgent', budgetFlag: 'Budget mentioned', recT: 'Recommended talents', whyT: 'Why we recommend them',
   rMatch: 'Works in {cat}', rTrust: 'Trust score {n}', rRating: 'Rated {n} stars', rJobs: '{n} jobs done', rBudget: 'Prices fit your budget', rKeyword: 'Offers a service related to your words',
   viewService: 'View service', postAsJob: 'Post this as a job', browseAll: 'Browse all services', unclear: 'We could not tell what you need. Add more detail: what you need, for whom, and when.',
-  matchNote: 'Recommendations use your description and each talent’s rating, trust score, jobs and prices. You choose who to hire.',
+  matchNote: 'Recommendations use your description and each talentâ€™s rating, trust score, jobs and prices. You choose who to hire.',
 });
 Object.assign(L.ar, {
-  matchT: 'الترشيح الذكي', matchSub: 'قولنا محتاج إيه بكلامك، ونلاقيلك أصحاب المهارات اللي يقدروا يعملوه.', findTalents: 'ابحث عن مهارات', heroHint: 'اوصف اللي محتاجه بكلامك، بالعربي أو الإنجليزي. هنرشحلك أصحاب المهارات اللي يقدروا يعملوه.',
-  editQuery: 'اوصف اللي محتاجه', understood: 'اللي فهمناه', urgentFlag: 'مستعجل', budgetFlag: 'ذكرت ميزانية', recT: 'أصحاب المهارات المرشحين', whyT: 'ليه رشحناهم',
-  rMatch: 'يشتغل في {cat}', rTrust: 'درجة الثقة {n}', rRating: 'تقييم {n} نجوم', rJobs: '{n} شغل منفّذ', rBudget: 'أسعاره مناسبة لميزانيتك', rKeyword: 'عنده خدمة مرتبطة بكلامك',
-  viewService: 'شوف الخدمة', postAsJob: 'انشر ده كوظيفة', browseAll: 'تصفح كل الخدمات', unclear: 'مقدرناش نفهم محتاج إيه. زوّد تفاصيل: محتاج إيه، ولمين، وإمتى.',
-  matchNote: 'الترشيح بيعتمد على وصفك وعلى تقييم كل صاحب مهارة ودرجة ثقته وشغله وأسعاره. القرار ليك.',
+  matchT: 'Ø§Ù„ØªØ±Ø´ÙŠØ­ Ø§Ù„Ø°ÙƒÙŠ', matchSub: 'Ù‚ÙˆÙ„Ù†Ø§ Ù…Ø­ØªØ§Ø¬ Ø¥ÙŠÙ‡ Ø¨ÙƒÙ„Ø§Ù…ÙƒØŒ ÙˆÙ†Ù„Ø§Ù‚ÙŠÙ„Ùƒ Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª Ø§Ù„Ù„ÙŠ ÙŠÙ‚Ø¯Ø±ÙˆØ§ ÙŠØ¹Ù…Ù„ÙˆÙ‡.', findTalents: 'Ø§Ø¨Ø­Ø« Ø¹Ù† Ù…Ù‡Ø§Ø±Ø§Øª', heroHint: 'Ø§ÙˆØµÙ Ø§Ù„Ù„ÙŠ Ù…Ø­ØªØ§Ø¬Ù‡ Ø¨ÙƒÙ„Ø§Ù…ÙƒØŒ Ø¨Ø§Ù„Ø¹Ø±Ø¨ÙŠ Ø£Ùˆ Ø§Ù„Ø¥Ù†Ø¬Ù„ÙŠØ²ÙŠ. Ù‡Ù†Ø±Ø´Ø­Ù„Ùƒ Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª Ø§Ù„Ù„ÙŠ ÙŠÙ‚Ø¯Ø±ÙˆØ§ ÙŠØ¹Ù…Ù„ÙˆÙ‡.',
+  editQuery: 'Ø§ÙˆØµÙ Ø§Ù„Ù„ÙŠ Ù…Ø­ØªØ§Ø¬Ù‡', understood: 'Ø§Ù„Ù„ÙŠ ÙÙ‡Ù…Ù†Ø§Ù‡', urgentFlag: 'Ù…Ø³ØªØ¹Ø¬Ù„', budgetFlag: 'Ø°ÙƒØ±Øª Ù…ÙŠØ²Ø§Ù†ÙŠØ©', recT: 'Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª Ø§Ù„Ù…Ø±Ø´Ø­ÙŠÙ†', whyT: 'Ù„ÙŠÙ‡ Ø±Ø´Ø­Ù†Ø§Ù‡Ù…',
+  rMatch: 'ÙŠØ´ØªØºÙ„ ÙÙŠ {cat}', rTrust: 'Ø¯Ø±Ø¬Ø© Ø§Ù„Ø«Ù‚Ø© {n}', rRating: 'ØªÙ‚ÙŠÙŠÙ… {n} Ù†Ø¬ÙˆÙ…', rJobs: '{n} Ø´ØºÙ„ Ù…Ù†ÙÙ‘Ø°', rBudget: 'Ø£Ø³Ø¹Ø§Ø±Ù‡ Ù…Ù†Ø§Ø³Ø¨Ø© Ù„Ù…ÙŠØ²Ø§Ù†ÙŠØªÙƒ', rKeyword: 'Ø¹Ù†Ø¯Ù‡ Ø®Ø¯Ù…Ø© Ù…Ø±ØªØ¨Ø·Ø© Ø¨ÙƒÙ„Ø§Ù…Ùƒ',
+  viewService: 'Ø´ÙˆÙ Ø§Ù„Ø®Ø¯Ù…Ø©', postAsJob: 'Ø§Ù†Ø´Ø± Ø¯Ù‡ ÙƒÙˆØ¸ÙŠÙØ©', browseAll: 'ØªØµÙØ­ ÙƒÙ„ Ø§Ù„Ø®Ø¯Ù…Ø§Øª', unclear: 'Ù…Ù‚Ø¯Ø±Ù†Ø§Ø´ Ù†ÙÙ‡Ù… Ù…Ø­ØªØ§Ø¬ Ø¥ÙŠÙ‡. Ø²ÙˆÙ‘Ø¯ ØªÙØ§ØµÙŠÙ„: Ù…Ø­ØªØ§Ø¬ Ø¥ÙŠÙ‡ØŒ ÙˆÙ„Ù…ÙŠÙ†ØŒ ÙˆØ¥Ù…ØªÙ‰.',
+  matchNote: 'Ø§Ù„ØªØ±Ø´ÙŠØ­ Ø¨ÙŠØ¹ØªÙ…Ø¯ Ø¹Ù„Ù‰ ÙˆØµÙÙƒ ÙˆØ¹Ù„Ù‰ ØªÙ‚ÙŠÙŠÙ… ÙƒÙ„ ØµØ§Ø­Ø¨ Ù…Ù‡Ø§Ø±Ø© ÙˆØ¯Ø±Ø¬Ø© Ø«Ù‚ØªÙ‡ ÙˆØ´ØºÙ„Ù‡ ÙˆØ£Ø³Ø¹Ø§Ø±Ù‡. Ø§Ù„Ù‚Ø±Ø§Ø± Ù„ÙŠÙƒ.',
 });
 
 // Timeline and lively home page
 Object.assign(L.en, {
   nTimeline: 'Timeline', tlSub: 'Show your skills or share what you need. Talents send proposals to clients, clients discover talents.', tlLogin: 'Log in to post on the timeline.',
-  composeNeed: 'What do you need? Describe it and set your budget range…', composeOffer: 'Share your skills. Describe a service and its price…', postIt: 'Post', descL: 'Description', errTitle: 'Write a title of at least 5 characters.',
+  composeNeed: 'What do you need? Describe it and set your budget rangeâ€¦', composeOffer: 'Share your skills. Describe a service and its priceâ€¦', postIt: 'Post', descL: 'Description', errTitle: 'Write a title of at least 5 characters.',
   attach: 'Attachments', addMedia: 'Add photo, video or file', mediaHint: 'Up to 4 files. Photos 3MB, videos 10MB (MP4 or WebM), documents 5MB.', remove: 'Remove',
   errMediaMax: 'You can attach up to 4 files.', errMediaType: 'This file type is not allowed. Use photos, MP4/WebM video, PDF, Word or text files.', errMediaSize: 'The file is too large (photos 3MB, videos 10MB, documents 5MB).',
   lookingFor: 'Looking for', offering: 'Offering', tabNeeds: 'Needs', tabOffers: 'Offers', editedL: 'edited',
@@ -174,36 +174,36 @@ Object.assign(L.en, {
   stk1: 'Verified talents', stk2: 'Escrow protected', stk3: 'Proposals in your budget',
 });
 Object.assign(L.ar, {
-  nTimeline: 'التايم لاين', tlSub: 'اعرض مهاراتك أو شارك احتياجك. أصحاب المهارات يقدّموا عروضهم للعملاء، والعملاء يكتشفوا المهارات.', tlLogin: 'سجّل دخول عشان تنشر على التايم لاين.',
-  composeNeed: 'محتاج إيه؟ اوصفه وحدد نطاق ميزانيتك…', composeOffer: 'شارك مهارتك. اوصف خدمة وسعرها…', postIt: 'نشر', descL: 'الوصف', errTitle: 'اكتب عنوانا من 5 أحرف على الأقل.',
-  attach: 'المرفقات', addMedia: 'أضف صورة أو فيديو أو ملف', mediaHint: 'حتى 4 ملفات. الصور 3MB والفيديو 10MB (MP4 أو WebM) والمستندات 5MB.', remove: 'إزالة',
-  errMediaMax: 'تقدر ترفق حتى 4 ملفات.', errMediaType: 'نوع الملف ده غير مسموح. استخدم صور أو فيديو MP4/WebM أو PDF أو Word أو نص.', errMediaSize: 'الملف كبير (الصور 3MB والفيديو 10MB والمستندات 5MB).',
-  lookingFor: 'يبحث عن', offering: 'يعرض', tabNeeds: 'احتياجات', tabOffers: 'عروض', editedL: 'معدّل',
-  tlHomeT: 'التايم لاين بتاع سكيلورا', tlHomeD: 'انشر احتياجك أو مهارتك. أصحاب المهارات بيقدّموا عروضهم داخل ميزانيتك، والعملاء بيلاقوا الشخص المناسب بسرعة.', tlJoin: 'افتح التايم لاين',
-  stk1: 'مهارات موثقة', stk2: 'الفلوس في الضمان', stk3: 'عروض داخل ميزانيتك',
+  nTimeline: 'Ø§Ù„ØªØ§ÙŠÙ… Ù„Ø§ÙŠÙ†', tlSub: 'Ø§Ø¹Ø±Ø¶ Ù…Ù‡Ø§Ø±Ø§ØªÙƒ Ø£Ùˆ Ø´Ø§Ø±Ùƒ Ø§Ø­ØªÙŠØ§Ø¬Ùƒ. Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª ÙŠÙ‚Ø¯Ù‘Ù…ÙˆØ§ Ø¹Ø±ÙˆØ¶Ù‡Ù… Ù„Ù„Ø¹Ù…Ù„Ø§Ø¡ØŒ ÙˆØ§Ù„Ø¹Ù…Ù„Ø§Ø¡ ÙŠÙƒØªØ´ÙÙˆØ§ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª.', tlLogin: 'Ø³Ø¬Ù‘Ù„ Ø¯Ø®ÙˆÙ„ Ø¹Ø´Ø§Ù† ØªÙ†Ø´Ø± Ø¹Ù„Ù‰ Ø§Ù„ØªØ§ÙŠÙ… Ù„Ø§ÙŠÙ†.',
+  composeNeed: 'Ù…Ø­ØªØ§Ø¬ Ø¥ÙŠÙ‡ØŸ Ø§ÙˆØµÙÙ‡ ÙˆØ­Ø¯Ø¯ Ù†Ø·Ø§Ù‚ Ù…ÙŠØ²Ø§Ù†ÙŠØªÙƒâ€¦', composeOffer: 'Ø´Ø§Ø±Ùƒ Ù…Ù‡Ø§Ø±ØªÙƒ. Ø§ÙˆØµÙ Ø®Ø¯Ù…Ø© ÙˆØ³Ø¹Ø±Ù‡Ø§â€¦', postIt: 'Ù†Ø´Ø±', descL: 'Ø§Ù„ÙˆØµÙ', errTitle: 'Ø§ÙƒØªØ¨ Ø¹Ù†ÙˆØ§Ù†Ø§ Ù…Ù† 5 Ø£Ø­Ø±Ù Ø¹Ù„Ù‰ Ø§Ù„Ø£Ù‚Ù„.',
+  attach: 'Ø§Ù„Ù…Ø±ÙÙ‚Ø§Øª', addMedia: 'Ø£Ø¶Ù ØµÙˆØ±Ø© Ø£Ùˆ ÙÙŠØ¯ÙŠÙˆ Ø£Ùˆ Ù…Ù„Ù', mediaHint: 'Ø­ØªÙ‰ 4 Ù…Ù„ÙØ§Øª. Ø§Ù„ØµÙˆØ± 3MB ÙˆØ§Ù„ÙÙŠØ¯ÙŠÙˆ 10MB (MP4 Ø£Ùˆ WebM) ÙˆØ§Ù„Ù…Ø³ØªÙ†Ø¯Ø§Øª 5MB.', remove: 'Ø¥Ø²Ø§Ù„Ø©',
+  errMediaMax: 'ØªÙ‚Ø¯Ø± ØªØ±ÙÙ‚ Ø­ØªÙ‰ 4 Ù…Ù„ÙØ§Øª.', errMediaType: 'Ù†ÙˆØ¹ Ø§Ù„Ù…Ù„Ù Ø¯Ù‡ ØºÙŠØ± Ù…Ø³Ù…ÙˆØ­. Ø§Ø³ØªØ®Ø¯Ù… ØµÙˆØ± Ø£Ùˆ ÙÙŠØ¯ÙŠÙˆ MP4/WebM Ø£Ùˆ PDF Ø£Ùˆ Word Ø£Ùˆ Ù†Øµ.', errMediaSize: 'Ø§Ù„Ù…Ù„Ù ÙƒØ¨ÙŠØ± (Ø§Ù„ØµÙˆØ± 3MB ÙˆØ§Ù„ÙÙŠØ¯ÙŠÙˆ 10MB ÙˆØ§Ù„Ù…Ø³ØªÙ†Ø¯Ø§Øª 5MB).',
+  lookingFor: 'ÙŠØ¨Ø­Ø« Ø¹Ù†', offering: 'ÙŠØ¹Ø±Ø¶', tabNeeds: 'Ø§Ø­ØªÙŠØ§Ø¬Ø§Øª', tabOffers: 'Ø¹Ø±ÙˆØ¶', editedL: 'Ù…Ø¹Ø¯Ù‘Ù„',
+  tlHomeT: 'Ø§Ù„ØªØ§ÙŠÙ… Ù„Ø§ÙŠÙ† Ø¨ØªØ§Ø¹ Ø³ÙƒÙŠÙ„ÙˆØ±Ø§', tlHomeD: 'Ø§Ù†Ø´Ø± Ø§Ø­ØªÙŠØ§Ø¬Ùƒ Ø£Ùˆ Ù…Ù‡Ø§Ø±ØªÙƒ. Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª Ø¨ÙŠÙ‚Ø¯Ù‘Ù…ÙˆØ§ Ø¹Ø±ÙˆØ¶Ù‡Ù… Ø¯Ø§Ø®Ù„ Ù…ÙŠØ²Ø§Ù†ÙŠØªÙƒØŒ ÙˆØ§Ù„Ø¹Ù…Ù„Ø§Ø¡ Ø¨ÙŠÙ„Ø§Ù‚ÙˆØ§ Ø§Ù„Ø´Ø®Øµ Ø§Ù„Ù…Ù†Ø§Ø³Ø¨ Ø¨Ø³Ø±Ø¹Ø©.', tlJoin: 'Ø§ÙØªØ­ Ø§Ù„ØªØ§ÙŠÙ… Ù„Ø§ÙŠÙ†',
+  stk1: 'Ù…Ù‡Ø§Ø±Ø§Øª Ù…ÙˆØ«Ù‚Ø©', stk2: 'Ø§Ù„ÙÙ„ÙˆØ³ ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†', stk3: 'Ø¹Ø±ÙˆØ¶ Ø¯Ø§Ø®Ù„ Ù…ÙŠØ²Ø§Ù†ÙŠØªÙƒ',
 });
 
 // New hero (centered glass card on the scene image)
 Object.assign(L.en, { heroTag: 'Skillora gets you what you need, safely', heroT: 'Your project starts with the right skill', heroL1: 'Find experts in every field', heroL2: 'Deal safely: your payment stays in escrow until you confirm delivery' });
-Object.assign(L.ar, { heroTag: 'Skillora هنوصّلك للي عايزه بأمان', heroT: 'مشروعك يبدأ بالمهارة المناسبة', heroL1: 'ابحث عن خبراء في مختلف المجالات', heroL2: 'اتعامل بأمان مع نظام حجز المدفوعات لحد ما تأكد الاستلام' });
+Object.assign(L.ar, { heroTag: 'Skillora Ù‡Ù†ÙˆØµÙ‘Ù„Ùƒ Ù„Ù„ÙŠ Ø¹Ø§ÙŠØ²Ù‡ Ø¨Ø£Ù…Ø§Ù†', heroT: 'Ù…Ø´Ø±ÙˆØ¹Ùƒ ÙŠØ¨Ø¯Ø£ Ø¨Ø§Ù„Ù…Ù‡Ø§Ø±Ø© Ø§Ù„Ù…Ù†Ø§Ø³Ø¨Ø©', heroL1: 'Ø§Ø¨Ø­Ø« Ø¹Ù† Ø®Ø¨Ø±Ø§Ø¡ ÙÙŠ Ù…Ø®ØªÙ„Ù Ø§Ù„Ù…Ø¬Ø§Ù„Ø§Øª', heroL2: 'Ø§ØªØ¹Ø§Ù…Ù„ Ø¨Ø£Ù…Ø§Ù† Ù…Ø¹ Ù†Ø¸Ø§Ù… Ø­Ø¬Ø² Ø§Ù„Ù…Ø¯ÙÙˆØ¹Ø§Øª Ù„Ø­Ø¯ Ù…Ø§ ØªØ£ÙƒØ¯ Ø§Ù„Ø§Ø³ØªÙ„Ø§Ù…' });
 
 // Hero title updated: main title + the previous line as a sub-title
 Object.assign(L.en, { heroT: 'The best skills in one place', heroSub: 'Your project starts with the right skill' });
-Object.assign(L.ar, { heroT: 'أفضل المهارات في مكان واحد', heroSub: 'مشروعك يبدأ بالمهارة المناسبة' });
+Object.assign(L.ar, { heroT: 'Ø£ÙØ¶Ù„ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª ÙÙŠ Ù…ÙƒØ§Ù† ÙˆØ§Ø­Ø¯', heroSub: 'Ù…Ø´Ø±ÙˆØ¹Ùƒ ÙŠØ¨Ø¯Ø£ Ø¨Ø§Ù„Ù…Ù‡Ø§Ø±Ø© Ø§Ù„Ù…Ù†Ø§Ø³Ø¨Ø©' });
 
 // Empty orders, error page
 Object.assign(L.en, { noOrdersC: 'You have no orders yet.', oops: 'Something went wrong', oopsD: 'This page could not be displayed. Reload it, or go back to the home page.', reload: 'Reload page' });
-Object.assign(L.ar, { noOrdersC: 'مفيش أوردرات لسه.', oops: 'حصلت مشكلة', oopsD: 'مقدرناش نعرض الصفحة دي. حدّثها، أو ارجع للصفحة الرئيسية.', reload: 'تحديث الصفحة' });
+Object.assign(L.ar, { noOrdersC: 'Ù…ÙÙŠØ´ Ø£ÙˆØ±Ø¯Ø±Ø§Øª Ù„Ø³Ù‡.', oops: 'Ø­ØµÙ„Øª Ù…Ø´ÙƒÙ„Ø©', oopsD: 'Ù…Ù‚Ø¯Ø±Ù†Ø§Ø´ Ù†Ø¹Ø±Ø¶ Ø§Ù„ØµÙØ­Ø© Ø¯ÙŠ. Ø­Ø¯Ù‘Ø«Ù‡Ø§ØŒ Ø£Ùˆ Ø§Ø±Ø¬Ø¹ Ù„Ù„ØµÙØ­Ø© Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©.', reload: 'ØªØ­Ø¯ÙŠØ« Ø§Ù„ØµÙØ­Ø©' });
 
 Object.assign(L.en, { closeL: 'Close', viewMedia: 'Open', titleL: 'Title' });
-Object.assign(L.ar, { closeL: 'إغلاق', viewMedia: 'فتح', titleL: 'العنوان' });
+Object.assign(L.ar, { closeL: 'Ø¥ØºÙ„Ø§Ù‚', viewMedia: 'ÙØªØ­', titleL: 'Ø§Ù„Ø¹Ù†ÙˆØ§Ù†' });
 
 // Hero copy: title, description and badge
 Object.assign(L.en, { heroT: 'Where skill meets trust.', heroDesc: 'A platform that protects clients and gives talents real opportunities.', heroBadge: 'Payment stays safe until the project is complete' });
-Object.assign(L.ar, { heroT: 'حيث تلتقي المهارة بالثقة.', heroDesc: 'منصة تحمي العميل وتمنح أصحاب المهارات فرصًا حقيقية.', heroBadge: 'الدفع آمن حتى اكتمال المشروع' });
+Object.assign(L.ar, { heroT: 'Ø­ÙŠØ« ØªÙ„ØªÙ‚ÙŠ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© Ø¨Ø§Ù„Ø«Ù‚Ø©.', heroDesc: 'Ù…Ù†ØµØ© ØªØ­Ù…ÙŠ Ø§Ù„Ø¹Ù…ÙŠÙ„ ÙˆØªÙ…Ù†Ø­ Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª ÙØ±ØµÙ‹Ø§ Ø­Ù‚ÙŠÙ‚ÙŠØ©.', heroBadge: 'Ø§Ù„Ø¯ÙØ¹ Ø¢Ù…Ù† Ø­ØªÙ‰ Ø§ÙƒØªÙ…Ø§Ù„ Ø§Ù„Ù…Ø´Ø±ÙˆØ¹' });
 
 Object.assign(L.en, { viewSkill: 'View skill' });
-Object.assign(L.ar, { viewSkill: 'اعرض المهارة' });
+Object.assign(L.ar, { viewSkill: 'Ø§Ø¹Ø±Ø¶ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©' });
 
 // ===== Round 3: profile, deposits, commission, reviews, conference chat, Skillora Deals =====
 Object.assign(L.en, {
@@ -225,7 +225,7 @@ Object.assign(L.en, {
   roleTalent: 'Talent', roleClient: 'Client', wkSite: 'On-site work', wkDigital: 'Digital work', workTypeL: 'Type of your work',
   profPosts: 'Posts', profWork: 'Work and ratings', profReviews: 'Reviews', profSettings: 'Settings', noPosts: 'No posts yet.', noWork: 'No finished work yet.', noReviews: 'No reviews yet.', noReviewYet: 'No review yet', withP: 'With',
   profInfo: 'Profile information', govL: 'Governorate', areaL: 'Area', changePw: 'Change password', oldPw: 'Current password', confirmPw: 'Confirm new password', errMatch: 'The passwords do not match.', errOldPw: 'The current password is incorrect.', pwChanged: 'Password changed.',
-  contactUs: 'Contact us', contactUsD: 'Need help? Chat with us on WhatsApp.', waBtn: 'Chat on WhatsApp', waText: 'Hello Skillora, I need help with…',
+  contactUs: 'Contact us', contactUsD: 'Need help? Chat with us on WhatsApp.', waBtn: 'Chat on WhatsApp', waText: 'Hello Skillora, I need help withâ€¦',
   facebook: 'Continue with Facebook', achCount: '{n} completed jobs',
   dsClient: 'Ahmed Hassan', dsClientLetter: 'A', dsTitle: 'Logo for a youth burger brand', dsDesc: 'Bold, bright colors and a simple icon.', dsP1: 'Mona Adel', dsP2: 'Youssef Ali', dsP3: 'Salma Reda', dsDone: 'Deal agreed. Your payment stays safe in escrow.',
   selfieId: 'Photo of your face next to your ID card', selfieHint: 'A clear photo. Only the Skillora team can see it.', errSelfie: 'Upload a clear photo of your face next to your ID card (JPG, PNG or WebP, up to 10MB).', privacyNote: 'Your photo with the ID card is private. Only the admin team can see it.',
@@ -233,34 +233,34 @@ Object.assign(L.en, {
   errImg: 'Use a JPG, PNG or WebP image up to 10MB.', mediaHint: 'Up to 4 files. Photos and videos 10MB, documents 5MB.', errMediaSize: 'The file is too large (photos and videos 10MB, documents 5MB).',
 });
 Object.assign(L.ar, {
-  all: 'الكل', nTimeline: 'معرض صفقات اسكيلورا', nMyServices: 'خدماتي', nMyJobs: 'وظائفي', nClients: 'إنجازاتي', tlHomeT: 'معرض صفقات اسكيلورا',
-  allSkills: 'كل المهارات', skillType: 'نوع المهارة', myJobsSubC: 'بوستاتك والعروض اللي وصلتلك.', myJobsSubT: 'وظائف قدمت عليها أو بتشتغل عليها.',
-  yes: 'تأكيد', cancelBtn: 'إلغاء', startingFrom: 'ابتداءً من', newClient: 'عميل جديد', newTalent: 'صاحب مهارة جديد',
-  translatePost: 'ترجمة البوست', showOriginal: 'عرض الأصل', translated: 'مترجم', trUnavailable: 'ترجمة البوست ده محتاجة خدمة الترجمة بالذكاء الاصطناعي، وبتتوصل عن طريق الباك إند.',
-  contactTalent: 'تواصل مع صاحب المهارة', contactClient: 'تواصل مع العميل',
-  paidOf: 'المدفوع لحد دلوقتي: {a}', payAmount: 'المبلغ المراد دفعه الآن', depositNote: 'الحد الأدنى للعربون 25% من السعر المتفق عليه: {min}. وإنت اللي بتختار تدفع كام.', remainingNote: 'المتبقي: {n}.', leftAfter: 'هيفضل عليك {n} بعد الدفعة دي.',
-  payRemaining: 'ادفع المبلغ المتبقي', payBalanceFirst: 'ادفع كامل المتبقي قبل تأكيد الاستلام.', payNow: 'إتمام الدفع',
-  errDeposit: 'الدفعة الأولى لازم تكون 25% على الأقل من السعر المتفق عليه.', errAmount: 'اكتب مبلغا صحيحا لا يزيد عن المستحق.', errBalance: 'ادفع كامل المتبقي الأول.',
-  revReq: 'تم طلب تعديل', revSentT: 'تم طلب تعديل', revWhat: 'إيه المطلوب تعديله؟', revSend: 'إرسال طلب التعديل', revSent: 'تم إرسال طلب التعديل. العداد متوقف.',
-  rateT: 'قيّم', reviewPh: 'اكتب تعليقا قصيرا (اختياري)', sendReview: 'إرسال التقييم', reviewSent: 'شكرا على تقييمك.', alreadyRated: 'أنت قيّمت الشغل ده قبل كده.', errRated: 'أنت قيّمت الشغل ده قبل كده.',
-  reqConf: 'اطلب محادثة جماعية (Conference Chat)', startConf: 'ابدأ محادثة جماعية (Conference Chat)', confNote: 'المحادثة الجماعية بتجمع العميل وصاحب المهارة والأدمن في شات واحد لحل النزاع.', confMembers: 'العميل وصاحب المهارة والأدمن موجودين في الشات ده.',
-  role_client: 'عميل', role_talent: 'صاحب مهارة', role_admin: 'أدمن', ttype: { support: 'دعم فني', conference: 'محادثة جماعية (نزاع)' },
-  errCalc: 'احسب عمولة المنصة قبل الإرسال.', calcFirst: 'اضغط "احسب العمولة المخصومة" عشان تعرف هتستلم كام، وبعدها ابعت عرضك.', calcBtn: 'احسب العمولة المخصومة',
-  commT: 'شرائح عمولة المنصة', tierSmall: 'مهام بسيطة (حتى 999 ج)', tierSpecial: 'مهارات متخصصة (من 1000 إلى 4999 ج)', tierBig: 'مشاريع كبيرة (5000 ج فما أكثر)',
-  payoutM: 'طريقة التحويل', mWallet: 'محفظة إلكترونية', mInstapay: 'إنستاباي', mBank: 'تحويل بنكي', platformFee: 'عمولة المنصة', transferFee: 'مصاريف التحويل', youReceive: 'صافي ما تستلمه', feesNote: 'مصاريف التحويل الظاهرة هنا أمثلة وتختلف حسب طريقة التحويل.',
-  roleTalent: 'صاحب مهارة', roleClient: 'عميل', wkSite: 'عمل ميداني', wkDigital: 'عمل رقمي', workTypeL: 'نوع عملك',
-  profPosts: 'البوستات', profWork: 'الشغل والتقييمات', profReviews: 'التقييمات', profSettings: 'الإعدادات', noPosts: 'مفيش بوستات لسه.', noWork: 'مفيش شغل منتهي لسه.', noReviews: 'مفيش تقييمات لسه.', noReviewYet: 'مفيش تقييم لسه', withP: 'مع',
-  profInfo: 'بيانات الملف الشخصي', govL: 'المحافظة', areaL: 'المنطقة', changePw: 'تغيير كلمة المرور', oldPw: 'كلمة المرور الحالية', confirmPw: 'تأكيد كلمة المرور الجديدة', errMatch: 'كلمتا المرور غير متطابقتين.', errOldPw: 'كلمة المرور الحالية غير صحيحة.', pwChanged: 'تم تغيير كلمة المرور.',
-  contactUs: 'تواصل معنا', contactUsD: 'محتاج مساعدة؟ كلمنا على واتساب.', waBtn: 'تواصل عبر واتساب', waText: 'مرحبا سكيلورا، محتاج مساعدة في…',
-  facebook: 'المتابعة بحساب فيسبوك', achCount: '{n} شغل مكتمل',
-  dsClient: 'أحمد حسن', dsClientLetter: 'أ', dsTitle: 'لوجو لبراند برجر شبابي', dsDesc: 'ألوان زاهية وجريئة وأيقونة بسيطة.', dsP1: 'منى عادل', dsP2: 'يوسف علي', dsP3: 'سلمى رضا', dsDone: 'تم الاتفاق. فلوسك في أمان داخل الضمان.',
-  selfieId: 'صورة وجهك بجانب البطاقة', selfieHint: 'صورة واضحة. فريق سكيلورا بس هو اللي يشوفها.', errSelfie: 'ارفع صورة واضحة لوجهك بجانب البطاقة (JPG أو PNG أو WebP حتى 10MB).', privacyNote: 'صورتك مع البطاقة خاصة. فريق الإدارة فقط هو اللي يشوفها.',
-  emailSent: 'تم حفظ القرار. اتبعت إيميل للمتقدم بالقرار (تجريبي).', emailNote: 'المتقدم بيوصله إيميل بقرارك وسببه.',
-  errImg: 'استخدم صورة JPG أو PNG أو WebP حتى 10MB.', mediaHint: 'حتى 4 ملفات. الصور والفيديو 10MB والمستندات 5MB.', errMediaSize: 'الملف كبير (الصور والفيديو 10MB والمستندات 5MB).',
+  all: 'Ø§Ù„ÙƒÙ„', nTimeline: 'Ù…Ø¹Ø±Ø¶ ØµÙÙ‚Ø§Øª Ø§Ø³ÙƒÙŠÙ„ÙˆØ±Ø§', nMyServices: 'Ø®Ø¯Ù…Ø§ØªÙŠ', nMyJobs: 'ÙˆØ¸Ø§Ø¦ÙÙŠ', nClients: 'Ø¥Ù†Ø¬Ø§Ø²Ø§ØªÙŠ', tlHomeT: 'Ù…Ø¹Ø±Ø¶ ØµÙÙ‚Ø§Øª Ø§Ø³ÙƒÙŠÙ„ÙˆØ±Ø§',
+  allSkills: 'ÙƒÙ„ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª', skillType: 'Ù†ÙˆØ¹ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©', myJobsSubC: 'Ø¨ÙˆØ³ØªØ§ØªÙƒ ÙˆØ§Ù„Ø¹Ø±ÙˆØ¶ Ø§Ù„Ù„ÙŠ ÙˆØµÙ„ØªÙ„Ùƒ.', myJobsSubT: 'ÙˆØ¸Ø§Ø¦Ù Ù‚Ø¯Ù…Øª Ø¹Ù„ÙŠÙ‡Ø§ Ø£Ùˆ Ø¨ØªØ´ØªØºÙ„ Ø¹Ù„ÙŠÙ‡Ø§.',
+  yes: 'ØªØ£ÙƒÙŠØ¯', cancelBtn: 'Ø¥Ù„ØºØ§Ø¡', startingFrom: 'Ø§Ø¨ØªØ¯Ø§Ø¡Ù‹ Ù…Ù†', newClient: 'Ø¹Ù…ÙŠÙ„ Ø¬Ø¯ÙŠØ¯', newTalent: 'ØµØ§Ø­Ø¨ Ù…Ù‡Ø§Ø±Ø© Ø¬Ø¯ÙŠØ¯',
+  translatePost: 'ØªØ±Ø¬Ù…Ø© Ø§Ù„Ø¨ÙˆØ³Øª', showOriginal: 'Ø¹Ø±Ø¶ Ø§Ù„Ø£ØµÙ„', translated: 'Ù…ØªØ±Ø¬Ù…', trUnavailable: 'ØªØ±Ø¬Ù…Ø© Ø§Ù„Ø¨ÙˆØ³Øª Ø¯Ù‡ Ù…Ø­ØªØ§Ø¬Ø© Ø®Ø¯Ù…Ø© Ø§Ù„ØªØ±Ø¬Ù…Ø© Ø¨Ø§Ù„Ø°ÙƒØ§Ø¡ Ø§Ù„Ø§ØµØ·Ù†Ø§Ø¹ÙŠØŒ ÙˆØ¨ØªØªÙˆØµÙ„ Ø¹Ù† Ø·Ø±ÙŠÙ‚ Ø§Ù„Ø¨Ø§Ùƒ Ø¥Ù†Ø¯.',
+  contactTalent: 'ØªÙˆØ§ØµÙ„ Ù…Ø¹ ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©', contactClient: 'ØªÙˆØ§ØµÙ„ Ù…Ø¹ Ø§Ù„Ø¹Ù…ÙŠÙ„',
+  paidOf: 'Ø§Ù„Ù…Ø¯ÙÙˆØ¹ Ù„Ø­Ø¯ Ø¯Ù„ÙˆÙ‚ØªÙŠ: {a}', payAmount: 'Ø§Ù„Ù…Ø¨Ù„Øº Ø§Ù„Ù…Ø±Ø§Ø¯ Ø¯ÙØ¹Ù‡ Ø§Ù„Ø¢Ù†', depositNote: 'Ø§Ù„Ø­Ø¯ Ø§Ù„Ø£Ø¯Ù†Ù‰ Ù„Ù„Ø¹Ø±Ø¨ÙˆÙ† 25% Ù…Ù† Ø§Ù„Ø³Ø¹Ø± Ø§Ù„Ù…ØªÙÙ‚ Ø¹Ù„ÙŠÙ‡: {min}. ÙˆØ¥Ù†Øª Ø§Ù„Ù„ÙŠ Ø¨ØªØ®ØªØ§Ø± ØªØ¯ÙØ¹ ÙƒØ§Ù….', remainingNote: 'Ø§Ù„Ù…ØªØ¨Ù‚ÙŠ: {n}.', leftAfter: 'Ù‡ÙŠÙØ¶Ù„ Ø¹Ù„ÙŠÙƒ {n} Ø¨Ø¹Ø¯ Ø§Ù„Ø¯ÙØ¹Ø© Ø¯ÙŠ.',
+  payRemaining: 'Ø§Ø¯ÙØ¹ Ø§Ù„Ù…Ø¨Ù„Øº Ø§Ù„Ù…ØªØ¨Ù‚ÙŠ', payBalanceFirst: 'Ø§Ø¯ÙØ¹ ÙƒØ§Ù…Ù„ Ø§Ù„Ù…ØªØ¨Ù‚ÙŠ Ù‚Ø¨Ù„ ØªØ£ÙƒÙŠØ¯ Ø§Ù„Ø§Ø³ØªÙ„Ø§Ù….', payNow: 'Ø¥ØªÙ…Ø§Ù… Ø§Ù„Ø¯ÙØ¹',
+  errDeposit: 'Ø§Ù„Ø¯ÙØ¹Ø© Ø§Ù„Ø£ÙˆÙ„Ù‰ Ù„Ø§Ø²Ù… ØªÙƒÙˆÙ† 25% Ø¹Ù„Ù‰ Ø§Ù„Ø£Ù‚Ù„ Ù…Ù† Ø§Ù„Ø³Ø¹Ø± Ø§Ù„Ù…ØªÙÙ‚ Ø¹Ù„ÙŠÙ‡.', errAmount: 'Ø§ÙƒØªØ¨ Ù…Ø¨Ù„ØºØ§ ØµØ­ÙŠØ­Ø§ Ù„Ø§ ÙŠØ²ÙŠØ¯ Ø¹Ù† Ø§Ù„Ù…Ø³ØªØ­Ù‚.', errBalance: 'Ø§Ø¯ÙØ¹ ÙƒØ§Ù…Ù„ Ø§Ù„Ù…ØªØ¨Ù‚ÙŠ Ø§Ù„Ø£ÙˆÙ„.',
+  revReq: 'ØªÙ… Ø·Ù„Ø¨ ØªØ¹Ø¯ÙŠÙ„', revSentT: 'ØªÙ… Ø·Ù„Ø¨ ØªØ¹Ø¯ÙŠÙ„', revWhat: 'Ø¥ÙŠÙ‡ Ø§Ù„Ù…Ø·Ù„ÙˆØ¨ ØªØ¹Ø¯ÙŠÙ„Ù‡ØŸ', revSend: 'Ø¥Ø±Ø³Ø§Ù„ Ø·Ù„Ø¨ Ø§Ù„ØªØ¹Ø¯ÙŠÙ„', revSent: 'ØªÙ… Ø¥Ø±Ø³Ø§Ù„ Ø·Ù„Ø¨ Ø§Ù„ØªØ¹Ø¯ÙŠÙ„. Ø§Ù„Ø¹Ø¯Ø§Ø¯ Ù…ØªÙˆÙ‚Ù.',
+  rateT: 'Ù‚ÙŠÙ‘Ù…', reviewPh: 'Ø§ÙƒØªØ¨ ØªØ¹Ù„ÙŠÙ‚Ø§ Ù‚ØµÙŠØ±Ø§ (Ø§Ø®ØªÙŠØ§Ø±ÙŠ)', sendReview: 'Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„ØªÙ‚ÙŠÙŠÙ…', reviewSent: 'Ø´ÙƒØ±Ø§ Ø¹Ù„Ù‰ ØªÙ‚ÙŠÙŠÙ…Ùƒ.', alreadyRated: 'Ø£Ù†Øª Ù‚ÙŠÙ‘Ù…Øª Ø§Ù„Ø´ØºÙ„ Ø¯Ù‡ Ù‚Ø¨Ù„ ÙƒØ¯Ù‡.', errRated: 'Ø£Ù†Øª Ù‚ÙŠÙ‘Ù…Øª Ø§Ù„Ø´ØºÙ„ Ø¯Ù‡ Ù‚Ø¨Ù„ ÙƒØ¯Ù‡.',
+  reqConf: 'Ø§Ø·Ù„Ø¨ Ù…Ø­Ø§Ø¯Ø«Ø© Ø¬Ù…Ø§Ø¹ÙŠØ© (Conference Chat)', startConf: 'Ø§Ø¨Ø¯Ø£ Ù…Ø­Ø§Ø¯Ø«Ø© Ø¬Ù…Ø§Ø¹ÙŠØ© (Conference Chat)', confNote: 'Ø§Ù„Ù…Ø­Ø§Ø¯Ø«Ø© Ø§Ù„Ø¬Ù…Ø§Ø¹ÙŠØ© Ø¨ØªØ¬Ù…Ø¹ Ø§Ù„Ø¹Ù…ÙŠÙ„ ÙˆØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© ÙˆØ§Ù„Ø£Ø¯Ù…Ù† ÙÙŠ Ø´Ø§Øª ÙˆØ§Ø­Ø¯ Ù„Ø­Ù„ Ø§Ù„Ù†Ø²Ø§Ø¹.', confMembers: 'Ø§Ù„Ø¹Ù…ÙŠÙ„ ÙˆØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© ÙˆØ§Ù„Ø£Ø¯Ù…Ù† Ù…ÙˆØ¬ÙˆØ¯ÙŠÙ† ÙÙŠ Ø§Ù„Ø´Ø§Øª Ø¯Ù‡.',
+  role_client: 'Ø¹Ù…ÙŠÙ„', role_talent: 'ØµØ§Ø­Ø¨ Ù…Ù‡Ø§Ø±Ø©', role_admin: 'Ø£Ø¯Ù…Ù†', ttype: { support: 'Ø¯Ø¹Ù… ÙÙ†ÙŠ', conference: 'Ù…Ø­Ø§Ø¯Ø«Ø© Ø¬Ù…Ø§Ø¹ÙŠØ© (Ù†Ø²Ø§Ø¹)' },
+  errCalc: 'Ø§Ø­Ø³Ø¨ Ø¹Ù…ÙˆÙ„Ø© Ø§Ù„Ù…Ù†ØµØ© Ù‚Ø¨Ù„ Ø§Ù„Ø¥Ø±Ø³Ø§Ù„.', calcFirst: 'Ø§Ø¶ØºØ· "Ø§Ø­Ø³Ø¨ Ø§Ù„Ø¹Ù…ÙˆÙ„Ø© Ø§Ù„Ù…Ø®ØµÙˆÙ…Ø©" Ø¹Ø´Ø§Ù† ØªØ¹Ø±Ù Ù‡ØªØ³ØªÙ„Ù… ÙƒØ§Ù…ØŒ ÙˆØ¨Ø¹Ø¯Ù‡Ø§ Ø§Ø¨Ø¹Øª Ø¹Ø±Ø¶Ùƒ.', calcBtn: 'Ø§Ø­Ø³Ø¨ Ø§Ù„Ø¹Ù…ÙˆÙ„Ø© Ø§Ù„Ù…Ø®ØµÙˆÙ…Ø©',
+  commT: 'Ø´Ø±Ø§Ø¦Ø­ Ø¹Ù…ÙˆÙ„Ø© Ø§Ù„Ù…Ù†ØµØ©', tierSmall: 'Ù…Ù‡Ø§Ù… Ø¨Ø³ÙŠØ·Ø© (Ø­ØªÙ‰ 999 Ø¬)', tierSpecial: 'Ù…Ù‡Ø§Ø±Ø§Øª Ù…ØªØ®ØµØµØ© (Ù…Ù† 1000 Ø¥Ù„Ù‰ 4999 Ø¬)', tierBig: 'Ù…Ø´Ø§Ø±ÙŠØ¹ ÙƒØ¨ÙŠØ±Ø© (5000 Ø¬ ÙÙ…Ø§ Ø£ÙƒØ«Ø±)',
+  payoutM: 'Ø·Ø±ÙŠÙ‚Ø© Ø§Ù„ØªØ­ÙˆÙŠÙ„', mWallet: 'Ù…Ø­ÙØ¸Ø© Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠØ©', mInstapay: 'Ø¥Ù†Ø³ØªØ§Ø¨Ø§ÙŠ', mBank: 'ØªØ­ÙˆÙŠÙ„ Ø¨Ù†ÙƒÙŠ', platformFee: 'Ø¹Ù…ÙˆÙ„Ø© Ø§Ù„Ù…Ù†ØµØ©', transferFee: 'Ù…ØµØ§Ø±ÙŠÙ Ø§Ù„ØªØ­ÙˆÙŠÙ„', youReceive: 'ØµØ§ÙÙŠ Ù…Ø§ ØªØ³ØªÙ„Ù…Ù‡', feesNote: 'Ù…ØµØ§Ø±ÙŠÙ Ø§Ù„ØªØ­ÙˆÙŠÙ„ Ø§Ù„Ø¸Ø§Ù‡Ø±Ø© Ù‡Ù†Ø§ Ø£Ù…Ø«Ù„Ø© ÙˆØªØ®ØªÙ„Ù Ø­Ø³Ø¨ Ø·Ø±ÙŠÙ‚Ø© Ø§Ù„ØªØ­ÙˆÙŠÙ„.',
+  roleTalent: 'ØµØ§Ø­Ø¨ Ù…Ù‡Ø§Ø±Ø©', roleClient: 'Ø¹Ù…ÙŠÙ„', wkSite: 'Ø¹Ù…Ù„ Ù…ÙŠØ¯Ø§Ù†ÙŠ', wkDigital: 'Ø¹Ù…Ù„ Ø±Ù‚Ù…ÙŠ', workTypeL: 'Ù†ÙˆØ¹ Ø¹Ù…Ù„Ùƒ',
+  profPosts: 'Ø§Ù„Ø¨ÙˆØ³ØªØ§Øª', profWork: 'Ø§Ù„Ø´ØºÙ„ ÙˆØ§Ù„ØªÙ‚ÙŠÙŠÙ…Ø§Øª', profReviews: 'Ø§Ù„ØªÙ‚ÙŠÙŠÙ…Ø§Øª', profSettings: 'Ø§Ù„Ø¥Ø¹Ø¯Ø§Ø¯Ø§Øª', noPosts: 'Ù…ÙÙŠØ´ Ø¨ÙˆØ³ØªØ§Øª Ù„Ø³Ù‡.', noWork: 'Ù…ÙÙŠØ´ Ø´ØºÙ„ Ù…Ù†ØªÙ‡ÙŠ Ù„Ø³Ù‡.', noReviews: 'Ù…ÙÙŠØ´ ØªÙ‚ÙŠÙŠÙ…Ø§Øª Ù„Ø³Ù‡.', noReviewYet: 'Ù…ÙÙŠØ´ ØªÙ‚ÙŠÙŠÙ… Ù„Ø³Ù‡', withP: 'Ù…Ø¹',
+  profInfo: 'Ø¨ÙŠØ§Ù†Ø§Øª Ø§Ù„Ù…Ù„Ù Ø§Ù„Ø´Ø®ØµÙŠ', govL: 'Ø§Ù„Ù…Ø­Ø§ÙØ¸Ø©', areaL: 'Ø§Ù„Ù…Ù†Ø·Ù‚Ø©', changePw: 'ØªØºÙŠÙŠØ± ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ±', oldPw: 'ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ± Ø§Ù„Ø­Ø§Ù„ÙŠØ©', confirmPw: 'ØªØ£ÙƒÙŠØ¯ ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ± Ø§Ù„Ø¬Ø¯ÙŠØ¯Ø©', errMatch: 'ÙƒÙ„Ù…ØªØ§ Ø§Ù„Ù…Ø±ÙˆØ± ØºÙŠØ± Ù…ØªØ·Ø§Ø¨Ù‚ØªÙŠÙ†.', errOldPw: 'ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ± Ø§Ù„Ø­Ø§Ù„ÙŠØ© ØºÙŠØ± ØµØ­ÙŠØ­Ø©.', pwChanged: 'ØªÙ… ØªØºÙŠÙŠØ± ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ±.',
+  contactUs: 'ØªÙˆØ§ØµÙ„ Ù…Ø¹Ù†Ø§', contactUsD: 'Ù…Ø­ØªØ§Ø¬ Ù…Ø³Ø§Ø¹Ø¯Ø©ØŸ ÙƒÙ„Ù…Ù†Ø§ Ø¹Ù„Ù‰ ÙˆØ§ØªØ³Ø§Ø¨.', waBtn: 'ØªÙˆØ§ØµÙ„ Ø¹Ø¨Ø± ÙˆØ§ØªØ³Ø§Ø¨', waText: 'Ù…Ø±Ø­Ø¨Ø§ Ø³ÙƒÙŠÙ„ÙˆØ±Ø§ØŒ Ù…Ø­ØªØ§Ø¬ Ù…Ø³Ø§Ø¹Ø¯Ø© ÙÙŠâ€¦',
+  facebook: 'Ø§Ù„Ù…ØªØ§Ø¨Ø¹Ø© Ø¨Ø­Ø³Ø§Ø¨ ÙÙŠØ³Ø¨ÙˆÙƒ', achCount: '{n} Ø´ØºÙ„ Ù…ÙƒØªÙ…Ù„',
+  dsClient: 'Ø£Ø­Ù…Ø¯ Ø­Ø³Ù†', dsClientLetter: 'Ø£', dsTitle: 'Ù„ÙˆØ¬Ùˆ Ù„Ø¨Ø±Ø§Ù†Ø¯ Ø¨Ø±Ø¬Ø± Ø´Ø¨Ø§Ø¨ÙŠ', dsDesc: 'Ø£Ù„ÙˆØ§Ù† Ø²Ø§Ù‡ÙŠØ© ÙˆØ¬Ø±ÙŠØ¦Ø© ÙˆØ£ÙŠÙ‚ÙˆÙ†Ø© Ø¨Ø³ÙŠØ·Ø©.', dsP1: 'Ù…Ù†Ù‰ Ø¹Ø§Ø¯Ù„', dsP2: 'ÙŠÙˆØ³Ù Ø¹Ù„ÙŠ', dsP3: 'Ø³Ù„Ù…Ù‰ Ø±Ø¶Ø§', dsDone: 'ØªÙ… Ø§Ù„Ø§ØªÙØ§Ù‚. ÙÙ„ÙˆØ³Ùƒ ÙÙŠ Ø£Ù…Ø§Ù† Ø¯Ø§Ø®Ù„ Ø§Ù„Ø¶Ù…Ø§Ù†.',
+  selfieId: 'ØµÙˆØ±Ø© ÙˆØ¬Ù‡Ùƒ Ø¨Ø¬Ø§Ù†Ø¨ Ø§Ù„Ø¨Ø·Ø§Ù‚Ø©', selfieHint: 'ØµÙˆØ±Ø© ÙˆØ§Ø¶Ø­Ø©. ÙØ±ÙŠÙ‚ Ø³ÙƒÙŠÙ„ÙˆØ±Ø§ Ø¨Ø³ Ù‡Ùˆ Ø§Ù„Ù„ÙŠ ÙŠØ´ÙˆÙÙ‡Ø§.', errSelfie: 'Ø§Ø±ÙØ¹ ØµÙˆØ±Ø© ÙˆØ§Ø¶Ø­Ø© Ù„ÙˆØ¬Ù‡Ùƒ Ø¨Ø¬Ø§Ù†Ø¨ Ø§Ù„Ø¨Ø·Ø§Ù‚Ø© (JPG Ø£Ùˆ PNG Ø£Ùˆ WebP Ø­ØªÙ‰ 10MB).', privacyNote: 'ØµÙˆØ±ØªÙƒ Ù…Ø¹ Ø§Ù„Ø¨Ø·Ø§Ù‚Ø© Ø®Ø§ØµØ©. ÙØ±ÙŠÙ‚ Ø§Ù„Ø¥Ø¯Ø§Ø±Ø© ÙÙ‚Ø· Ù‡Ùˆ Ø§Ù„Ù„ÙŠ ÙŠØ´ÙˆÙÙ‡Ø§.',
+  emailSent: 'ØªÙ… Ø­ÙØ¸ Ø§Ù„Ù‚Ø±Ø§Ø±. Ø§ØªØ¨Ø¹Øª Ø¥ÙŠÙ…ÙŠÙ„ Ù„Ù„Ù…ØªÙ‚Ø¯Ù… Ø¨Ø§Ù„Ù‚Ø±Ø§Ø± (ØªØ¬Ø±ÙŠØ¨ÙŠ).', emailNote: 'Ø§Ù„Ù…ØªÙ‚Ø¯Ù… Ø¨ÙŠÙˆØµÙ„Ù‡ Ø¥ÙŠÙ…ÙŠÙ„ Ø¨Ù‚Ø±Ø§Ø±Ùƒ ÙˆØ³Ø¨Ø¨Ù‡.',
+  errImg: 'Ø§Ø³ØªØ®Ø¯Ù… ØµÙˆØ±Ø© JPG Ø£Ùˆ PNG Ø£Ùˆ WebP Ø­ØªÙ‰ 10MB.', mediaHint: 'Ø­ØªÙ‰ 4 Ù…Ù„ÙØ§Øª. Ø§Ù„ØµÙˆØ± ÙˆØ§Ù„ÙÙŠØ¯ÙŠÙˆ 10MB ÙˆØ§Ù„Ù…Ø³ØªÙ†Ø¯Ø§Øª 5MB.', errMediaSize: 'Ø§Ù„Ù…Ù„Ù ÙƒØ¨ÙŠØ± (Ø§Ù„ØµÙˆØ± ÙˆØ§Ù„ÙÙŠØ¯ÙŠÙˆ 10MB ÙˆØ§Ù„Ù…Ø³ØªÙ†Ø¯Ø§Øª 5MB).',
 });
 
 Object.assign(L.en, { nProfile: 'My Profile' });
-Object.assign(L.ar, { nProfile: 'صفحتي' });
+Object.assign(L.ar, { nProfile: 'ØµÙØ­ØªÙŠ' });
 
 // ===== Round 4: bans (demo), Skillora Gallery, work type for talents =====
 Object.assign(L.en, {
@@ -276,178 +276,178 @@ Object.assign(L.en, {
   stServices: 'Service posts', stOrders: 'Orders', stDone: 'Completed', stProps: 'Proposals', stRating: 'Rating', stTrust: 'Trust', stEarned: 'Earned',
 });
 Object.assign(L.ar, {
-  nUsers: 'المواهب والحظر', bannedKpi: 'مواهب محظورة', stActive: 'نشط', stBanned: 'محظور', banPermBadge: 'محظور نهائيًا',
-  banBtn: 'حظر الموهبة', unbanBtn: 'فك الحظر', banConfirm: 'تأكيد الحظر', banReasonL: 'السبب', banDuration: 'مدة الحظر',
-  banPerm: 'نهائي', banDays: '{n} يوم', banDone: 'تم حظر الموهبة (بيانات تجريبية).', unbanDone: 'تم فك الحظر.',
-  banTitle: 'الحساب ده محظور', banUntil: 'الحساب هيتفتح في', banLeft: 'باقي {n} يوم', banPermanent: 'الحظر ده نهائي.',
-  banAuto: 'الحساب هيتفتح لوحده أول ما المدة تخلص.', banContact: 'لو شايف إن ده غلط، كلّم دعم سكيلورا.',
-  banSince: 'تاريخ الحظر', banHiddenN: '{n} بوست خدمة لصاحب المهارة ده مخفي عن العملاء والزوار (إنت بس اللي بتشوفه).',
-  banEffect: 'طول فترة الحظر مش هيقدر يسجل دخول، وبوستات خدماته هتختفي عن العملاء والزوار. إنت بس اللي هتفضل تشوفها.',
-  banDemoNote: 'بيانات تجريبية: الحظر محفوظ في المتصفح ده بس. الباك إند هيخزنه بعدين.',
-  hiddenBan: 'مخفي بسبب الحظر', hiddenBanNote: 'العملاء والزوار مش شايفين البوست ده طول فترة حظر الموهبة.',
-  stServices: 'بوستات الخدمات', stOrders: 'الطلبات', stDone: 'المكتملة', stProps: 'العروض', stRating: 'التقييم', stTrust: 'الثقة', stEarned: 'الأرباح',
+  nUsers: 'Ø§Ù„Ù…ÙˆØ§Ù‡Ø¨ ÙˆØ§Ù„Ø­Ø¸Ø±', bannedKpi: 'Ù…ÙˆØ§Ù‡Ø¨ Ù…Ø­Ø¸ÙˆØ±Ø©', stActive: 'Ù†Ø´Ø·', stBanned: 'Ù…Ø­Ø¸ÙˆØ±', banPermBadge: 'Ù…Ø­Ø¸ÙˆØ± Ù†Ù‡Ø§Ø¦ÙŠÙ‹Ø§',
+  banBtn: 'Ø­Ø¸Ø± Ø§Ù„Ù…ÙˆÙ‡Ø¨Ø©', unbanBtn: 'ÙÙƒ Ø§Ù„Ø­Ø¸Ø±', banConfirm: 'ØªØ£ÙƒÙŠØ¯ Ø§Ù„Ø­Ø¸Ø±', banReasonL: 'Ø§Ù„Ø³Ø¨Ø¨', banDuration: 'Ù…Ø¯Ø© Ø§Ù„Ø­Ø¸Ø±',
+  banPerm: 'Ù†Ù‡Ø§Ø¦ÙŠ', banDays: '{n} ÙŠÙˆÙ…', banDone: 'ØªÙ… Ø­Ø¸Ø± Ø§Ù„Ù…ÙˆÙ‡Ø¨Ø© (Ø¨ÙŠØ§Ù†Ø§Øª ØªØ¬Ø±ÙŠØ¨ÙŠØ©).', unbanDone: 'ØªÙ… ÙÙƒ Ø§Ù„Ø­Ø¸Ø±.',
+  banTitle: 'Ø§Ù„Ø­Ø³Ø§Ø¨ Ø¯Ù‡ Ù…Ø­Ø¸ÙˆØ±', banUntil: 'Ø§Ù„Ø­Ø³Ø§Ø¨ Ù‡ÙŠØªÙØªØ­ ÙÙŠ', banLeft: 'Ø¨Ø§Ù‚ÙŠ {n} ÙŠÙˆÙ…', banPermanent: 'Ø§Ù„Ø­Ø¸Ø± Ø¯Ù‡ Ù†Ù‡Ø§Ø¦ÙŠ.',
+  banAuto: 'Ø§Ù„Ø­Ø³Ø§Ø¨ Ù‡ÙŠØªÙØªØ­ Ù„ÙˆØ­Ø¯Ù‡ Ø£ÙˆÙ„ Ù…Ø§ Ø§Ù„Ù…Ø¯Ø© ØªØ®Ù„Øµ.', banContact: 'Ù„Ùˆ Ø´Ø§ÙŠÙ Ø¥Ù† Ø¯Ù‡ ØºÙ„Ø·ØŒ ÙƒÙ„Ù‘Ù… Ø¯Ø¹Ù… Ø³ÙƒÙŠÙ„ÙˆØ±Ø§.',
+  banSince: 'ØªØ§Ø±ÙŠØ® Ø§Ù„Ø­Ø¸Ø±', banHiddenN: '{n} Ø¨ÙˆØ³Øª Ø®Ø¯Ù…Ø© Ù„ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© Ø¯Ù‡ Ù…Ø®ÙÙŠ Ø¹Ù† Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡ ÙˆØ§Ù„Ø²ÙˆØ§Ø± (Ø¥Ù†Øª Ø¨Ø³ Ø§Ù„Ù„ÙŠ Ø¨ØªØ´ÙˆÙÙ‡).',
+  banEffect: 'Ø·ÙˆÙ„ ÙØªØ±Ø© Ø§Ù„Ø­Ø¸Ø± Ù…Ø´ Ù‡ÙŠÙ‚Ø¯Ø± ÙŠØ³Ø¬Ù„ Ø¯Ø®ÙˆÙ„ØŒ ÙˆØ¨ÙˆØ³ØªØ§Øª Ø®Ø¯Ù…Ø§ØªÙ‡ Ù‡ØªØ®ØªÙÙŠ Ø¹Ù† Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡ ÙˆØ§Ù„Ø²ÙˆØ§Ø±. Ø¥Ù†Øª Ø¨Ø³ Ø§Ù„Ù„ÙŠ Ù‡ØªÙØ¶Ù„ ØªØ´ÙˆÙÙ‡Ø§.',
+  banDemoNote: 'Ø¨ÙŠØ§Ù†Ø§Øª ØªØ¬Ø±ÙŠØ¨ÙŠØ©: Ø§Ù„Ø­Ø¸Ø± Ù…Ø­ÙÙˆØ¸ ÙÙŠ Ø§Ù„Ù…ØªØµÙØ­ Ø¯Ù‡ Ø¨Ø³. Ø§Ù„Ø¨Ø§Ùƒ Ø¥Ù†Ø¯ Ù‡ÙŠØ®Ø²Ù†Ù‡ Ø¨Ø¹Ø¯ÙŠÙ†.',
+  hiddenBan: 'Ù…Ø®ÙÙŠ Ø¨Ø³Ø¨Ø¨ Ø§Ù„Ø­Ø¸Ø±', hiddenBanNote: 'Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡ ÙˆØ§Ù„Ø²ÙˆØ§Ø± Ù…Ø´ Ø´Ø§ÙŠÙÙŠÙ† Ø§Ù„Ø¨ÙˆØ³Øª Ø¯Ù‡ Ø·ÙˆÙ„ ÙØªØ±Ø© Ø­Ø¸Ø± Ø§Ù„Ù…ÙˆÙ‡Ø¨Ø©.',
+  stServices: 'Ø¨ÙˆØ³ØªØ§Øª Ø§Ù„Ø®Ø¯Ù…Ø§Øª', stOrders: 'Ø§Ù„Ø·Ù„Ø¨Ø§Øª', stDone: 'Ø§Ù„Ù…ÙƒØªÙ…Ù„Ø©', stProps: 'Ø§Ù„Ø¹Ø±ÙˆØ¶', stRating: 'Ø§Ù„ØªÙ‚ÙŠÙŠÙ…', stTrust: 'Ø§Ù„Ø«Ù‚Ø©', stEarned: 'Ø§Ù„Ø£Ø±Ø¨Ø§Ø­',
 });
 
 // ===== Round 5 =====
 Object.assign(L.en, { talentsN: '{n} talents', seeGallery: 'Open the Gallery', ftTag: 'A trusted marketplace where skills meet clients, and every payment is protected until the work is done.', ftPlatform: 'Platform', ftSkills: 'Skills', ftContact: 'Contact', ftRights: 'All rights reserved.', ftMade: 'Made in Egypt', ftT1: 'Payments held in escrow', ftT2: 'Secure online payment', ftT3: 'Verified talents' });
-Object.assign(L.ar, { talentsN: '{n} من أصحاب المهارات', seeGallery: 'افتح المعرض', ftTag: 'منصة موثوقة تجمع أصحاب المهارات والعملاء، ويبقى كل دفع محميًا حتى اكتمال العمل.', ftPlatform: 'المنصة', ftSkills: 'المهارات', ftContact: 'تواصل معنا', ftRights: 'جميع الحقوق محفوظة.', ftMade: 'صُنع في مصر', ftT1: 'مدفوعات محفوظة بضمان', ftT2: 'دفع إلكتروني آمن', ftT3: 'أصحاب مهارات موثّقون' });
+Object.assign(L.ar, { talentsN: '{n} Ù…Ù† Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª', seeGallery: 'Ø§ÙØªØ­ Ø§Ù„Ù…Ø¹Ø±Ø¶', ftTag: 'Ù…Ù†ØµØ© Ù…ÙˆØ«ÙˆÙ‚Ø© ØªØ¬Ù…Ø¹ Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª ÙˆØ§Ù„Ø¹Ù…Ù„Ø§Ø¡ØŒ ÙˆÙŠØ¨Ù‚Ù‰ ÙƒÙ„ Ø¯ÙØ¹ Ù…Ø­Ù…ÙŠÙ‹Ø§ Ø­ØªÙ‰ Ø§ÙƒØªÙ…Ø§Ù„ Ø§Ù„Ø¹Ù…Ù„.', ftPlatform: 'Ø§Ù„Ù…Ù†ØµØ©', ftSkills: 'Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª', ftContact: 'ØªÙˆØ§ØµÙ„ Ù…Ø¹Ù†Ø§', ftRights: 'Ø¬Ù…ÙŠØ¹ Ø§Ù„Ø­Ù‚ÙˆÙ‚ Ù…Ø­ÙÙˆØ¸Ø©.', ftMade: 'ØµÙÙ†Ø¹ ÙÙŠ Ù…ØµØ±', ftT1: 'Ù…Ø¯ÙÙˆØ¹Ø§Øª Ù…Ø­ÙÙˆØ¸Ø© Ø¨Ø¶Ù…Ø§Ù†', ftT2: 'Ø¯ÙØ¹ Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ Ø¢Ù…Ù†', ftT3: 'Ø£ØµØ­Ø§Ø¨ Ù…Ù‡Ø§Ø±Ø§Øª Ù…ÙˆØ«Ù‘Ù‚ÙˆÙ†' });
 
 Object.assign(L.en, { postGone: 'This post is not available now. It may have been deleted.', nUsers: 'Talents', adminTitle: 'Platform administrator' });
-Object.assign(L.ar, { postGone: 'هذا المنشور غير متاح حاليًا، ويمكن أن يكون قد حُذف.', nUsers: 'أصحاب المهارات', adminTitle: 'مدير المنصة' });
+Object.assign(L.ar, { postGone: 'Ù‡Ø°Ø§ Ø§Ù„Ù…Ù†Ø´ÙˆØ± ØºÙŠØ± Ù…ØªØ§Ø­ Ø­Ø§Ù„ÙŠÙ‹Ø§ØŒ ÙˆÙŠÙ…ÙƒÙ† Ø£Ù† ÙŠÙƒÙˆÙ† Ù‚Ø¯ Ø­ÙØ°Ù.', nUsers: 'Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª', adminTitle: 'Ù…Ø¯ÙŠØ± Ø§Ù„Ù…Ù†ØµØ©' });
 
 // ===== Arabic wording: formal Arabic for buttons, options and messages. The AI result texts (understood, whyT, unclear, aiNote ...) stay colloquial on purpose. =====
 Object.assign(L.ar, {
- "search": "ماذا تحتاج؟",
- "safe": "كيف يبقى مالك في أمان",
- "s2d": "الملفات والملاحظات الصوتية والمحادثة كلها داخل الطلب، فكل شيء موثّق.",
- "none": "لا توجد خدمات مطابقة. جرّب مهارة أخرى أو سعرًا أعلى.",
- "brT": "اكتب ما تحتاج إليه",
- "wa": "سنرسل لك تذكيرًا عبر واتساب قبل التحويل بـ 12 ساعة.",
- "rev": "اطلب تعديلًا",
- "paid": "أكّدت Paymob الدفع. أموالك الآن في الضمان.",
- "ord": "اطلب مثل هذه الخدمة",
- "otpT": "اكتب الرمز الذي وصلك على البريد الإلكتروني",
- "iHire": "أريد التوظيف",
- "iHireD": "ابحث عن خدمات موثوقة واطلبها",
- "iWork": "أريد العمل",
- "iWorkD": "اعرض مهارتك واستلم أرباحك بأمان",
- "haveAcc": "لديك حساب؟",
- "errExists": "هذا البريد مسجّل من قبل. سجّل الدخول بدلًا من ذلك.",
- "errTries": "محاولات خاطئة كثيرة. اطلب رمزًا جديدًا.",
- "fgD": "اكتب بريدك وسنرسل لك رمزًا.",
- "sendCode": "إرسال الرمز",
- "pwDone": "تم تغيير كلمة المرور. يمكنك تسجيل الدخول الآن.",
- "obD": "يراه العملاء أولًا. يمكنك تعديله لاحقًا.",
- "skip": "تخطَّ الآن",
- "briefSend": "إرسال الـ Brief (دون دفع الآن)",
- "briefSent": "تم إرسال الـ Brief. ستدفع بعد أن يقبل صاحب المهارة.",
- "noTickets": "لا توجد تذاكر بعد.",
- "refundNote": "إذا وافق المشرف، تسترد السعر بعد خصم الرسوم الإدارية.",
- "pendingMsg": "نراجع طلبك وسنبلغك عند اعتماده.",
- "appSent": "تم إرسال الطلب. سنراجعه قريبًا.",
- "privacyNote": "صورتك مع البطاقة خاصة، ولا يراها إلا فريق الإدارة.",
- "noMsgs": "لا توجد رسائل بعد.",
- "noServices": "لم تضف أي خدمة بعد.",
- "oracleD": "الأسعار المعتادة لهذه الفئة على سكيلورا. أنت وحدك من يراها.",
- "noOrders": "لا توجد طلبات بعد.",
- "noOrdersC": "لا توجد طلبات بعد.",
- "jobsSub": "وظائف مفتوحة من العملاء. قدّم عرضك ضمن ميزانية العميل.",
- "tabMineT": "وظائف قدّمت عليها",
- "noJobs": "لا توجد وظائف مطابقة.",
- "errBud": "اكتب نطاق ميزانية صحيحًا: الحد الأدنى أكبر من صفر والأقصى ليس أقل منه.",
- "coverMsg": "لماذا أنت الشخص المناسب؟",
- "accepted": "تم قبول العرض. الوظيفة الآن قيد التنفيذ.",
- "closedProps": "هذه الوظيفة لم تعد تستقبل عروضًا.",
- "dspReason": "ماذا حدث؟",
- "dspBanner": "يوجد نزاع مفتوح. تبقى الأموال في الضمان.",
- "errNotApproved": "يمكن لأصحاب المهارات المعتمدين فقط تقديم عروض.",
- "errJobClosed": "هذه الوظيفة لم تعد مفتوحة.",
- "errHasProposal": "لقد قدّمت عرضًا لهذه الوظيفة من قبل.",
- "errJobLocked": "لم يعد تعديل هذه الوظيفة ممكنًا.",
- "errHold": "لم تنتهِ فترة الحجز بعد.",
- "errPerm": "غير مسموح لك بهذا الإجراء.",
- "matchSub": "أخبرنا بما تحتاج إليه بكلماتك، وسنجد لك أصحاب المهارات المناسبين.",
- "heroHint": "اكتب ما تحتاج إليه بكلماتك، بالعربية أو الإنجليزية، وسنرشّح لك أصحاب المهارات المناسبين.",
- "editQuery": "اكتب ما تحتاج إليه",
- "viewService": "اعرض الخدمة",
- "postAsJob": "انشر كوظيفة",
- "tlSub": "اعرض مهاراتك أو شارك احتياجك. يقدّم أصحاب المهارات عروضهم للعملاء، ويكتشف العملاء المهارات.",
- "tlLogin": "سجّل الدخول لتنشر في معرض الصفقات.",
- "composeNeed": "ماذا تحتاج؟ صِفه وحدّد نطاق ميزانيتك…",
- "errMediaType": "نوع الملف غير مسموح. استخدم صورًا أو فيديو MP4/WebM أو PDF أو Word أو نصًا.",
- "tlHomeD": "انشر احتياجك أو مهارتك. يقدّم أصحاب المهارات عروضهم ضمن ميزانيتك، ويجد العملاء الشخص المناسب بسرعة.",
- "heroTag": "Skillora توصّلك إلى ما تريد بأمان",
- "heroL2": "تعامل بأمان مع نظام حجز المدفوعات حتى تؤكد الاستلام",
- "oopsD": "تعذّر عرض هذه الصفحة. حدّثها أو ارجع إلى الصفحة الرئيسية.",
- "myJobsSubC": "منشوراتك والعروض التي وصلتك.",
- "myJobsSubT": "وظائف قدّمت عليها أو تعمل عليها.",
- "trUnavailable": "ترجمة هذا المنشور تحتاج إلى خدمة الترجمة بالذكاء الاصطناعي، وتتوفر عبر الخادم الخلفي.",
- "paidOf": "المدفوع حتى الآن: {a}",
- "depositNote": "الحد الأدنى للعربون 25% من السعر المتفق عليه: {min}. وأنت تختار المبلغ الذي تدفعه.",
- "leftAfter": "سيتبقى عليك {n} بعد هذه الدفعة.",
- "errDeposit": "يجب أن تكون الدفعة الأولى 25% على الأقل من السعر المتفق عليه.",
- "revWhat": "ما المطلوب تعديله؟",
- "alreadyRated": "لقد قيّمت هذا العمل من قبل.",
- "errRated": "لقد قيّمت هذا العمل من قبل.",
- "confMembers": "العميل وصاحب المهارة والمشرف موجودون في هذه المحادثة.",
- "calcFirst": "اضغط «احسب العمولة المخصومة» لتعرف ما ستستلمه، ثم أرسل عرضك.",
- "feesNote": "مصاريف التحويل الظاهرة هنا أمثلة وتختلف بحسب طريقة التحويل.",
- "noWork": "لا يوجد عمل منتهٍ بعد.",
- "noReviews": "لا توجد تقييمات بعد.",
- "noReviewYet": "لا يوجد تقييم بعد",
- "selfieHint": "صورة واضحة، ولا يراها إلا فريق سكيلورا.",
- "banTitle": "هذا الحساب محظور",
- "banPermanent": "هذا الحظر نهائي.",
- "banAuto": "سيُفتح الحساب تلقائيًا عند انتهاء المدة.",
- "banContact": "إن كنت ترى أن ذلك خطأ، تواصل مع دعم سكيلورا.",
- "banHiddenN": "{n} منشور خدمة لصاحب المهارة هذا مخفي عن العملاء والزوار (أنت وحدك تراه).",
- "banEffect": "طوال فترة الحظر لن يتمكن من تسجيل الدخول، وستختفي منشورات خدماته عن العملاء والزوار، ولن يراها إلا أنت.",
- "banDemoNote": "بيانات تجريبية: الحظر محفوظ في هذا المتصفح فقط، وسيخزّنه الخادم الخلفي لاحقًا.",
- "hiddenBanNote": "لا يراه العملاء والزوار طوال فترة حظر صاحب المهارة.",
- "banUntil": "يُفتح الحساب في",
- "banLeft": "متبقٍّ {n} يوم",
- "h1": "وظّف مهارة موثوقة. أموالك محجوزة حتى يُسلَّم العمل.",
- "s1t": "تدفع لسكيلورا",
- "s1d": "يُحجز مبلغك في الضمان ولا يذهب مباشرة إلى صاحب المهارة.",
- "s2t": "صاحب المهارة يسلّم",
- "s3t": "توافق ويستلم",
- "s3d": "أكّد الاستلام، وإلا تُحوَّل الأموال تلقائيًا بعد 48 ساعة.",
- "brP": "اكتب بطريقتك، بالعربية أو الإنجليزية",
- "dspd": "تم تجميد الأموال. سيراجع المشرف المحادثة والملفات والـ Brief.",
- "revd": "تم طلب التعديل. توقف العدّاد.",
- "rld": "تم تحويل الأموال إلى صاحب المهارة.",
- "lgT": "أهلًا بعودتك",
- "vfD": "أرسلنا رمزًا من 6 أرقام إلى",
- "errCode": "الرمز غير صحيح. حاول مجددًا.",
- "codeSent": "تم إرسال رمز جديد.",
- "welcome": "أهلًا بك في سكيلورا",
- "gateMsg": "يمكنك نشر الخدمات واستقبال الطلبات بعد أن يعتمد المشرف حسابك.",
- "closedNote": "التذكرة مغلقة ولا يمكن إعادة فتحها. يمكنك فتح تذكرة جديدة.",
- "applyD": "عرّفنا بعملك. يراجع الفريق كل طلب.",
- "errName4": "اكتب اسمك الرباعي.",
- "errPhone": "اكتب رقم هاتف مصريًا (11 رقمًا).",
- "errBio": "اكتب 20 حرفًا على الأقل عن عملك.",
- "needText": "املأ كل الحقول.",
- "lowPrice": "سعرك أقل بكثير من السوق. راجعه قبل النشر.",
- "holdLocked": "يُتاح القرار عند انتهاء فترة الحجز.",
- "errRange": "يجب أن يكون سعرك ضمن نطاق ميزانية العميل.",
- "onlyClients": "سجّل الدخول كعميل لبدء طلب.",
- "errMediaMax": "يمكنك إرفاق 4 ملفات كحد أقصى.",
- "tlJoin": "افتح معرض الصفقات",
- "stk2": "الأموال في الضمان",
- "contactUsD": "تحتاج إلى مساعدة؟ تواصل معنا عبر واتساب.",
- "waText": "مرحبًا سكيلورا، أحتاج إلى مساعدة في…",
- "achCount": "{n} عمل مكتمل",
- "dsDone": "تم الاتفاق. أموالك آمنة داخل الضمان.",
- "emailSent": "تم حفظ القرار. أُرسل بريد إلكتروني إلى المتقدّم بالقرار (تجريبي).",
- "emailNote": "يصل المتقدّم بريد إلكتروني بقرارك وسببه.",
- "jobDesc": "صِف العمل",
- "errJD": "صِف العمل في 30 حرفًا على الأقل.",
- "socialD": "الدخول عبر جوجل يحتاج إعداد OAuth في الخادم الخلفي. للتجربة فقط.",
- "revSent": "تم إرسال طلب التعديل. توقف العدّاد.",
- "errBalance": "ادفع كامل المتبقي أولًا.",
- "errLock": "محاولات كثيرة. جرّب بعد 30 ثانية.",
- "rules": "استخدم 8 أحرف أو أكثر، تشمل حروفًا كبيرة وصغيرة ورقمًا.",
- "errPw": "استخدم 8 أحرف أو أكثر، تشمل حروفًا كبيرة وصغيرة ورقمًا."
+ "search": "Ù…Ø§Ø°Ø§ ØªØ­ØªØ§Ø¬ØŸ",
+ "safe": "ÙƒÙŠÙ ÙŠØ¨Ù‚Ù‰ Ù…Ø§Ù„Ùƒ ÙÙŠ Ø£Ù…Ø§Ù†",
+ "s2d": "Ø§Ù„Ù…Ù„ÙØ§Øª ÙˆØ§Ù„Ù…Ù„Ø§Ø­Ø¸Ø§Øª Ø§Ù„ØµÙˆØªÙŠØ© ÙˆØ§Ù„Ù…Ø­Ø§Ø¯Ø«Ø© ÙƒÙ„Ù‡Ø§ Ø¯Ø§Ø®Ù„ Ø§Ù„Ø·Ù„Ø¨ØŒ ÙÙƒÙ„ Ø´ÙŠØ¡ Ù…ÙˆØ«Ù‘Ù‚.",
+ "none": "Ù„Ø§ ØªÙˆØ¬Ø¯ Ø®Ø¯Ù…Ø§Øª Ù…Ø·Ø§Ø¨Ù‚Ø©. Ø¬Ø±Ù‘Ø¨ Ù…Ù‡Ø§Ø±Ø© Ø£Ø®Ø±Ù‰ Ø£Ùˆ Ø³Ø¹Ø±Ù‹Ø§ Ø£Ø¹Ù„Ù‰.",
+ "brT": "Ø§ÙƒØªØ¨ Ù…Ø§ ØªØ­ØªØ§Ø¬ Ø¥Ù„ÙŠÙ‡",
+ "wa": "Ø³Ù†Ø±Ø³Ù„ Ù„Ùƒ ØªØ°ÙƒÙŠØ±Ù‹Ø§ Ø¹Ø¨Ø± ÙˆØ§ØªØ³Ø§Ø¨ Ù‚Ø¨Ù„ Ø§Ù„ØªØ­ÙˆÙŠÙ„ Ø¨Ù€ 12 Ø³Ø§Ø¹Ø©.",
+ "rev": "Ø§Ø·Ù„Ø¨ ØªØ¹Ø¯ÙŠÙ„Ù‹Ø§",
+ "paid": "Ø£ÙƒÙ‘Ø¯Øª Paymob Ø§Ù„Ø¯ÙØ¹. Ø£Ù…ÙˆØ§Ù„Ùƒ Ø§Ù„Ø¢Ù† ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†.",
+ "ord": "Ø§Ø·Ù„Ø¨ Ù…Ø«Ù„ Ù‡Ø°Ù‡ Ø§Ù„Ø®Ø¯Ù…Ø©",
+ "otpT": "Ø§ÙƒØªØ¨ Ø§Ù„Ø±Ù…Ø² Ø§Ù„Ø°ÙŠ ÙˆØµÙ„Ùƒ Ø¹Ù„Ù‰ Ø§Ù„Ø¨Ø±ÙŠØ¯ Ø§Ù„Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ",
+ "iHire": "Ø£Ø±ÙŠØ¯ Ø§Ù„ØªÙˆØ¸ÙŠÙ",
+ "iHireD": "Ø§Ø¨Ø­Ø« Ø¹Ù† Ø®Ø¯Ù…Ø§Øª Ù…ÙˆØ«ÙˆÙ‚Ø© ÙˆØ§Ø·Ù„Ø¨Ù‡Ø§",
+ "iWork": "Ø£Ø±ÙŠØ¯ Ø§Ù„Ø¹Ù…Ù„",
+ "iWorkD": "Ø§Ø¹Ø±Ø¶ Ù…Ù‡Ø§Ø±ØªÙƒ ÙˆØ§Ø³ØªÙ„Ù… Ø£Ø±Ø¨Ø§Ø­Ùƒ Ø¨Ø£Ù…Ø§Ù†",
+ "haveAcc": "Ù„Ø¯ÙŠÙƒ Ø­Ø³Ø§Ø¨ØŸ",
+ "errExists": "Ù‡Ø°Ø§ Ø§Ù„Ø¨Ø±ÙŠØ¯ Ù…Ø³Ø¬Ù‘Ù„ Ù…Ù† Ù‚Ø¨Ù„. Ø³Ø¬Ù‘Ù„ Ø§Ù„Ø¯Ø®ÙˆÙ„ Ø¨Ø¯Ù„Ù‹Ø§ Ù…Ù† Ø°Ù„Ùƒ.",
+ "errTries": "Ù…Ø­Ø§ÙˆÙ„Ø§Øª Ø®Ø§Ø·Ø¦Ø© ÙƒØ«ÙŠØ±Ø©. Ø§Ø·Ù„Ø¨ Ø±Ù…Ø²Ù‹Ø§ Ø¬Ø¯ÙŠØ¯Ù‹Ø§.",
+ "fgD": "Ø§ÙƒØªØ¨ Ø¨Ø±ÙŠØ¯Ùƒ ÙˆØ³Ù†Ø±Ø³Ù„ Ù„Ùƒ Ø±Ù…Ø²Ù‹Ø§.",
+ "sendCode": "Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„Ø±Ù…Ø²",
+ "pwDone": "ØªÙ… ØªØºÙŠÙŠØ± ÙƒÙ„Ù…Ø© Ø§Ù„Ù…Ø±ÙˆØ±. ÙŠÙ…ÙƒÙ†Ùƒ ØªØ³Ø¬ÙŠÙ„ Ø§Ù„Ø¯Ø®ÙˆÙ„ Ø§Ù„Ø¢Ù†.",
+ "obD": "ÙŠØ±Ø§Ù‡ Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡ Ø£ÙˆÙ„Ù‹Ø§. ÙŠÙ…ÙƒÙ†Ùƒ ØªØ¹Ø¯ÙŠÙ„Ù‡ Ù„Ø§Ø­Ù‚Ù‹Ø§.",
+ "skip": "ØªØ®Ø·ÙŽÙ‘ Ø§Ù„Ø¢Ù†",
+ "briefSend": "Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„Ù€ Brief (Ø¯ÙˆÙ† Ø¯ÙØ¹ Ø§Ù„Ø¢Ù†)",
+ "briefSent": "ØªÙ… Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„Ù€ Brief. Ø³ØªØ¯ÙØ¹ Ø¨Ø¹Ø¯ Ø£Ù† ÙŠÙ‚Ø¨Ù„ ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©.",
+ "noTickets": "Ù„Ø§ ØªÙˆØ¬Ø¯ ØªØ°Ø§ÙƒØ± Ø¨Ø¹Ø¯.",
+ "refundNote": "Ø¥Ø°Ø§ ÙˆØ§ÙÙ‚ Ø§Ù„Ù…Ø´Ø±ÙØŒ ØªØ³ØªØ±Ø¯ Ø§Ù„Ø³Ø¹Ø± Ø¨Ø¹Ø¯ Ø®ØµÙ… Ø§Ù„Ø±Ø³ÙˆÙ… Ø§Ù„Ø¥Ø¯Ø§Ø±ÙŠØ©.",
+ "pendingMsg": "Ù†Ø±Ø§Ø¬Ø¹ Ø·Ù„Ø¨Ùƒ ÙˆØ³Ù†Ø¨Ù„ØºÙƒ Ø¹Ù†Ø¯ Ø§Ø¹ØªÙ…Ø§Ø¯Ù‡.",
+ "appSent": "ØªÙ… Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„Ø·Ù„Ø¨. Ø³Ù†Ø±Ø§Ø¬Ø¹Ù‡ Ù‚Ø±ÙŠØ¨Ù‹Ø§.",
+ "privacyNote": "ØµÙˆØ±ØªÙƒ Ù…Ø¹ Ø§Ù„Ø¨Ø·Ø§Ù‚Ø© Ø®Ø§ØµØ©ØŒ ÙˆÙ„Ø§ ÙŠØ±Ø§Ù‡Ø§ Ø¥Ù„Ø§ ÙØ±ÙŠÙ‚ Ø§Ù„Ø¥Ø¯Ø§Ø±Ø©.",
+ "noMsgs": "Ù„Ø§ ØªÙˆØ¬Ø¯ Ø±Ø³Ø§Ø¦Ù„ Ø¨Ø¹Ø¯.",
+ "noServices": "Ù„Ù… ØªØ¶Ù Ø£ÙŠ Ø®Ø¯Ù…Ø© Ø¨Ø¹Ø¯.",
+ "oracleD": "Ø§Ù„Ø£Ø³Ø¹Ø§Ø± Ø§Ù„Ù…Ø¹ØªØ§Ø¯Ø© Ù„Ù‡Ø°Ù‡ Ø§Ù„ÙØ¦Ø© Ø¹Ù„Ù‰ Ø³ÙƒÙŠÙ„ÙˆØ±Ø§. Ø£Ù†Øª ÙˆØ­Ø¯Ùƒ Ù…Ù† ÙŠØ±Ø§Ù‡Ø§.",
+ "noOrders": "Ù„Ø§ ØªÙˆØ¬Ø¯ Ø·Ù„Ø¨Ø§Øª Ø¨Ø¹Ø¯.",
+ "noOrdersC": "Ù„Ø§ ØªÙˆØ¬Ø¯ Ø·Ù„Ø¨Ø§Øª Ø¨Ø¹Ø¯.",
+ "jobsSub": "ÙˆØ¸Ø§Ø¦Ù Ù…ÙØªÙˆØ­Ø© Ù…Ù† Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡. Ù‚Ø¯Ù‘Ù… Ø¹Ø±Ø¶Ùƒ Ø¶Ù…Ù† Ù…ÙŠØ²Ø§Ù†ÙŠØ© Ø§Ù„Ø¹Ù…ÙŠÙ„.",
+ "tabMineT": "ÙˆØ¸Ø§Ø¦Ù Ù‚Ø¯Ù‘Ù…Øª Ø¹Ù„ÙŠÙ‡Ø§",
+ "noJobs": "Ù„Ø§ ØªÙˆØ¬Ø¯ ÙˆØ¸Ø§Ø¦Ù Ù…Ø·Ø§Ø¨Ù‚Ø©.",
+ "errBud": "Ø§ÙƒØªØ¨ Ù†Ø·Ø§Ù‚ Ù…ÙŠØ²Ø§Ù†ÙŠØ© ØµØ­ÙŠØ­Ù‹Ø§: Ø§Ù„Ø­Ø¯ Ø§Ù„Ø£Ø¯Ù†Ù‰ Ø£ÙƒØ¨Ø± Ù…Ù† ØµÙØ± ÙˆØ§Ù„Ø£Ù‚ØµÙ‰ Ù„ÙŠØ³ Ø£Ù‚Ù„ Ù…Ù†Ù‡.",
+ "coverMsg": "Ù„Ù…Ø§Ø°Ø§ Ø£Ù†Øª Ø§Ù„Ø´Ø®Øµ Ø§Ù„Ù…Ù†Ø§Ø³Ø¨ØŸ",
+ "accepted": "ØªÙ… Ù‚Ø¨ÙˆÙ„ Ø§Ù„Ø¹Ø±Ø¶. Ø§Ù„ÙˆØ¸ÙŠÙØ© Ø§Ù„Ø¢Ù† Ù‚ÙŠØ¯ Ø§Ù„ØªÙ†ÙÙŠØ°.",
+ "closedProps": "Ù‡Ø°Ù‡ Ø§Ù„ÙˆØ¸ÙŠÙØ© Ù„Ù… ØªØ¹Ø¯ ØªØ³ØªÙ‚Ø¨Ù„ Ø¹Ø±ÙˆØ¶Ù‹Ø§.",
+ "dspReason": "Ù…Ø§Ø°Ø§ Ø­Ø¯Ø«ØŸ",
+ "dspBanner": "ÙŠÙˆØ¬Ø¯ Ù†Ø²Ø§Ø¹ Ù…ÙØªÙˆØ­. ØªØ¨Ù‚Ù‰ Ø§Ù„Ø£Ù…ÙˆØ§Ù„ ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†.",
+ "errNotApproved": "ÙŠÙ…ÙƒÙ† Ù„Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª Ø§Ù„Ù…Ø¹ØªÙ…Ø¯ÙŠÙ† ÙÙ‚Ø· ØªÙ‚Ø¯ÙŠÙ… Ø¹Ø±ÙˆØ¶.",
+ "errJobClosed": "Ù‡Ø°Ù‡ Ø§Ù„ÙˆØ¸ÙŠÙØ© Ù„Ù… ØªØ¹Ø¯ Ù…ÙØªÙˆØ­Ø©.",
+ "errHasProposal": "Ù„Ù‚Ø¯ Ù‚Ø¯Ù‘Ù…Øª Ø¹Ø±Ø¶Ù‹Ø§ Ù„Ù‡Ø°Ù‡ Ø§Ù„ÙˆØ¸ÙŠÙØ© Ù…Ù† Ù‚Ø¨Ù„.",
+ "errJobLocked": "Ù„Ù… ÙŠØ¹Ø¯ ØªØ¹Ø¯ÙŠÙ„ Ù‡Ø°Ù‡ Ø§Ù„ÙˆØ¸ÙŠÙØ© Ù…Ù…ÙƒÙ†Ù‹Ø§.",
+ "errHold": "Ù„Ù… ØªÙ†ØªÙ‡Ù ÙØªØ±Ø© Ø§Ù„Ø­Ø¬Ø² Ø¨Ø¹Ø¯.",
+ "errPerm": "ØºÙŠØ± Ù…Ø³Ù…ÙˆØ­ Ù„Ùƒ Ø¨Ù‡Ø°Ø§ Ø§Ù„Ø¥Ø¬Ø±Ø§Ø¡.",
+ "matchSub": "Ø£Ø®Ø¨Ø±Ù†Ø§ Ø¨Ù…Ø§ ØªØ­ØªØ§Ø¬ Ø¥Ù„ÙŠÙ‡ Ø¨ÙƒÙ„Ù…Ø§ØªÙƒØŒ ÙˆØ³Ù†Ø¬Ø¯ Ù„Ùƒ Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª Ø§Ù„Ù…Ù†Ø§Ø³Ø¨ÙŠÙ†.",
+ "heroHint": "Ø§ÙƒØªØ¨ Ù…Ø§ ØªØ­ØªØ§Ø¬ Ø¥Ù„ÙŠÙ‡ Ø¨ÙƒÙ„Ù…Ø§ØªÙƒØŒ Ø¨Ø§Ù„Ø¹Ø±Ø¨ÙŠØ© Ø£Ùˆ Ø§Ù„Ø¥Ù†Ø¬Ù„ÙŠØ²ÙŠØ©ØŒ ÙˆØ³Ù†Ø±Ø´Ù‘Ø­ Ù„Ùƒ Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª Ø§Ù„Ù…Ù†Ø§Ø³Ø¨ÙŠÙ†.",
+ "editQuery": "Ø§ÙƒØªØ¨ Ù…Ø§ ØªØ­ØªØ§Ø¬ Ø¥Ù„ÙŠÙ‡",
+ "viewService": "Ø§Ø¹Ø±Ø¶ Ø§Ù„Ø®Ø¯Ù…Ø©",
+ "postAsJob": "Ø§Ù†Ø´Ø± ÙƒÙˆØ¸ÙŠÙØ©",
+ "tlSub": "Ø§Ø¹Ø±Ø¶ Ù…Ù‡Ø§Ø±Ø§ØªÙƒ Ø£Ùˆ Ø´Ø§Ø±Ùƒ Ø§Ø­ØªÙŠØ§Ø¬Ùƒ. ÙŠÙ‚Ø¯Ù‘Ù… Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª Ø¹Ø±ÙˆØ¶Ù‡Ù… Ù„Ù„Ø¹Ù…Ù„Ø§Ø¡ØŒ ÙˆÙŠÙƒØªØ´Ù Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª.",
+ "tlLogin": "Ø³Ø¬Ù‘Ù„ Ø§Ù„Ø¯Ø®ÙˆÙ„ Ù„ØªÙ†Ø´Ø± ÙÙŠ Ù…Ø¹Ø±Ø¶ Ø§Ù„ØµÙÙ‚Ø§Øª.",
+ "composeNeed": "Ù…Ø§Ø°Ø§ ØªØ­ØªØ§Ø¬ØŸ ØµÙÙÙ‡ ÙˆØ­Ø¯Ù‘Ø¯ Ù†Ø·Ø§Ù‚ Ù…ÙŠØ²Ø§Ù†ÙŠØªÙƒâ€¦",
+ "errMediaType": "Ù†ÙˆØ¹ Ø§Ù„Ù…Ù„Ù ØºÙŠØ± Ù…Ø³Ù…ÙˆØ­. Ø§Ø³ØªØ®Ø¯Ù… ØµÙˆØ±Ù‹Ø§ Ø£Ùˆ ÙÙŠØ¯ÙŠÙˆ MP4/WebM Ø£Ùˆ PDF Ø£Ùˆ Word Ø£Ùˆ Ù†ØµÙ‹Ø§.",
+ "tlHomeD": "Ø§Ù†Ø´Ø± Ø§Ø­ØªÙŠØ§Ø¬Ùƒ Ø£Ùˆ Ù…Ù‡Ø§Ø±ØªÙƒ. ÙŠÙ‚Ø¯Ù‘Ù… Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª Ø¹Ø±ÙˆØ¶Ù‡Ù… Ø¶Ù…Ù† Ù…ÙŠØ²Ø§Ù†ÙŠØªÙƒØŒ ÙˆÙŠØ¬Ø¯ Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡ Ø§Ù„Ø´Ø®Øµ Ø§Ù„Ù…Ù†Ø§Ø³Ø¨ Ø¨Ø³Ø±Ø¹Ø©.",
+ "heroTag": "Skillora ØªÙˆØµÙ‘Ù„Ùƒ Ø¥Ù„Ù‰ Ù…Ø§ ØªØ±ÙŠØ¯ Ø¨Ø£Ù…Ø§Ù†",
+ "heroL2": "ØªØ¹Ø§Ù…Ù„ Ø¨Ø£Ù…Ø§Ù† Ù…Ø¹ Ù†Ø¸Ø§Ù… Ø­Ø¬Ø² Ø§Ù„Ù…Ø¯ÙÙˆØ¹Ø§Øª Ø­ØªÙ‰ ØªØ¤ÙƒØ¯ Ø§Ù„Ø§Ø³ØªÙ„Ø§Ù…",
+ "oopsD": "ØªØ¹Ø°Ù‘Ø± Ø¹Ø±Ø¶ Ù‡Ø°Ù‡ Ø§Ù„ØµÙØ­Ø©. Ø­Ø¯Ù‘Ø«Ù‡Ø§ Ø£Ùˆ Ø§Ø±Ø¬Ø¹ Ø¥Ù„Ù‰ Ø§Ù„ØµÙØ­Ø© Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠØ©.",
+ "myJobsSubC": "Ù…Ù†Ø´ÙˆØ±Ø§ØªÙƒ ÙˆØ§Ù„Ø¹Ø±ÙˆØ¶ Ø§Ù„ØªÙŠ ÙˆØµÙ„ØªÙƒ.",
+ "myJobsSubT": "ÙˆØ¸Ø§Ø¦Ù Ù‚Ø¯Ù‘Ù…Øª Ø¹Ù„ÙŠÙ‡Ø§ Ø£Ùˆ ØªØ¹Ù…Ù„ Ø¹Ù„ÙŠÙ‡Ø§.",
+ "trUnavailable": "ØªØ±Ø¬Ù…Ø© Ù‡Ø°Ø§ Ø§Ù„Ù…Ù†Ø´ÙˆØ± ØªØ­ØªØ§Ø¬ Ø¥Ù„Ù‰ Ø®Ø¯Ù…Ø© Ø§Ù„ØªØ±Ø¬Ù…Ø© Ø¨Ø§Ù„Ø°ÙƒØ§Ø¡ Ø§Ù„Ø§ØµØ·Ù†Ø§Ø¹ÙŠØŒ ÙˆØªØªÙˆÙØ± Ø¹Ø¨Ø± Ø§Ù„Ø®Ø§Ø¯Ù… Ø§Ù„Ø®Ù„ÙÙŠ.",
+ "paidOf": "Ø§Ù„Ù…Ø¯ÙÙˆØ¹ Ø­ØªÙ‰ Ø§Ù„Ø¢Ù†: {a}",
+ "depositNote": "Ø§Ù„Ø­Ø¯ Ø§Ù„Ø£Ø¯Ù†Ù‰ Ù„Ù„Ø¹Ø±Ø¨ÙˆÙ† 25% Ù…Ù† Ø§Ù„Ø³Ø¹Ø± Ø§Ù„Ù…ØªÙÙ‚ Ø¹Ù„ÙŠÙ‡: {min}. ÙˆØ£Ù†Øª ØªØ®ØªØ§Ø± Ø§Ù„Ù…Ø¨Ù„Øº Ø§Ù„Ø°ÙŠ ØªØ¯ÙØ¹Ù‡.",
+ "leftAfter": "Ø³ÙŠØªØ¨Ù‚Ù‰ Ø¹Ù„ÙŠÙƒ {n} Ø¨Ø¹Ø¯ Ù‡Ø°Ù‡ Ø§Ù„Ø¯ÙØ¹Ø©.",
+ "errDeposit": "ÙŠØ¬Ø¨ Ø£Ù† ØªÙƒÙˆÙ† Ø§Ù„Ø¯ÙØ¹Ø© Ø§Ù„Ø£ÙˆÙ„Ù‰ 25% Ø¹Ù„Ù‰ Ø§Ù„Ø£Ù‚Ù„ Ù…Ù† Ø§Ù„Ø³Ø¹Ø± Ø§Ù„Ù…ØªÙÙ‚ Ø¹Ù„ÙŠÙ‡.",
+ "revWhat": "Ù…Ø§ Ø§Ù„Ù…Ø·Ù„ÙˆØ¨ ØªØ¹Ø¯ÙŠÙ„Ù‡ØŸ",
+ "alreadyRated": "Ù„Ù‚Ø¯ Ù‚ÙŠÙ‘Ù…Øª Ù‡Ø°Ø§ Ø§Ù„Ø¹Ù…Ù„ Ù…Ù† Ù‚Ø¨Ù„.",
+ "errRated": "Ù„Ù‚Ø¯ Ù‚ÙŠÙ‘Ù…Øª Ù‡Ø°Ø§ Ø§Ù„Ø¹Ù…Ù„ Ù…Ù† Ù‚Ø¨Ù„.",
+ "confMembers": "Ø§Ù„Ø¹Ù…ÙŠÙ„ ÙˆØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© ÙˆØ§Ù„Ù…Ø´Ø±Ù Ù…ÙˆØ¬ÙˆØ¯ÙˆÙ† ÙÙŠ Ù‡Ø°Ù‡ Ø§Ù„Ù…Ø­Ø§Ø¯Ø«Ø©.",
+ "calcFirst": "Ø§Ø¶ØºØ· Â«Ø§Ø­Ø³Ø¨ Ø§Ù„Ø¹Ù…ÙˆÙ„Ø© Ø§Ù„Ù…Ø®ØµÙˆÙ…Ø©Â» Ù„ØªØ¹Ø±Ù Ù…Ø§ Ø³ØªØ³ØªÙ„Ù…Ù‡ØŒ Ø«Ù… Ø£Ø±Ø³Ù„ Ø¹Ø±Ø¶Ùƒ.",
+ "feesNote": "Ù…ØµØ§Ø±ÙŠÙ Ø§Ù„ØªØ­ÙˆÙŠÙ„ Ø§Ù„Ø¸Ø§Ù‡Ø±Ø© Ù‡Ù†Ø§ Ø£Ù…Ø«Ù„Ø© ÙˆØªØ®ØªÙ„Ù Ø¨Ø­Ø³Ø¨ Ø·Ø±ÙŠÙ‚Ø© Ø§Ù„ØªØ­ÙˆÙŠÙ„.",
+ "noWork": "Ù„Ø§ ÙŠÙˆØ¬Ø¯ Ø¹Ù…Ù„ Ù…Ù†ØªÙ‡Ù Ø¨Ø¹Ø¯.",
+ "noReviews": "Ù„Ø§ ØªÙˆØ¬Ø¯ ØªÙ‚ÙŠÙŠÙ…Ø§Øª Ø¨Ø¹Ø¯.",
+ "noReviewYet": "Ù„Ø§ ÙŠÙˆØ¬Ø¯ ØªÙ‚ÙŠÙŠÙ… Ø¨Ø¹Ø¯",
+ "selfieHint": "ØµÙˆØ±Ø© ÙˆØ§Ø¶Ø­Ø©ØŒ ÙˆÙ„Ø§ ÙŠØ±Ø§Ù‡Ø§ Ø¥Ù„Ø§ ÙØ±ÙŠÙ‚ Ø³ÙƒÙŠÙ„ÙˆØ±Ø§.",
+ "banTitle": "Ù‡Ø°Ø§ Ø§Ù„Ø­Ø³Ø§Ø¨ Ù…Ø­Ø¸ÙˆØ±",
+ "banPermanent": "Ù‡Ø°Ø§ Ø§Ù„Ø­Ø¸Ø± Ù†Ù‡Ø§Ø¦ÙŠ.",
+ "banAuto": "Ø³ÙŠÙÙØªØ­ Ø§Ù„Ø­Ø³Ø§Ø¨ ØªÙ„Ù‚Ø§Ø¦ÙŠÙ‹Ø§ Ø¹Ù†Ø¯ Ø§Ù†ØªÙ‡Ø§Ø¡ Ø§Ù„Ù…Ø¯Ø©.",
+ "banContact": "Ø¥Ù† ÙƒÙ†Øª ØªØ±Ù‰ Ø£Ù† Ø°Ù„Ùƒ Ø®Ø·Ø£ØŒ ØªÙˆØ§ØµÙ„ Ù…Ø¹ Ø¯Ø¹Ù… Ø³ÙƒÙŠÙ„ÙˆØ±Ø§.",
+ "banHiddenN": "{n} Ù…Ù†Ø´ÙˆØ± Ø®Ø¯Ù…Ø© Ù„ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© Ù‡Ø°Ø§ Ù…Ø®ÙÙŠ Ø¹Ù† Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡ ÙˆØ§Ù„Ø²ÙˆØ§Ø± (Ø£Ù†Øª ÙˆØ­Ø¯Ùƒ ØªØ±Ø§Ù‡).",
+ "banEffect": "Ø·ÙˆØ§Ù„ ÙØªØ±Ø© Ø§Ù„Ø­Ø¸Ø± Ù„Ù† ÙŠØªÙ…ÙƒÙ† Ù…Ù† ØªØ³Ø¬ÙŠÙ„ Ø§Ù„Ø¯Ø®ÙˆÙ„ØŒ ÙˆØ³ØªØ®ØªÙÙŠ Ù…Ù†Ø´ÙˆØ±Ø§Øª Ø®Ø¯Ù…Ø§ØªÙ‡ Ø¹Ù† Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡ ÙˆØ§Ù„Ø²ÙˆØ§Ø±ØŒ ÙˆÙ„Ù† ÙŠØ±Ø§Ù‡Ø§ Ø¥Ù„Ø§ Ø£Ù†Øª.",
+ "banDemoNote": "Ø¨ÙŠØ§Ù†Ø§Øª ØªØ¬Ø±ÙŠØ¨ÙŠØ©: Ø§Ù„Ø­Ø¸Ø± Ù…Ø­ÙÙˆØ¸ ÙÙŠ Ù‡Ø°Ø§ Ø§Ù„Ù…ØªØµÙØ­ ÙÙ‚Ø·ØŒ ÙˆØ³ÙŠØ®Ø²Ù‘Ù†Ù‡ Ø§Ù„Ø®Ø§Ø¯Ù… Ø§Ù„Ø®Ù„ÙÙŠ Ù„Ø§Ø­Ù‚Ù‹Ø§.",
+ "hiddenBanNote": "Ù„Ø§ ÙŠØ±Ø§Ù‡ Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡ ÙˆØ§Ù„Ø²ÙˆØ§Ø± Ø·ÙˆØ§Ù„ ÙØªØ±Ø© Ø­Ø¸Ø± ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©.",
+ "banUntil": "ÙŠÙÙØªØ­ Ø§Ù„Ø­Ø³Ø§Ø¨ ÙÙŠ",
+ "banLeft": "Ù…ØªØ¨Ù‚ÙÙ‘ {n} ÙŠÙˆÙ…",
+ "h1": "ÙˆØ¸Ù‘Ù Ù…Ù‡Ø§Ø±Ø© Ù…ÙˆØ«ÙˆÙ‚Ø©. Ø£Ù…ÙˆØ§Ù„Ùƒ Ù…Ø­Ø¬ÙˆØ²Ø© Ø­ØªÙ‰ ÙŠÙØ³Ù„ÙŽÙ‘Ù… Ø§Ù„Ø¹Ù…Ù„.",
+ "s1t": "ØªØ¯ÙØ¹ Ù„Ø³ÙƒÙŠÙ„ÙˆØ±Ø§",
+ "s1d": "ÙŠÙØ­Ø¬Ø² Ù…Ø¨Ù„ØºÙƒ ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù† ÙˆÙ„Ø§ ÙŠØ°Ù‡Ø¨ Ù…Ø¨Ø§Ø´Ø±Ø© Ø¥Ù„Ù‰ ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©.",
+ "s2t": "ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© ÙŠØ³Ù„Ù‘Ù…",
+ "s3t": "ØªÙˆØ§ÙÙ‚ ÙˆÙŠØ³ØªÙ„Ù…",
+ "s3d": "Ø£ÙƒÙ‘Ø¯ Ø§Ù„Ø§Ø³ØªÙ„Ø§Ù…ØŒ ÙˆØ¥Ù„Ø§ ØªÙØ­ÙˆÙŽÙ‘Ù„ Ø§Ù„Ø£Ù…ÙˆØ§Ù„ ØªÙ„Ù‚Ø§Ø¦ÙŠÙ‹Ø§ Ø¨Ø¹Ø¯ 48 Ø³Ø§Ø¹Ø©.",
+ "brP": "Ø§ÙƒØªØ¨ Ø¨Ø·Ø±ÙŠÙ‚ØªÙƒØŒ Ø¨Ø§Ù„Ø¹Ø±Ø¨ÙŠØ© Ø£Ùˆ Ø§Ù„Ø¥Ù†Ø¬Ù„ÙŠØ²ÙŠØ©",
+ "dspd": "ØªÙ… ØªØ¬Ù…ÙŠØ¯ Ø§Ù„Ø£Ù…ÙˆØ§Ù„. Ø³ÙŠØ±Ø§Ø¬Ø¹ Ø§Ù„Ù…Ø´Ø±Ù Ø§Ù„Ù…Ø­Ø§Ø¯Ø«Ø© ÙˆØ§Ù„Ù…Ù„ÙØ§Øª ÙˆØ§Ù„Ù€ Brief.",
+ "revd": "ØªÙ… Ø·Ù„Ø¨ Ø§Ù„ØªØ¹Ø¯ÙŠÙ„. ØªÙˆÙ‚Ù Ø§Ù„Ø¹Ø¯Ù‘Ø§Ø¯.",
+ "rld": "ØªÙ… ØªØ­ÙˆÙŠÙ„ Ø§Ù„Ø£Ù…ÙˆØ§Ù„ Ø¥Ù„Ù‰ ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©.",
+ "lgT": "Ø£Ù‡Ù„Ù‹Ø§ Ø¨Ø¹ÙˆØ¯ØªÙƒ",
+ "vfD": "Ø£Ø±Ø³Ù„Ù†Ø§ Ø±Ù…Ø²Ù‹Ø§ Ù…Ù† 6 Ø£Ø±Ù‚Ø§Ù… Ø¥Ù„Ù‰",
+ "errCode": "Ø§Ù„Ø±Ù…Ø² ØºÙŠØ± ØµØ­ÙŠØ­. Ø­Ø§ÙˆÙ„ Ù…Ø¬Ø¯Ø¯Ù‹Ø§.",
+ "codeSent": "ØªÙ… Ø¥Ø±Ø³Ø§Ù„ Ø±Ù…Ø² Ø¬Ø¯ÙŠØ¯.",
+ "welcome": "Ø£Ù‡Ù„Ù‹Ø§ Ø¨Ùƒ ÙÙŠ Ø³ÙƒÙŠÙ„ÙˆØ±Ø§",
+ "gateMsg": "ÙŠÙ…ÙƒÙ†Ùƒ Ù†Ø´Ø± Ø§Ù„Ø®Ø¯Ù…Ø§Øª ÙˆØ§Ø³ØªÙ‚Ø¨Ø§Ù„ Ø§Ù„Ø·Ù„Ø¨Ø§Øª Ø¨Ø¹Ø¯ Ø£Ù† ÙŠØ¹ØªÙ…Ø¯ Ø§Ù„Ù…Ø´Ø±Ù Ø­Ø³Ø§Ø¨Ùƒ.",
+ "closedNote": "Ø§Ù„ØªØ°ÙƒØ±Ø© Ù…ØºÙ„Ù‚Ø© ÙˆÙ„Ø§ ÙŠÙ…ÙƒÙ† Ø¥Ø¹Ø§Ø¯Ø© ÙØªØ­Ù‡Ø§. ÙŠÙ…ÙƒÙ†Ùƒ ÙØªØ­ ØªØ°ÙƒØ±Ø© Ø¬Ø¯ÙŠØ¯Ø©.",
+ "applyD": "Ø¹Ø±Ù‘ÙÙ†Ø§ Ø¨Ø¹Ù…Ù„Ùƒ. ÙŠØ±Ø§Ø¬Ø¹ Ø§Ù„ÙØ±ÙŠÙ‚ ÙƒÙ„ Ø·Ù„Ø¨.",
+ "errName4": "Ø§ÙƒØªØ¨ Ø§Ø³Ù…Ùƒ Ø§Ù„Ø±Ø¨Ø§Ø¹ÙŠ.",
+ "errPhone": "Ø§ÙƒØªØ¨ Ø±Ù‚Ù… Ù‡Ø§ØªÙ Ù…ØµØ±ÙŠÙ‹Ø§ (11 Ø±Ù‚Ù…Ù‹Ø§).",
+ "errBio": "Ø§ÙƒØªØ¨ 20 Ø­Ø±ÙÙ‹Ø§ Ø¹Ù„Ù‰ Ø§Ù„Ø£Ù‚Ù„ Ø¹Ù† Ø¹Ù…Ù„Ùƒ.",
+ "needText": "Ø§Ù…Ù„Ø£ ÙƒÙ„ Ø§Ù„Ø­Ù‚ÙˆÙ„.",
+ "lowPrice": "Ø³Ø¹Ø±Ùƒ Ø£Ù‚Ù„ Ø¨ÙƒØ«ÙŠØ± Ù…Ù† Ø§Ù„Ø³ÙˆÙ‚. Ø±Ø§Ø¬Ø¹Ù‡ Ù‚Ø¨Ù„ Ø§Ù„Ù†Ø´Ø±.",
+ "holdLocked": "ÙŠÙØªØ§Ø­ Ø§Ù„Ù‚Ø±Ø§Ø± Ø¹Ù†Ø¯ Ø§Ù†ØªÙ‡Ø§Ø¡ ÙØªØ±Ø© Ø§Ù„Ø­Ø¬Ø².",
+ "errRange": "ÙŠØ¬Ø¨ Ø£Ù† ÙŠÙƒÙˆÙ† Ø³Ø¹Ø±Ùƒ Ø¶Ù…Ù† Ù†Ø·Ø§Ù‚ Ù…ÙŠØ²Ø§Ù†ÙŠØ© Ø§Ù„Ø¹Ù…ÙŠÙ„.",
+ "onlyClients": "Ø³Ø¬Ù‘Ù„ Ø§Ù„Ø¯Ø®ÙˆÙ„ ÙƒØ¹Ù…ÙŠÙ„ Ù„Ø¨Ø¯Ø¡ Ø·Ù„Ø¨.",
+ "errMediaMax": "ÙŠÙ…ÙƒÙ†Ùƒ Ø¥Ø±ÙØ§Ù‚ 4 Ù…Ù„ÙØ§Øª ÙƒØ­Ø¯ Ø£Ù‚ØµÙ‰.",
+ "tlJoin": "Ø§ÙØªØ­ Ù…Ø¹Ø±Ø¶ Ø§Ù„ØµÙÙ‚Ø§Øª",
+ "stk2": "Ø§Ù„Ø£Ù…ÙˆØ§Ù„ ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†",
+ "contactUsD": "ØªØ­ØªØ§Ø¬ Ø¥Ù„Ù‰ Ù…Ø³Ø§Ø¹Ø¯Ø©ØŸ ØªÙˆØ§ØµÙ„ Ù…Ø¹Ù†Ø§ Ø¹Ø¨Ø± ÙˆØ§ØªØ³Ø§Ø¨.",
+ "waText": "Ù…Ø±Ø­Ø¨Ù‹Ø§ Ø³ÙƒÙŠÙ„ÙˆØ±Ø§ØŒ Ø£Ø­ØªØ§Ø¬ Ø¥Ù„Ù‰ Ù…Ø³Ø§Ø¹Ø¯Ø© ÙÙŠâ€¦",
+ "achCount": "{n} Ø¹Ù…Ù„ Ù…ÙƒØªÙ…Ù„",
+ "dsDone": "ØªÙ… Ø§Ù„Ø§ØªÙØ§Ù‚. Ø£Ù…ÙˆØ§Ù„Ùƒ Ø¢Ù…Ù†Ø© Ø¯Ø§Ø®Ù„ Ø§Ù„Ø¶Ù…Ø§Ù†.",
+ "emailSent": "ØªÙ… Ø­ÙØ¸ Ø§Ù„Ù‚Ø±Ø§Ø±. Ø£ÙØ±Ø³Ù„ Ø¨Ø±ÙŠØ¯ Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ Ø¥Ù„Ù‰ Ø§Ù„Ù…ØªÙ‚Ø¯Ù‘Ù… Ø¨Ø§Ù„Ù‚Ø±Ø§Ø± (ØªØ¬Ø±ÙŠØ¨ÙŠ).",
+ "emailNote": "ÙŠØµÙ„ Ø§Ù„Ù…ØªÙ‚Ø¯Ù‘Ù… Ø¨Ø±ÙŠØ¯ Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ Ø¨Ù‚Ø±Ø§Ø±Ùƒ ÙˆØ³Ø¨Ø¨Ù‡.",
+ "jobDesc": "ØµÙÙ Ø§Ù„Ø¹Ù…Ù„",
+ "errJD": "ØµÙÙ Ø§Ù„Ø¹Ù…Ù„ ÙÙŠ 30 Ø­Ø±ÙÙ‹Ø§ Ø¹Ù„Ù‰ Ø§Ù„Ø£Ù‚Ù„.",
+ "socialD": "Ø§Ù„Ø¯Ø®ÙˆÙ„ Ø¹Ø¨Ø± Ø¬ÙˆØ¬Ù„ ÙŠØ­ØªØ§Ø¬ Ø¥Ø¹Ø¯Ø§Ø¯ OAuth ÙÙŠ Ø§Ù„Ø®Ø§Ø¯Ù… Ø§Ù„Ø®Ù„ÙÙŠ. Ù„Ù„ØªØ¬Ø±Ø¨Ø© ÙÙ‚Ø·.",
+ "revSent": "ØªÙ… Ø¥Ø±Ø³Ø§Ù„ Ø·Ù„Ø¨ Ø§Ù„ØªØ¹Ø¯ÙŠÙ„. ØªÙˆÙ‚Ù Ø§Ù„Ø¹Ø¯Ù‘Ø§Ø¯.",
+ "errBalance": "Ø§Ø¯ÙØ¹ ÙƒØ§Ù…Ù„ Ø§Ù„Ù…ØªØ¨Ù‚ÙŠ Ø£ÙˆÙ„Ù‹Ø§.",
+ "errLock": "Ù…Ø­Ø§ÙˆÙ„Ø§Øª ÙƒØ«ÙŠØ±Ø©. Ø¬Ø±Ù‘Ø¨ Ø¨Ø¹Ø¯ 30 Ø«Ø§Ù†ÙŠØ©.",
+ "rules": "Ø§Ø³ØªØ®Ø¯Ù… 8 Ø£Ø­Ø±Ù Ø£Ùˆ Ø£ÙƒØ«Ø±ØŒ ØªØ´Ù…Ù„ Ø­Ø±ÙˆÙÙ‹Ø§ ÙƒØ¨ÙŠØ±Ø© ÙˆØµØºÙŠØ±Ø© ÙˆØ±Ù‚Ù…Ù‹Ø§.",
+ "errPw": "Ø§Ø³ØªØ®Ø¯Ù… 8 Ø£Ø­Ø±Ù Ø£Ùˆ Ø£ÙƒØ«Ø±ØŒ ØªØ´Ù…Ù„ Ø­Ø±ÙˆÙÙ‹Ø§ ÙƒØ¨ÙŠØ±Ø© ÙˆØµØºÙŠØ±Ø© ÙˆØ±Ù‚Ù…Ù‹Ø§."
 });
-L.ar.strength[0] = "ضعيفة جدًا";
-L.ar.strength[4] = "قوية جدًا";
-L.ar.policy[1] = "إن لم تتخذ أي إجراء خلال 48 ساعة من التسليم، تُحوَّل الأموال تلقائيًا.";
-L.ar.policy[2] = "يمكنك الإلغاء مجانًا قبل الدفع.";
-L.ar.policy[3] = "بعد الدفع، يتطلب الإلغاء تذكرة. إذا تمت الموافقة، تسترد المبلغ بعد خصم الرسوم الإدارية.";
-L.ar.esc.refunded = "أُعيد إلى العميل";
-L.ar.st[2] = "الأموال في الضمان";
-L.ar.st[4] = "تم تحويل الأموال";
+L.ar.strength[0] = "Ø¶Ø¹ÙŠÙØ© Ø¬Ø¯Ù‹Ø§";
+L.ar.strength[4] = "Ù‚ÙˆÙŠØ© Ø¬Ø¯Ù‹Ø§";
+L.ar.policy[1] = "Ø¥Ù† Ù„Ù… ØªØªØ®Ø° Ø£ÙŠ Ø¥Ø¬Ø±Ø§Ø¡ Ø®Ù„Ø§Ù„ 48 Ø³Ø§Ø¹Ø© Ù…Ù† Ø§Ù„ØªØ³Ù„ÙŠÙ…ØŒ ØªÙØ­ÙˆÙŽÙ‘Ù„ Ø§Ù„Ø£Ù…ÙˆØ§Ù„ ØªÙ„Ù‚Ø§Ø¦ÙŠÙ‹Ø§.";
+L.ar.policy[2] = "ÙŠÙ…ÙƒÙ†Ùƒ Ø§Ù„Ø¥Ù„ØºØ§Ø¡ Ù…Ø¬Ø§Ù†Ù‹Ø§ Ù‚Ø¨Ù„ Ø§Ù„Ø¯ÙØ¹.";
+L.ar.policy[3] = "Ø¨Ø¹Ø¯ Ø§Ù„Ø¯ÙØ¹ØŒ ÙŠØªØ·Ù„Ø¨ Ø§Ù„Ø¥Ù„ØºØ§Ø¡ ØªØ°ÙƒØ±Ø©. Ø¥Ø°Ø§ ØªÙ…Øª Ø§Ù„Ù…ÙˆØ§ÙÙ‚Ø©ØŒ ØªØ³ØªØ±Ø¯ Ø§Ù„Ù…Ø¨Ù„Øº Ø¨Ø¹Ø¯ Ø®ØµÙ… Ø§Ù„Ø±Ø³ÙˆÙ… Ø§Ù„Ø¥Ø¯Ø§Ø±ÙŠØ©.";
+L.ar.esc.refunded = "Ø£ÙØ¹ÙŠØ¯ Ø¥Ù„Ù‰ Ø§Ù„Ø¹Ù…ÙŠÙ„";
+L.ar.st[2] = "Ø§Ù„Ø£Ù…ÙˆØ§Ù„ ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†";
+L.ar.st[4] = "ØªÙ… ØªØ­ÙˆÙŠÙ„ Ø§Ù„Ø£Ù…ÙˆØ§Ù„";
 Object.assign(L.en, {
   playVideo: "Play video", pauseVideo: "Pause video", soundOn: "Turn sound on", soundOff: "Mute sound",
   videoProgress: "Video progress", playbackSpeed: "Playback speed", enterFullscreen: "Enter fullscreen", exitFullscreen: "Exit fullscreen",
 });
 Object.assign(L.ar, {
-  playVideo: "تشغيل الفيديو", pauseVideo: "إيقاف الفيديو مؤقتًا", soundOn: "تشغيل الصوت", soundOff: "كتم الصوت",
-  videoProgress: "تقدّم الفيديو", playbackSpeed: "سرعة الفيديو", enterFullscreen: "تكبير الفيديو", exitFullscreen: "إنهاء تكبير الفيديو",
+  playVideo: "ØªØ´ØºÙŠÙ„ Ø§Ù„ÙÙŠØ¯ÙŠÙˆ", pauseVideo: "Ø¥ÙŠÙ‚Ø§Ù Ø§Ù„ÙÙŠØ¯ÙŠÙˆ Ù…Ø¤Ù‚ØªÙ‹Ø§", soundOn: "ØªØ´ØºÙŠÙ„ Ø§Ù„ØµÙˆØª", soundOff: "ÙƒØªÙ… Ø§Ù„ØµÙˆØª",
+  videoProgress: "ØªÙ‚Ø¯Ù‘Ù… Ø§Ù„ÙÙŠØ¯ÙŠÙˆ", playbackSpeed: "Ø³Ø±Ø¹Ø© Ø§Ù„ÙÙŠØ¯ÙŠÙˆ", enterFullscreen: "ØªÙƒØ¨ÙŠØ± Ø§Ù„ÙÙŠØ¯ÙŠÙˆ", exitFullscreen: "Ø¥Ù†Ù‡Ø§Ø¡ ØªÙƒØ¨ÙŠØ± Ø§Ù„ÙÙŠØ¯ÙŠÙˆ",
 });
-// Wording: "post" (بوست) is "منشور" everywhere
-const fixPost = (v) => (typeof v === "string" ? v.replace(/البوستات/g, "المنشورات").replace(/بوستات/g, "منشورات").replace(/البوست/g, "المنشور").replace(/بوست/g, "منشور") : Array.isArray(v) ? v.map(fixPost) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, fixPost(x)])) : v);
+// Wording: "post" (Ø¨ÙˆØ³Øª) is "Ù…Ù†Ø´ÙˆØ±" everywhere
+const fixPost = (v) => (typeof v === "string" ? v.replace(/Ø§Ù„Ø¨ÙˆØ³ØªØ§Øª/g, "Ø§Ù„Ù…Ù†Ø´ÙˆØ±Ø§Øª").replace(/Ø¨ÙˆØ³ØªØ§Øª/g, "Ù…Ù†Ø´ÙˆØ±Ø§Øª").replace(/Ø§Ù„Ø¨ÙˆØ³Øª/g, "Ø§Ù„Ù…Ù†Ø´ÙˆØ±").replace(/Ø¨ÙˆØ³Øª/g, "Ù…Ù†Ø´ÙˆØ±") : Array.isArray(v) ? v.map(fixPost) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, fixPost(x)])) : v);
 for (const k of Object.keys(L.ar)) L.ar[k] = fixPost(L.ar[k]);
 
 
@@ -476,83 +476,83 @@ Object.assign(L.en, {
  "demoNote": "Demo accounts (password Demo1234):"
 });
 Object.assign(L.ar, {
- "gallery": "ريلز",
- "galT": "معرض الأعمال",
- "rlT": "فيديوهات قصيرة لأعمال حقيقية من أصحاب المهارات",
- "seeGallery": "افتح معرض الأعمال",
- "nTimeline": "ساحة الصفقات",
- "tlHomeT": "ساحة صفقات اسكيلورا",
- "tlLogin": "سجّل الدخول لتنشر في ساحة الصفقات.",
- "tlJoin": "افتح ساحة الصفقات",
- "errBusy": "طلبك قيد التنفيذ بالفعل، استنى ثواني وجرّب تاني.",
- "errServer": "حصلت مشكلة في الخادم. جرّب تاني بعد شوية.",
- "errNetwork": "مقدرناش نوصل للخادم. اتأكد من الإنترنت وجرّب تاني.",
- "errGeneric": "حصل خطأ غير متوقع. جرّب تاني.",
- "errOtpExpired": "الكود انتهت صلاحيته. اطلب كود جديد.",
- "errEmailSend": "مقدرناش نبعت الإيميل دلوقتي. جرّب تاني بعد شوية.",
- "errSocialAuth": "مقدرناش نتأكد من حسابك. جرّب تاني أو ادخل بالإيميل وكلمة السر.",
- "errSocialEmail": "لازم توافق على مشاركة الإيميل عشان نقدر نعملك حساب.",
- "errSocialOrigin": "الدخول بجوجل مش متاح من العنوان ده. ادخل بالإيميل وكلمة السر دلوقتي.",
- "errDeleted": "الحساب ده اتحذف.",
- "errBlocked": "حسابك موقوف. تواصل مع الدعم.",
- "demoNote": "حسابات التجربة (كلمة السر Demo1234):",
+ "gallery": "Ø±ÙŠÙ„Ø²",
+ "galT": "Ù…Ø¹Ø±Ø¶ Ø§Ù„Ø£Ø¹Ù…Ø§Ù„",
+ "rlT": "ÙÙŠØ¯ÙŠÙˆÙ‡Ø§Øª Ù‚ØµÙŠØ±Ø© Ù„Ø£Ø¹Ù…Ø§Ù„ Ø­Ù‚ÙŠÙ‚ÙŠØ© Ù…Ù† Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª",
+ "seeGallery": "Ø§ÙØªØ­ Ù…Ø¹Ø±Ø¶ Ø§Ù„Ø£Ø¹Ù…Ø§Ù„",
+ "nTimeline": "Ø³Ø§Ø­Ø© Ø§Ù„ØµÙÙ‚Ø§Øª",
+ "tlHomeT": "Ø³Ø§Ø­Ø© ØµÙÙ‚Ø§Øª Ø§Ø³ÙƒÙŠÙ„ÙˆØ±Ø§",
+ "tlLogin": "Ø³Ø¬Ù‘Ù„ Ø§Ù„Ø¯Ø®ÙˆÙ„ Ù„ØªÙ†Ø´Ø± ÙÙŠ Ø³Ø§Ø­Ø© Ø§Ù„ØµÙÙ‚Ø§Øª.",
+ "tlJoin": "Ø§ÙØªØ­ Ø³Ø§Ø­Ø© Ø§Ù„ØµÙÙ‚Ø§Øª",
+ "errBusy": "Ø·Ù„Ø¨Ùƒ Ù‚ÙŠØ¯ Ø§Ù„ØªÙ†ÙÙŠØ° Ø¨Ø§Ù„ÙØ¹Ù„ØŒ Ø§Ø³ØªÙ†Ù‰ Ø«ÙˆØ§Ù†ÙŠ ÙˆØ¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ.",
+ "errServer": "Ø­ØµÙ„Øª Ù…Ø´ÙƒÙ„Ø© ÙÙŠ Ø§Ù„Ø®Ø§Ø¯Ù…. Ø¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ Ø¨Ø¹Ø¯ Ø´ÙˆÙŠØ©.",
+ "errNetwork": "Ù…Ù‚Ø¯Ø±Ù†Ø§Ø´ Ù†ÙˆØµÙ„ Ù„Ù„Ø®Ø§Ø¯Ù…. Ø§ØªØ£ÙƒØ¯ Ù…Ù† Ø§Ù„Ø¥Ù†ØªØ±Ù†Øª ÙˆØ¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ.",
+ "errGeneric": "Ø­ØµÙ„ Ø®Ø·Ø£ ØºÙŠØ± Ù…ØªÙˆÙ‚Ø¹. Ø¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ.",
+ "errOtpExpired": "Ø§Ù„ÙƒÙˆØ¯ Ø§Ù†ØªÙ‡Øª ØµÙ„Ø§Ø­ÙŠØªÙ‡. Ø§Ø·Ù„Ø¨ ÙƒÙˆØ¯ Ø¬Ø¯ÙŠØ¯.",
+ "errEmailSend": "Ù…Ù‚Ø¯Ø±Ù†Ø§Ø´ Ù†Ø¨Ø¹Øª Ø§Ù„Ø¥ÙŠÙ…ÙŠÙ„ Ø¯Ù„ÙˆÙ‚ØªÙŠ. Ø¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ Ø¨Ø¹Ø¯ Ø´ÙˆÙŠØ©.",
+ "errSocialAuth": "Ù…Ù‚Ø¯Ø±Ù†Ø§Ø´ Ù†ØªØ£ÙƒØ¯ Ù…Ù† Ø­Ø³Ø§Ø¨Ùƒ. Ø¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ Ø£Ùˆ Ø§Ø¯Ø®Ù„ Ø¨Ø§Ù„Ø¥ÙŠÙ…ÙŠÙ„ ÙˆÙƒÙ„Ù…Ø© Ø§Ù„Ø³Ø±.",
+ "errSocialEmail": "Ù„Ø§Ø²Ù… ØªÙˆØ§ÙÙ‚ Ø¹Ù„Ù‰ Ù…Ø´Ø§Ø±ÙƒØ© Ø§Ù„Ø¥ÙŠÙ…ÙŠÙ„ Ø¹Ø´Ø§Ù† Ù†Ù‚Ø¯Ø± Ù†Ø¹Ù…Ù„Ùƒ Ø­Ø³Ø§Ø¨.",
+ "errSocialOrigin": "Ø§Ù„Ø¯Ø®ÙˆÙ„ Ø¨Ø¬ÙˆØ¬Ù„ Ù…Ø´ Ù…ØªØ§Ø­ Ù…Ù† Ø§Ù„Ø¹Ù†ÙˆØ§Ù† Ø¯Ù‡. Ø§Ø¯Ø®Ù„ Ø¨Ø§Ù„Ø¥ÙŠÙ…ÙŠÙ„ ÙˆÙƒÙ„Ù…Ø© Ø§Ù„Ø³Ø± Ø¯Ù„ÙˆÙ‚ØªÙŠ.",
+ "errDeleted": "Ø§Ù„Ø­Ø³Ø§Ø¨ Ø¯Ù‡ Ø§ØªØ­Ø°Ù.",
+ "errBlocked": "Ø­Ø³Ø§Ø¨Ùƒ Ù…ÙˆÙ‚ÙˆÙ. ØªÙˆØ§ØµÙ„ Ù…Ø¹ Ø§Ù„Ø¯Ø¹Ù….",
+ "demoNote": "Ø­Ø³Ø§Ø¨Ø§Øª Ø§Ù„ØªØ¬Ø±Ø¨Ø© (ÙƒÙ„Ù…Ø© Ø§Ù„Ø³Ø± Demo1234):",
  "st": [
-  "تم إنشاء الفاتورة",
-  "بانتظار باي موب",
-  "الأموال في الضمان",
-  "تم التسليم",
-  "تم تحويل الأموال"
+  "ØªÙ… Ø¥Ù†Ø´Ø§Ø¡ Ø§Ù„ÙØ§ØªÙˆØ±Ø©",
+  "Ø¨Ø§Ù†ØªØ¸Ø§Ø± Ø¨Ø§ÙŠ Ù…ÙˆØ¨",
+  "Ø§Ù„Ø£Ù…ÙˆØ§Ù„ ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†",
+  "ØªÙ… Ø§Ù„ØªØ³Ù„ÙŠÙ…",
+  "ØªÙ… ØªØ­ÙˆÙŠÙ„ Ø§Ù„Ø£Ù…ÙˆØ§Ù„"
  ],
- "brB": "جهّز وصف الطلب",
- "sent": "تم إنشاء الطلب. بانتظار تأكيد باي موب.",
- "dspd": "تم تجميد الأموال. سيراجع المشرف المحادثة والملفات ووصف الطلب.",
- "paid": "أكّدت باي موب الدفع. أموالك الآن في الضمان.",
- "socialD": "الدخول بجوجل أو فيسبوك مش متاح في وضع التجربة.",
+ "brB": "Ø¬Ù‡Ù‘Ø² ÙˆØµÙ Ø§Ù„Ø·Ù„Ø¨",
+ "sent": "ØªÙ… Ø¥Ù†Ø´Ø§Ø¡ Ø§Ù„Ø·Ù„Ø¨. Ø¨Ø§Ù†ØªØ¸Ø§Ø± ØªØ£ÙƒÙŠØ¯ Ø¨Ø§ÙŠ Ù…ÙˆØ¨.",
+ "dspd": "ØªÙ… ØªØ¬Ù…ÙŠØ¯ Ø§Ù„Ø£Ù…ÙˆØ§Ù„. Ø³ÙŠØ±Ø§Ø¬Ø¹ Ø§Ù„Ù…Ø´Ø±Ù Ø§Ù„Ù…Ø­Ø§Ø¯Ø«Ø© ÙˆØ§Ù„Ù…Ù„ÙØ§Øª ÙˆÙˆØµÙ Ø§Ù„Ø·Ù„Ø¨.",
+ "paid": "Ø£ÙƒÙ‘Ø¯Øª Ø¨Ø§ÙŠ Ù…ÙˆØ¨ Ø§Ù„Ø¯ÙØ¹. Ø£Ù…ÙˆØ§Ù„Ùƒ Ø§Ù„Ø¢Ù† ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†.",
+ "socialD": "Ø§Ù„Ø¯Ø®ÙˆÙ„ Ø¨Ø¬ÙˆØ¬Ù„ Ø£Ùˆ ÙÙŠØ³Ø¨ÙˆÙƒ Ù…Ø´ Ù…ØªØ§Ø­ ÙÙŠ ÙˆØ¶Ø¹ Ø§Ù„ØªØ¬Ø±Ø¨Ø©.",
  "orderSteps": [
-  "تم إرسال وصف الطلب",
-  "تم القبول",
-  "تم الدفع (ضمان)",
-  "تم التسليم",
-  "مكتمل"
+  "ØªÙ… Ø¥Ø±Ø³Ø§Ù„ ÙˆØµÙ Ø§Ù„Ø·Ù„Ø¨",
+  "ØªÙ… Ø§Ù„Ù‚Ø¨ÙˆÙ„",
+  "ØªÙ… Ø§Ù„Ø¯ÙØ¹ (Ø¶Ù…Ø§Ù†)",
+  "ØªÙ… Ø§Ù„ØªØ³Ù„ÙŠÙ…",
+  "Ù…ÙƒØªÙ…Ù„"
  ],
- "briefSend": "إرسال وصف الطلب (دون دفع الآن)",
- "briefSent": "تم إرسال وصف الطلب. ستدفع بعد أن يقبل صاحب المهارة.",
- "waitT": "بانتظار قبول صاحب المهارة لوصف الطلب.",
- "errImg": "استخدم صورة بحجم أقصى 10 ميجابايت.",
- "errIdImg": "ارفع صورتي البطاقة (بحد أقصى 5 ميجابايت لكل صورة).",
+ "briefSend": "Ø¥Ø±Ø³Ø§Ù„ ÙˆØµÙ Ø§Ù„Ø·Ù„Ø¨ (Ø¯ÙˆÙ† Ø¯ÙØ¹ Ø§Ù„Ø¢Ù†)",
+ "briefSent": "ØªÙ… Ø¥Ø±Ø³Ø§Ù„ ÙˆØµÙ Ø§Ù„Ø·Ù„Ø¨. Ø³ØªØ¯ÙØ¹ Ø¨Ø¹Ø¯ Ø£Ù† ÙŠÙ‚Ø¨Ù„ ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø©.",
+ "waitT": "Ø¨Ø§Ù†ØªØ¸Ø§Ø± Ù‚Ø¨ÙˆÙ„ ØµØ§Ø­Ø¨ Ø§Ù„Ù…Ù‡Ø§Ø±Ø© Ù„ÙˆØµÙ Ø§Ù„Ø·Ù„Ø¨.",
+ "errImg": "Ø§Ø³ØªØ®Ø¯Ù… ØµÙˆØ±Ø© Ø¨Ø­Ø¬Ù… Ø£Ù‚ØµÙ‰ 10 Ù…ÙŠØ¬Ø§Ø¨Ø§ÙŠØª.",
+ "errIdImg": "Ø§Ø±ÙØ¹ ØµÙˆØ±ØªÙŠ Ø§Ù„Ø¨Ø·Ø§Ù‚Ø© (Ø¨Ø­Ø¯ Ø£Ù‚ØµÙ‰ 5 Ù…ÙŠØ¬Ø§Ø¨Ø§ÙŠØª Ù„ÙƒÙ„ ØµÙˆØ±Ø©).",
  "ost": {
-  "brief_sent": "تم إرسال وصف الطلب",
-  "awaiting_payment": "بانتظار الدفع",
-  "in_escrow": "في الضمان",
-  "delivered": "تم التسليم",
-  "completed": "مكتمل",
-  "cancelled": "ملغي",
-  "refunded": "تم الاسترداد"
+  "brief_sent": "ØªÙ… Ø¥Ø±Ø³Ø§Ù„ ÙˆØµÙ Ø§Ù„Ø·Ù„Ø¨",
+  "awaiting_payment": "Ø¨Ø§Ù†ØªØ¸Ø§Ø± Ø§Ù„Ø¯ÙØ¹",
+  "in_escrow": "ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù†",
+  "delivered": "ØªÙ… Ø§Ù„ØªØ³Ù„ÙŠÙ…",
+  "completed": "Ù…ÙƒØªÙ…Ù„",
+  "cancelled": "Ù…Ù„ØºÙŠ",
+  "refunded": "ØªÙ… Ø§Ù„Ø§Ø³ØªØ±Ø¯Ø§Ø¯"
  },
- "acceptBrief": "قبول وصف الطلب",
- "mediaHint": "حتى 4 ملفات. الصور والفيديو حتى 10 ميجابايت والمستندات حتى 5 ميجابايت.",
- "errMediaType": "نوع الملف غير مسموح. استخدم صورًا أو فيديو أو ملف بي دي إف أو وورد أو ملفًا نصيًا.",
- "errMediaSize": "الملف كبير (الصور والفيديو حتى 10 ميجابايت والمستندات حتى 5 ميجابايت).",
- "heroTag": "اسكيلورا توصّلك إلى ما تريد بأمان",
- "reqConf": "اطلب محادثة جماعية",
- "startConf": "ابدأ محادثة جماعية",
- "errSelfie": "ارفع صورة واضحة لوجهك بجانب البطاقة (بحد أقصى 10 ميجابايت)."
+ "acceptBrief": "Ù‚Ø¨ÙˆÙ„ ÙˆØµÙ Ø§Ù„Ø·Ù„Ø¨",
+ "mediaHint": "Ø­ØªÙ‰ 4 Ù…Ù„ÙØ§Øª. Ø§Ù„ØµÙˆØ± ÙˆØ§Ù„ÙÙŠØ¯ÙŠÙˆ Ø­ØªÙ‰ 10 Ù…ÙŠØ¬Ø§Ø¨Ø§ÙŠØª ÙˆØ§Ù„Ù…Ø³ØªÙ†Ø¯Ø§Øª Ø­ØªÙ‰ 5 Ù…ÙŠØ¬Ø§Ø¨Ø§ÙŠØª.",
+ "errMediaType": "Ù†ÙˆØ¹ Ø§Ù„Ù…Ù„Ù ØºÙŠØ± Ù…Ø³Ù…ÙˆØ­. Ø§Ø³ØªØ®Ø¯Ù… ØµÙˆØ±Ù‹Ø§ Ø£Ùˆ ÙÙŠØ¯ÙŠÙˆ Ø£Ùˆ Ù…Ù„Ù Ø¨ÙŠ Ø¯ÙŠ Ø¥Ù Ø£Ùˆ ÙˆÙˆØ±Ø¯ Ø£Ùˆ Ù…Ù„ÙÙ‹Ø§ Ù†ØµÙŠÙ‹Ø§.",
+ "errMediaSize": "Ø§Ù„Ù…Ù„Ù ÙƒØ¨ÙŠØ± (Ø§Ù„ØµÙˆØ± ÙˆØ§Ù„ÙÙŠØ¯ÙŠÙˆ Ø­ØªÙ‰ 10 Ù…ÙŠØ¬Ø§Ø¨Ø§ÙŠØª ÙˆØ§Ù„Ù…Ø³ØªÙ†Ø¯Ø§Øª Ø­ØªÙ‰ 5 Ù…ÙŠØ¬Ø§Ø¨Ø§ÙŠØª).",
+ "heroTag": "Ø§Ø³ÙƒÙŠÙ„ÙˆØ±Ø§ ØªÙˆØµÙ‘Ù„Ùƒ Ø¥Ù„Ù‰ Ù…Ø§ ØªØ±ÙŠØ¯ Ø¨Ø£Ù…Ø§Ù†",
+ "reqConf": "Ø§Ø·Ù„Ø¨ Ù…Ø­Ø§Ø¯Ø«Ø© Ø¬Ù…Ø§Ø¹ÙŠØ©",
+ "startConf": "Ø§Ø¨Ø¯Ø£ Ù…Ø­Ø§Ø¯Ø«Ø© Ø¬Ù…Ø§Ø¹ÙŠØ©",
+ "errSelfie": "Ø§Ø±ÙØ¹ ØµÙˆØ±Ø© ÙˆØ§Ø¶Ø­Ø© Ù„ÙˆØ¬Ù‡Ùƒ Ø¨Ø¬Ø§Ù†Ø¨ Ø§Ù„Ø¨Ø·Ø§Ù‚Ø© (Ø¨Ø­Ø¯ Ø£Ù‚ØµÙ‰ 10 Ù…ÙŠØ¬Ø§Ø¨Ø§ÙŠØª)."
 });
 Object.assign(L.en, {"aPrev": "Previous", "aNext": "Next", "aClose": "Close", "aPages": "Pages", "aPrevPage": "Previous page", "aNextPage": "Next page", "aMain": "Main navigation", "aLang": "Change language", "aMenu": "Menu"});
-Object.assign(L.ar, {"aPrev": "السابق", "aNext": "التالي", "aClose": "إغلاق", "aPages": "الصفحات", "aPrevPage": "الصفحة السابقة", "aNextPage": "الصفحة التالية", "aMain": "التنقل الرئيسي", "aLang": "تغيير اللغة", "aMenu": "القائمة"});
+Object.assign(L.ar, {"aPrev": "Ø§Ù„Ø³Ø§Ø¨Ù‚", "aNext": "Ø§Ù„ØªØ§Ù„ÙŠ", "aClose": "Ø¥ØºÙ„Ø§Ù‚", "aPages": "Ø§Ù„ØµÙØ­Ø§Øª", "aPrevPage": "Ø§Ù„ØµÙØ­Ø© Ø§Ù„Ø³Ø§Ø¨Ù‚Ø©", "aNextPage": "Ø§Ù„ØµÙØ­Ø© Ø§Ù„ØªØ§Ù„ÙŠØ©", "aMain": "Ø§Ù„ØªÙ†Ù‚Ù„ Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠ", "aLang": "ØªØºÙŠÙŠØ± Ø§Ù„Ù„ØºØ©", "aMenu": "Ø§Ù„Ù‚Ø§Ø¦Ù…Ø©"});
 
 // ===== Round 7: Skillora Advisor (AI chat) =====
-Object.assign(L.en, {"nAdvisor": "Skillora Advisor", "advSub": "Ask anything: which service fits you, how to write a clear brief, a fair budget, or how payment and escrow work.", "advLogin": "Log in to talk to the Advisor", "advOnline": "AI assistant · usually answers in a few seconds", "advOffShort": "Not available right now", "advNew": "New chat", "advHi": "Hi {name}, how can I help you today?", "advPh": "Write your question…", "advTyping": "The Advisor is typing", "advRetry": "Try again", "advNote": "Answers are written by AI and can contain mistakes. Never share passwords or card details.", "advPromptsClient": ["I need a logo for my café, what should I look for?", "What is a fair budget for a landing page?", "Help me write a clear brief", "How does escrow protect my money?"], "advPromptsTalent": ["How should I price my service?", "Improve my service title and description", "How do I win more clients?", "When do I receive my money?"], "errAdvisorOff": "The Advisor isn't set up yet. The site admin needs to add an AI key on the server.", "errAdvisorFail": "The Advisor couldn't answer right now. Please try again.", "errAdvisorRate": "You're sending messages very fast. Wait a minute and try again.", "errAdvisorEmpty": "Write a message first."});
-Object.assign(L.ar, {"nAdvisor": "مستشار اسكيلورا", "advSub": "اسأل عن أي حاجة: أنهي خدمة تناسبك، إزاي تكتب وصف طلب واضح، الميزانية المناسبة، أو إزاي الدفع والضمان بيشتغلوا.", "advLogin": "سجّل الدخول عشان تكلّم المستشار", "advOnline": "مساعد ذكي · بيرد عادةً خلال ثواني", "advOffShort": "غير متاح دلوقتي", "advNew": "محادثة جديدة", "advHi": "أهلاً يا {name}، أقدر أساعدك في إيه النهارده؟", "advPh": "اكتب سؤالك…", "advTyping": "المستشار بيكتب", "advRetry": "جرّب تاني", "advNote": "الردود مكتوبة بالذكاء الاصطناعي وممكن يكون فيها أخطاء. متشاركش كلمة السر أو بيانات الكارت أبداً.", "advPromptsClient": ["محتاج لوجو لكافيه، أدوّر على إيه؟", "إيه الميزانية المناسبة لصفحة هبوط؟", "ساعدني أكتب وصف طلب واضح", "الضمان بيحمي فلوسي إزاي؟"], "advPromptsTalent": ["أسعّر خدمتي إزاي؟", "حسّن عنوان ووصف خدمتي", "إزاي أجيب عملاء أكتر؟", "فلوسي بتوصلني إمتى؟"], "errAdvisorOff": "المستشار لسه مش متفعّل. لازم مسؤول الموقع يضيف مفتاح ذكاء اصطناعي في السيرفر.", "errAdvisorFail": "المستشار مقدرش يرد دلوقتي. جرّب تاني.", "errAdvisorRate": "بتبعت رسايل بسرعة جداً. استنى دقيقة وجرّب تاني.", "errAdvisorEmpty": "اكتب رسالة الأول."});
+Object.assign(L.en, {"nAdvisor": "Skillora Advisor", "advSub": "Ask anything: which service fits you, how to write a clear brief, a fair budget, or how payment and escrow work.", "advLogin": "Log in to talk to the Advisor", "advOnline": "AI assistant Â· usually answers in a few seconds", "advOffShort": "Not available right now", "advNew": "New chat", "advHi": "Hi {name}, how can I help you today?", "advPh": "Write your questionâ€¦", "advTyping": "The Advisor is typing", "advRetry": "Try again", "advNote": "Answers are written by AI and can contain mistakes. Never share passwords or card details.", "advPromptsClient": ["I need a logo for my cafÃ©, what should I look for?", "What is a fair budget for a landing page?", "Help me write a clear brief", "How does escrow protect my money?"], "advPromptsTalent": ["How should I price my service?", "Improve my service title and description", "How do I win more clients?", "When do I receive my money?"], "errAdvisorOff": "The Advisor isn't set up yet. The site admin needs to add an AI key on the server.", "errAdvisorFail": "The Advisor couldn't answer right now. Please try again.", "errAdvisorRate": "You're sending messages very fast. Wait a minute and try again.", "errAdvisorEmpty": "Write a message first."});
+Object.assign(L.ar, {"nAdvisor": "Ù…Ø³ØªØ´Ø§Ø± Ø§Ø³ÙƒÙŠÙ„ÙˆØ±Ø§", "advSub": "Ø§Ø³Ø£Ù„ Ø¹Ù† Ø£ÙŠ Ø­Ø§Ø¬Ø©: Ø£Ù†Ù‡ÙŠ Ø®Ø¯Ù…Ø© ØªÙ†Ø§Ø³Ø¨ÙƒØŒ Ø¥Ø²Ø§ÙŠ ØªÙƒØªØ¨ ÙˆØµÙ Ø·Ù„Ø¨ ÙˆØ§Ø¶Ø­ØŒ Ø§Ù„Ù…ÙŠØ²Ø§Ù†ÙŠØ© Ø§Ù„Ù…Ù†Ø§Ø³Ø¨Ø©ØŒ Ø£Ùˆ Ø¥Ø²Ø§ÙŠ Ø§Ù„Ø¯ÙØ¹ ÙˆØ§Ù„Ø¶Ù…Ø§Ù† Ø¨ÙŠØ´ØªØºÙ„ÙˆØ§.", "advLogin": "Ø³Ø¬Ù‘Ù„ Ø§Ù„Ø¯Ø®ÙˆÙ„ Ø¹Ø´Ø§Ù† ØªÙƒÙ„Ù‘Ù… Ø§Ù„Ù…Ø³ØªØ´Ø§Ø±", "advOnline": "Ù…Ø³Ø§Ø¹Ø¯ Ø°ÙƒÙŠ Â· Ø¨ÙŠØ±Ø¯ Ø¹Ø§Ø¯Ø©Ù‹ Ø®Ù„Ø§Ù„ Ø«ÙˆØ§Ù†ÙŠ", "advOffShort": "ØºÙŠØ± Ù…ØªØ§Ø­ Ø¯Ù„ÙˆÙ‚ØªÙŠ", "advNew": "Ù…Ø­Ø§Ø¯Ø«Ø© Ø¬Ø¯ÙŠØ¯Ø©", "advHi": "Ø£Ù‡Ù„Ø§Ù‹ ÙŠØ§ {name}ØŒ Ø£Ù‚Ø¯Ø± Ø£Ø³Ø§Ø¹Ø¯Ùƒ ÙÙŠ Ø¥ÙŠÙ‡ Ø§Ù„Ù†Ù‡Ø§Ø±Ø¯Ù‡ØŸ", "advPh": "Ø§ÙƒØªØ¨ Ø³Ø¤Ø§Ù„Ùƒâ€¦", "advTyping": "Ø§Ù„Ù…Ø³ØªØ´Ø§Ø± Ø¨ÙŠÙƒØªØ¨", "advRetry": "Ø¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ", "advNote": "Ø§Ù„Ø±Ø¯ÙˆØ¯ Ù…ÙƒØªÙˆØ¨Ø© Ø¨Ø§Ù„Ø°ÙƒØ§Ø¡ Ø§Ù„Ø§ØµØ·Ù†Ø§Ø¹ÙŠ ÙˆÙ…Ù…ÙƒÙ† ÙŠÙƒÙˆÙ† ÙÙŠÙ‡Ø§ Ø£Ø®Ø·Ø§Ø¡. Ù…ØªØ´Ø§Ø±ÙƒØ´ ÙƒÙ„Ù…Ø© Ø§Ù„Ø³Ø± Ø£Ùˆ Ø¨ÙŠØ§Ù†Ø§Øª Ø§Ù„ÙƒØ§Ø±Øª Ø£Ø¨Ø¯Ø§Ù‹.", "advPromptsClient": ["Ù…Ø­ØªØ§Ø¬ Ù„ÙˆØ¬Ùˆ Ù„ÙƒØ§ÙÙŠÙ‡ØŒ Ø£Ø¯ÙˆÙ‘Ø± Ø¹Ù„Ù‰ Ø¥ÙŠÙ‡ØŸ", "Ø¥ÙŠÙ‡ Ø§Ù„Ù…ÙŠØ²Ø§Ù†ÙŠØ© Ø§Ù„Ù…Ù†Ø§Ø³Ø¨Ø© Ù„ØµÙØ­Ø© Ù‡Ø¨ÙˆØ·ØŸ", "Ø³Ø§Ø¹Ø¯Ù†ÙŠ Ø£ÙƒØªØ¨ ÙˆØµÙ Ø·Ù„Ø¨ ÙˆØ§Ø¶Ø­", "Ø§Ù„Ø¶Ù…Ø§Ù† Ø¨ÙŠØ­Ù…ÙŠ ÙÙ„ÙˆØ³ÙŠ Ø¥Ø²Ø§ÙŠØŸ"], "advPromptsTalent": ["Ø£Ø³Ø¹Ù‘Ø± Ø®Ø¯Ù…ØªÙŠ Ø¥Ø²Ø§ÙŠØŸ", "Ø­Ø³Ù‘Ù† Ø¹Ù†ÙˆØ§Ù† ÙˆÙˆØµÙ Ø®Ø¯Ù…ØªÙŠ", "Ø¥Ø²Ø§ÙŠ Ø£Ø¬ÙŠØ¨ Ø¹Ù…Ù„Ø§Ø¡ Ø£ÙƒØªØ±ØŸ", "ÙÙ„ÙˆØ³ÙŠ Ø¨ØªÙˆØµÙ„Ù†ÙŠ Ø¥Ù…ØªÙ‰ØŸ"], "errAdvisorOff": "Ø§Ù„Ù…Ø³ØªØ´Ø§Ø± Ù„Ø³Ù‡ Ù…Ø´ Ù…ØªÙØ¹Ù‘Ù„. Ù„Ø§Ø²Ù… Ù…Ø³Ø¤ÙˆÙ„ Ø§Ù„Ù…ÙˆÙ‚Ø¹ ÙŠØ¶ÙŠÙ Ù…ÙØªØ§Ø­ Ø°ÙƒØ§Ø¡ Ø§ØµØ·Ù†Ø§Ø¹ÙŠ ÙÙŠ Ø§Ù„Ø³ÙŠØ±ÙØ±.", "errAdvisorFail": "Ø§Ù„Ù…Ø³ØªØ´Ø§Ø± Ù…Ù‚Ø¯Ø±Ø´ ÙŠØ±Ø¯ Ø¯Ù„ÙˆÙ‚ØªÙŠ. Ø¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ.", "errAdvisorRate": "Ø¨ØªØ¨Ø¹Øª Ø±Ø³Ø§ÙŠÙ„ Ø¨Ø³Ø±Ø¹Ø© Ø¬Ø¯Ø§Ù‹. Ø§Ø³ØªÙ†Ù‰ Ø¯Ù‚ÙŠÙ‚Ø© ÙˆØ¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ.", "errAdvisorEmpty": "Ø§ÙƒØªØ¨ Ø±Ø³Ø§Ù„Ø© Ø§Ù„Ø£ÙˆÙ„."});
 
 Object.assign(L.en, {"authHero1": "Welcome to your", "authHero2": "skills marketplace.", "authSub": "Hire trusted talents or offer your own skills. Your money stays safe in escrow until the work is delivered.", "authF1": "Payments protected until delivery", "authF2": "Verified talents"});
-Object.assign(L.ar, {"authHero1": "أهلاً بيك في", "authHero2": "سوق المهارات بتاعك.", "authSub": "وظّف موهوبين موثوقين أو اعرض مهارتك. فلوسك في أمان لحد ما الشغل يتسلّم.", "authF1": "دفع محمي لحد التسليم", "authF2": "موهوبين معتمدين"});
+Object.assign(L.ar, {"authHero1": "Ø£Ù‡Ù„Ø§Ù‹ Ø¨ÙŠÙƒ ÙÙŠ", "authHero2": "Ø³ÙˆÙ‚ Ø§Ù„Ù…Ù‡Ø§Ø±Ø§Øª Ø¨ØªØ§Ø¹Ùƒ.", "authSub": "ÙˆØ¸Ù‘Ù Ù…ÙˆÙ‡ÙˆØ¨ÙŠÙ† Ù…ÙˆØ«ÙˆÙ‚ÙŠÙ† Ø£Ùˆ Ø§Ø¹Ø±Ø¶ Ù…Ù‡Ø§Ø±ØªÙƒ. ÙÙ„ÙˆØ³Ùƒ ÙÙŠ Ø£Ù…Ø§Ù† Ù„Ø­Ø¯ Ù…Ø§ Ø§Ù„Ø´ØºÙ„ ÙŠØªØ³Ù„Ù‘Ù….", "authF1": "Ø¯ÙØ¹ Ù…Ø­Ù…ÙŠ Ù„Ø­Ø¯ Ø§Ù„ØªØ³Ù„ÙŠÙ…", "authF2": "Ù…ÙˆÙ‡ÙˆØ¨ÙŠÙ† Ù…Ø¹ØªÙ…Ø¯ÙŠÙ†"});
 
 Object.assign(L.en, {"viewAs": "View as", "viewGrid": "Cards", "viewVideos": "Reels", "sortBy": "Sort by", "sortDefault": "Recommended", "sortViews": "Most viewed", "sortTrust": "Highest trust", "sortCheap": "Lowest price", "noVideos": "No reels match these filters yet. Try the Cards view."});
-Object.assign(L.ar, {"viewAs": "طريقة العرض", "viewGrid": "كروت", "viewVideos": "ريلز", "sortBy": "ترتيب حسب", "sortDefault": "المقترح", "sortViews": "الأكثر مشاهدة", "sortTrust": "الأعلى ثقة", "sortCheap": "الأقل سعر", "noVideos": "مفيش ريلز مطابقة للفلاتر دي لسه. جرّب عرض الكروت."});
+Object.assign(L.ar, {"viewAs": "Ø·Ø±ÙŠÙ‚Ø© Ø§Ù„Ø¹Ø±Ø¶", "viewGrid": "ÙƒØ±ÙˆØª", "viewVideos": "Ø±ÙŠÙ„Ø²", "sortBy": "ØªØ±ØªÙŠØ¨ Ø­Ø³Ø¨", "sortDefault": "Ø§Ù„Ù…Ù‚ØªØ±Ø­", "sortViews": "Ø§Ù„Ø£ÙƒØ«Ø± Ù…Ø´Ø§Ù‡Ø¯Ø©", "sortTrust": "Ø§Ù„Ø£Ø¹Ù„Ù‰ Ø«Ù‚Ø©", "sortCheap": "Ø§Ù„Ø£Ù‚Ù„ Ø³Ø¹Ø±", "noVideos": "Ù…ÙÙŠØ´ Ø±ÙŠÙ„Ø² Ù…Ø·Ø§Ø¨Ù‚Ø© Ù„Ù„ÙÙ„Ø§ØªØ± Ø¯ÙŠ Ù„Ø³Ù‡. Ø¬Ø±Ù‘Ø¨ Ø¹Ø±Ø¶ Ø§Ù„ÙƒØ±ÙˆØª."});
 
 Object.assign(L.en, {"advHistory": "History", "advToday": "Today", "advYesterday": "Yesterday", "advEarlier": "Earlier", "advNoHistory": "Your conversations will appear here.", "advDelete": "Delete conversation", "advDelConfirm": "Delete this conversation?"});
-Object.assign(L.ar, {"advHistory": "السجل", "advToday": "النهارده", "advYesterday": "إمبارح", "advEarlier": "أقدم", "advNoHistory": "محادثاتك هتظهر هنا.", "advDelete": "مسح المحادثة", "advDelConfirm": "تمسح المحادثة دي؟"});
+Object.assign(L.ar, {"advHistory": "Ø§Ù„Ø³Ø¬Ù„", "advToday": "Ø§Ù„Ù†Ù‡Ø§Ø±Ø¯Ù‡", "advYesterday": "Ø¥Ù…Ø¨Ø§Ø±Ø­", "advEarlier": "Ø£Ù‚Ø¯Ù…", "advNoHistory": "Ù…Ø­Ø§Ø¯Ø«Ø§ØªÙƒ Ù‡ØªØ¸Ù‡Ø± Ù‡Ù†Ø§.", "advDelete": "Ù…Ø³Ø­ Ø§Ù„Ù…Ø­Ø§Ø¯Ø«Ø©", "advDelConfirm": "ØªÙ…Ø³Ø­ Ø§Ù„Ù…Ø­Ø§Ø¯Ø«Ø© Ø¯ÙŠØŸ"});
 
 Object.assign(L.en, {
   "postReserved": "This post is reserved: a talent is already working on it, so nobody else can start on it.", "postDone": "This work is already finished, so it is closed.",
@@ -562,36 +562,37 @@ Object.assign(L.en, {
   "errPayMethod": "Choose a way to pay.", "errPayUnavailable": "This way of paying is not available right now. Choose another one.", "errPayFail": "Could not open the payment page. Try again or choose another way to pay."
 });
 Object.assign(L.ar, {
-  "postReserved": "المنشور ده محجوز: فيه صاحب مهارة شغال عليه دلوقتي، فمينفعش حد تاني يبدأ فيه.", "postDone": "الشغل ده خلص خلاص، فالمنشور مقفول.",
-  "payHow": "تحب تدفع إزاي؟", "payNoMethods": "مفيش وسيلة دفع متظبطة على السيرفر لسه. كلّم الدعم.", "payWalletPhone": "رقم المحفظة (فودافون كاش، أورنج، اتصالات...)", "payPaypalNote": "بيبال بياخد دولار: المبلغ بيتحوّل بسعر تقريبي وهتشوف المبلغ النهائي على بيبال.", "payGoing": "جاري تحويلك لصفحة الدفع...",
-  "pm_card": "كارت بنكي", "pmd_card": "فيزا / ماستركارد / ميزة", "pm_wallet": "محفظة موبايل", "pmd_wallet": "فودافون كاش وباقي المحافظ", "pm_stripe": "كارت دولي", "pmd_stripe": "ادفع بأمان عن طريق Stripe", "pm_paypal": "بيبال", "pmd_paypal": "ادفع بحساب PayPal بتاعك",
-  "prChecking": "بنتأكد من الدفع...", "prCheckingD": "بنسأل مزوّد الدفع. متقفلش الصفحة دي.", "prOk": "الدفع تم", "prOkD": "فلوسك دلوقتي محجوزة في الضمان لحد ما تأكد الاستلام.", "prGo": "كمّل", "prPending": "لسه مستنيين مزوّد الدفع", "prPendingD": "الدفع لسه متأكدش. لو دفعت فعلاً، استنى شوية وجرّب تاني.", "prRecheck": "اتأكد تاني", "prCancelled": "الدفع اتلغى", "prCancelledD": "خرجت من صفحة الدفع، فمتخصمش حاجة.", "prBack": "رجوع", "prFailed": "الدفع معداش", "prFailedD": "مفيش فلوس اتخصمت. تقدر تجرّب تاني أو تختار وسيلة دفع تانية.",
-  "errPayMethod": "اختار وسيلة دفع.", "errPayUnavailable": "وسيلة الدفع دي مش متاحة دلوقتي. اختار واحدة تانية.", "errPayFail": "معرفناش نفتح صفحة الدفع. جرّب تاني أو اختار وسيلة دفع تانية."
+  "postReserved": "Ø§Ù„Ù…Ù†Ø´ÙˆØ± Ø¯Ù‡ Ù…Ø­Ø¬ÙˆØ²: ÙÙŠÙ‡ ØµØ§Ø­Ø¨ Ù…Ù‡Ø§Ø±Ø© Ø´ØºØ§Ù„ Ø¹Ù„ÙŠÙ‡ Ø¯Ù„ÙˆÙ‚ØªÙŠØŒ ÙÙ…ÙŠÙ†ÙØ¹Ø´ Ø­Ø¯ ØªØ§Ù†ÙŠ ÙŠØ¨Ø¯Ø£ ÙÙŠÙ‡.", "postDone": "Ø§Ù„Ø´ØºÙ„ Ø¯Ù‡ Ø®Ù„Øµ Ø®Ù„Ø§ØµØŒ ÙØ§Ù„Ù…Ù†Ø´ÙˆØ± Ù…Ù‚ÙÙˆÙ„.",
+  "payHow": "ØªØ­Ø¨ ØªØ¯ÙØ¹ Ø¥Ø²Ø§ÙŠØŸ", "payNoMethods": "Ù…ÙÙŠØ´ ÙˆØ³ÙŠÙ„Ø© Ø¯ÙØ¹ Ù…ØªØ¸Ø¨Ø·Ø© Ø¹Ù„Ù‰ Ø§Ù„Ø³ÙŠØ±ÙØ± Ù„Ø³Ù‡. ÙƒÙ„Ù‘Ù… Ø§Ù„Ø¯Ø¹Ù….", "payWalletPhone": "Ø±Ù‚Ù… Ø§Ù„Ù…Ø­ÙØ¸Ø© (ÙÙˆØ¯Ø§ÙÙˆÙ† ÙƒØ§Ø´ØŒ Ø£ÙˆØ±Ù†Ø¬ØŒ Ø§ØªØµØ§Ù„Ø§Øª...)", "payPaypalNote": "Ø¨ÙŠØ¨Ø§Ù„ Ø¨ÙŠØ§Ø®Ø¯ Ø¯ÙˆÙ„Ø§Ø±: Ø§Ù„Ù…Ø¨Ù„Øº Ø¨ÙŠØªØ­ÙˆÙ‘Ù„ Ø¨Ø³Ø¹Ø± ØªÙ‚Ø±ÙŠØ¨ÙŠ ÙˆÙ‡ØªØ´ÙˆÙ Ø§Ù„Ù…Ø¨Ù„Øº Ø§Ù„Ù†Ù‡Ø§Ø¦ÙŠ Ø¹Ù„Ù‰ Ø¨ÙŠØ¨Ø§Ù„.", "payGoing": "Ø¬Ø§Ø±ÙŠ ØªØ­ÙˆÙŠÙ„Ùƒ Ù„ØµÙØ­Ø© Ø§Ù„Ø¯ÙØ¹...",
+  "pm_card": "ÙƒØ§Ø±Øª Ø¨Ù†ÙƒÙŠ", "pmd_card": "ÙÙŠØ²Ø§ / Ù…Ø§Ø³ØªØ±ÙƒØ§Ø±Ø¯ / Ù…ÙŠØ²Ø©", "pm_wallet": "Ù…Ø­ÙØ¸Ø© Ù…ÙˆØ¨Ø§ÙŠÙ„", "pmd_wallet": "ÙÙˆØ¯Ø§ÙÙˆÙ† ÙƒØ§Ø´ ÙˆØ¨Ø§Ù‚ÙŠ Ø§Ù„Ù…Ø­Ø§ÙØ¸", "pm_stripe": "ÙƒØ§Ø±Øª Ø¯ÙˆÙ„ÙŠ", "pmd_stripe": "Ø§Ø¯ÙØ¹ Ø¨Ø£Ù…Ø§Ù† Ø¹Ù† Ø·Ø±ÙŠÙ‚ Stripe", "pm_paypal": "Ø¨ÙŠØ¨Ø§Ù„", "pmd_paypal": "Ø§Ø¯ÙØ¹ Ø¨Ø­Ø³Ø§Ø¨ PayPal Ø¨ØªØ§Ø¹Ùƒ",
+  "prChecking": "Ø¨Ù†ØªØ£ÙƒØ¯ Ù…Ù† Ø§Ù„Ø¯ÙØ¹...", "prCheckingD": "Ø¨Ù†Ø³Ø£Ù„ Ù…Ø²ÙˆÙ‘Ø¯ Ø§Ù„Ø¯ÙØ¹. Ù…ØªÙ‚ÙÙ„Ø´ Ø§Ù„ØµÙØ­Ø© Ø¯ÙŠ.", "prOk": "Ø§Ù„Ø¯ÙØ¹ ØªÙ…", "prOkD": "ÙÙ„ÙˆØ³Ùƒ Ø¯Ù„ÙˆÙ‚ØªÙŠ Ù…Ø­Ø¬ÙˆØ²Ø© ÙÙŠ Ø§Ù„Ø¶Ù…Ø§Ù† Ù„Ø­Ø¯ Ù…Ø§ ØªØ£ÙƒØ¯ Ø§Ù„Ø§Ø³ØªÙ„Ø§Ù….", "prGo": "ÙƒÙ…Ù‘Ù„", "prPending": "Ù„Ø³Ù‡ Ù…Ø³ØªÙ†ÙŠÙŠÙ† Ù…Ø²ÙˆÙ‘Ø¯ Ø§Ù„Ø¯ÙØ¹", "prPendingD": "Ø§Ù„Ø¯ÙØ¹ Ù„Ø³Ù‡ Ù…ØªØ£ÙƒØ¯Ø´. Ù„Ùˆ Ø¯ÙØ¹Øª ÙØ¹Ù„Ø§Ù‹ØŒ Ø§Ø³ØªÙ†Ù‰ Ø´ÙˆÙŠØ© ÙˆØ¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ.", "prRecheck": "Ø§ØªØ£ÙƒØ¯ ØªØ§Ù†ÙŠ", "prCancelled": "Ø§Ù„Ø¯ÙØ¹ Ø§ØªÙ„ØºÙ‰", "prCancelledD": "Ø®Ø±Ø¬Øª Ù…Ù† ØµÙØ­Ø© Ø§Ù„Ø¯ÙØ¹ØŒ ÙÙ…ØªØ®ØµÙ…Ø´ Ø­Ø§Ø¬Ø©.", "prBack": "Ø±Ø¬ÙˆØ¹", "prFailed": "Ø§Ù„Ø¯ÙØ¹ Ù…Ø¹Ø¯Ø§Ø´", "prFailedD": "Ù…ÙÙŠØ´ ÙÙ„ÙˆØ³ Ø§ØªØ®ØµÙ…Øª. ØªÙ‚Ø¯Ø± ØªØ¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ Ø£Ùˆ ØªØ®ØªØ§Ø± ÙˆØ³ÙŠÙ„Ø© Ø¯ÙØ¹ ØªØ§Ù†ÙŠØ©.",
+  "errPayMethod": "Ø§Ø®ØªØ§Ø± ÙˆØ³ÙŠÙ„Ø© Ø¯ÙØ¹.", "errPayUnavailable": "ÙˆØ³ÙŠÙ„Ø© Ø§Ù„Ø¯ÙØ¹ Ø¯ÙŠ Ù…Ø´ Ù…ØªØ§Ø­Ø© Ø¯Ù„ÙˆÙ‚ØªÙŠ. Ø§Ø®ØªØ§Ø± ÙˆØ§Ø­Ø¯Ø© ØªØ§Ù†ÙŠØ©.", "errPayFail": "Ù…Ø¹Ø±ÙÙ†Ø§Ø´ Ù†ÙØªØ­ ØµÙØ­Ø© Ø§Ù„Ø¯ÙØ¹. Ø¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ Ø£Ùˆ Ø§Ø®ØªØ§Ø± ÙˆØ³ÙŠÙ„Ø© Ø¯ÙØ¹ ØªØ§Ù†ÙŠØ©."
 });
 Object.assign(L.en, { cfTitle: "Please confirm", cfDelTitle: "Delete this item?", cfDelOk: "Yes, delete" });
-Object.assign(L.ar, { cfTitle: "تأكيد الإجراء", cfDelTitle: "متأكد إنك عايز تحذف؟", cfDelOk: "أيوه، احذف" });
+Object.assign(L.ar, { cfTitle: "ØªØ£ÙƒÙŠØ¯ Ø§Ù„Ø¥Ø¬Ø±Ø§Ø¡", cfDelTitle: "Ù…ØªØ£ÙƒØ¯ Ø¥Ù†Ùƒ Ø¹Ø§ÙŠØ² ØªØ­Ø°ÙØŸ", cfDelOk: "Ø£ÙŠÙˆÙ‡ØŒ Ø§Ø­Ø°Ù" });
 Object.assign(L.en, { advDelTitle: "Delete conversation", advDelConfirm: "This conversation will be removed from your history. You can't undo this." });
-Object.assign(L.ar, { advDelTitle: "مسح المحادثة", advDelConfirm: "المحادثة دي هتتشال من السجل بتاعك ومش هتقدر ترجعها تاني." });
+Object.assign(L.ar, { advDelTitle: "Ù…Ø³Ø­ Ø§Ù„Ù…Ø­Ø§Ø¯Ø«Ø©", advDelConfirm: "Ø§Ù„Ù…Ø­Ø§Ø¯Ø«Ø© Ø¯ÙŠ Ù‡ØªØªØ´Ø§Ù„ Ù…Ù† Ø§Ù„Ø³Ø¬Ù„ Ø¨ØªØ§Ø¹Ùƒ ÙˆÙ…Ø´ Ù‡ØªÙ‚Ø¯Ø± ØªØ±Ø¬Ø¹Ù‡Ø§ ØªØ§Ù†ÙŠ." });
 Object.assign(L.en, { confirmWithdraw: "Your proposal will be withdrawn and the client will no longer see it.", withdrawTitle: "Withdraw this proposal?" });
-Object.assign(L.ar, { confirmWithdraw: "العرض بتاعك هيتسحب والعميل مش هيشوفه تاني.", withdrawTitle: "تسحب العرض ده؟" });
+Object.assign(L.ar, { confirmWithdraw: "Ø§Ù„Ø¹Ø±Ø¶ Ø¨ØªØ§Ø¹Ùƒ Ù‡ÙŠØªØ³Ø­Ø¨ ÙˆØ§Ù„Ø¹Ù…ÙŠÙ„ Ù…Ø´ Ù‡ÙŠØ´ÙˆÙÙ‡ ØªØ§Ù†ÙŠ.", withdrawTitle: "ØªØ³Ø­Ø¨ Ø§Ù„Ø¹Ø±Ø¶ Ø¯Ù‡ØŸ" });
 Object.assign(L.en, { gallery: "Showdown", viewVideos: "Showdown", noVideos: "No Showdown clips match these filters yet. Try the Cards view.", trView: "See translation", trOrig: "See original", trFail: "Couldn't translate right now. Please try again in a moment." });
-Object.assign(L.ar, { gallery: "الحلبة", viewVideos: "الحلبة", noVideos: "مفيش مقاطع في الحلبة مطابقة للفلاتر دي لسه. جرّب عرض الكروت.", trView: "عرض الترجمة", trOrig: "عرض النص الأصلي", trFail: "معرفناش نترجم دلوقتي، جرّب تاني بعد شوية." });
+Object.assign(L.ar, { gallery: "Ø§Ù„Ø­Ù„Ø¨Ø©", viewVideos: "Ø§Ù„Ø­Ù„Ø¨Ø©", noVideos: "Ù…ÙÙŠØ´ Ù…Ù‚Ø§Ø·Ø¹ ÙÙŠ Ø§Ù„Ø­Ù„Ø¨Ø© Ù…Ø·Ø§Ø¨Ù‚Ø© Ù„Ù„ÙÙ„Ø§ØªØ± Ø¯ÙŠ Ù„Ø³Ù‡. Ø¬Ø±Ù‘Ø¨ Ø¹Ø±Ø¶ Ø§Ù„ÙƒØ±ÙˆØª.", trView: "Ø¹Ø±Ø¶ Ø§Ù„ØªØ±Ø¬Ù…Ø©", trOrig: "Ø¹Ø±Ø¶ Ø§Ù„Ù†Øµ Ø§Ù„Ø£ØµÙ„ÙŠ", trFail: "Ù…Ø¹Ø±ÙÙ†Ø§Ø´ Ù†ØªØ±Ø¬Ù… Ø¯Ù„ÙˆÙ‚ØªÙŠØŒ Ø¬Ø±Ù‘Ø¨ ØªØ§Ù†ÙŠ Ø¨Ø¹Ø¯ Ø´ÙˆÙŠØ©." });
 Object.assign(L.en, { goBack: "Back" });
-Object.assign(L.ar, { goBack: "رجوع" });
+Object.assign(L.ar, { goBack: "Ø±Ø¬ÙˆØ¹" });
 Object.assign(L.en, { errMediaStorage: "This file is too big to be saved without a file storage service. Use a smaller photo or video (a video up to 4MB), or set up Cloudinary on the server.", mediaHint: "Up to 4 files. Photos are resized automatically; videos up to 10MB, documents 5MB." });
-Object.assign(L.ar, { errMediaStorage: "الملف ده كبير ومش هينفع يتخزن من غير خدمة تخزين ملفات. استخدم صورة أو فيديو أصغر (الفيديو لحد 4 ميجا)، أو فعّل Cloudinary على السيرفر.", mediaHint: "حتى 4 ملفات. الصور بتتصغّر تلقائيًا، والفيديو حتى 10 ميجا والمستندات 5 ميجا." });
+Object.assign(L.ar, { errMediaStorage: "Ø§Ù„Ù…Ù„Ù Ø¯Ù‡ ÙƒØ¨ÙŠØ± ÙˆÙ…Ø´ Ù‡ÙŠÙ†ÙØ¹ ÙŠØªØ®Ø²Ù† Ù…Ù† ØºÙŠØ± Ø®Ø¯Ù…Ø© ØªØ®Ø²ÙŠÙ† Ù…Ù„ÙØ§Øª. Ø§Ø³ØªØ®Ø¯Ù… ØµÙˆØ±Ø© Ø£Ùˆ ÙÙŠØ¯ÙŠÙˆ Ø£ØµØºØ± (Ø§Ù„ÙÙŠØ¯ÙŠÙˆ Ù„Ø­Ø¯ 4 Ù…ÙŠØ¬Ø§)ØŒ Ø£Ùˆ ÙØ¹Ù‘Ù„ Cloudinary Ø¹Ù„Ù‰ Ø§Ù„Ø³ÙŠØ±ÙØ±.", mediaHint: "Ø­ØªÙ‰ 4 Ù…Ù„ÙØ§Øª. Ø§Ù„ØµÙˆØ± Ø¨ØªØªØµØºÙ‘Ø± ØªÙ„Ù‚Ø§Ø¦ÙŠÙ‹Ø§ØŒ ÙˆØ§Ù„ÙÙŠØ¯ÙŠÙˆ Ø­ØªÙ‰ 10 Ù…ÙŠØ¬Ø§ ÙˆØ§Ù„Ù…Ø³ØªÙ†Ø¯Ø§Øª 5 Ù…ÙŠØ¬Ø§." });
 Object.assign(L.en, { nUsers: "Users", auNote: "Every user of the website. You can make someone an admin, a talent or a client, send an e-mail, ban or delete the account.", auSearch: "Search by name or e-mail", auAdmin: "Admin", auTalent: "Talent", auClient: "Client", auYou: "you", auJoined: "Joined",
   auMkAdmin: "Make admin", auMkTalent: "Make talent", auMkClient: "Make client", auMail: "Send e-mail", auSubject: "Subject", auMessage: "Message", auSend: "Send", auSent: "The e-mail was sent.", auBan: "Ban", auDelete: "Delete",
   auDelTitle: "Delete this account?", auDelText: "The account is removed from the website: it cannot log in and its posts are hidden. Orders and payments stay in the records. This cannot be undone from here.", auDeleted: "The account was deleted.", auRoleDone: "The role was changed. The person logs in again to see it.",
   errLastAdmin: "This is the last admin. Make someone else an admin first.", needSubject: "Write a subject (at least 3 letters).", needMessage: "Write a message (at least 5 letters)." });
-Object.assign(L.ar, { nUsers: "المستخدمين", auNote: "كل مستخدمي الموقع. تقدر تخلّي أي حد أدمن أو صاحب مهارة أو عميل، وتبعتله ميل، وتحظره أو تحذف حسابه.", auSearch: "ابحث بالاسم أو الإيميل", auAdmin: "أدمن", auTalent: "صاحب مهارة", auClient: "عميل", auYou: "أنت", auJoined: "انضم",
-  auMkAdmin: "اجعله أدمن", auMkTalent: "اجعله صاحب مهارة", auMkClient: "اجعله عميل", auMail: "إرسال ميل", auSubject: "العنوان", auMessage: "الرسالة", auSend: "إرسال", auSent: "اتبعت الميل.", auBan: "حظر", auDelete: "حذف",
-  auDelTitle: "تحذف الحساب ده؟", auDelText: "الحساب هيتشال من الموقع: مش هيقدر يسجّل دخول وبوستاته هتتخفي. الأوردرات والمدفوعات بتفضل في السجلات. مش هتقدر ترجع الحذف من هنا.", auDeleted: "الحساب اتحذف.", auRoleDone: "الدور اتغيّر. الشخص يسجّل دخول تاني عشان يشوفه.",
-  errLastAdmin: "ده آخر أدمن. خلّي حد تاني أدمن الأول.", needSubject: "اكتب عنوان (3 حروف على الأقل).", needMessage: "اكتب رسالة (5 حروف على الأقل)." });
-Object.assign(L.ar, { pmd_paypal: "ادفع بحساب باي بال بتاعك", pmd_stripe: "ادفع بأمان عن طريق سترايب", errMediaStorage: "الملف ده كبير ومش هينفع يتخزن من غير خدمة تخزين ملفات. استخدم صورة أو فيديو أصغر (الفيديو لحد 4 ميجا)، أو فعّل خدمة تخزين الصور على السيرفر." });
+Object.assign(L.ar, { nUsers: "Ø§Ù„Ù…Ø³ØªØ®Ø¯Ù…ÙŠÙ†", auNote: "ÙƒÙ„ Ù…Ø³ØªØ®Ø¯Ù…ÙŠ Ø§Ù„Ù…ÙˆÙ‚Ø¹. ØªÙ‚Ø¯Ø± ØªØ®Ù„Ù‘ÙŠ Ø£ÙŠ Ø­Ø¯ Ø£Ø¯Ù…Ù† Ø£Ùˆ ØµØ§Ø­Ø¨ Ù…Ù‡Ø§Ø±Ø© Ø£Ùˆ Ø¹Ù…ÙŠÙ„ØŒ ÙˆØªØ¨Ø¹ØªÙ„Ù‡ Ù…ÙŠÙ„ØŒ ÙˆØªØ­Ø¸Ø±Ù‡ Ø£Ùˆ ØªØ­Ø°Ù Ø­Ø³Ø§Ø¨Ù‡.", auSearch: "Ø§Ø¨Ø­Ø« Ø¨Ø§Ù„Ø§Ø³Ù… Ø£Ùˆ Ø§Ù„Ø¥ÙŠÙ…ÙŠÙ„", auAdmin: "Ø£Ø¯Ù…Ù†", auTalent: "ØµØ§Ø­Ø¨ Ù…Ù‡Ø§Ø±Ø©", auClient: "Ø¹Ù…ÙŠÙ„", auYou: "Ø£Ù†Øª", auJoined: "Ø§Ù†Ø¶Ù…",
+  auMkAdmin: "Ø§Ø¬Ø¹Ù„Ù‡ Ø£Ø¯Ù…Ù†", auMkTalent: "Ø§Ø¬Ø¹Ù„Ù‡ ØµØ§Ø­Ø¨ Ù…Ù‡Ø§Ø±Ø©", auMkClient: "Ø§Ø¬Ø¹Ù„Ù‡ Ø¹Ù…ÙŠÙ„", auMail: "Ø¥Ø±Ø³Ø§Ù„ Ù…ÙŠÙ„", auSubject: "Ø§Ù„Ø¹Ù†ÙˆØ§Ù†", auMessage: "Ø§Ù„Ø±Ø³Ø§Ù„Ø©", auSend: "Ø¥Ø±Ø³Ø§Ù„", auSent: "Ø§ØªØ¨Ø¹Øª Ø§Ù„Ù…ÙŠÙ„.", auBan: "Ø­Ø¸Ø±", auDelete: "Ø­Ø°Ù",
+  auDelTitle: "ØªØ­Ø°Ù Ø§Ù„Ø­Ø³Ø§Ø¨ Ø¯Ù‡ØŸ", auDelText: "Ø§Ù„Ø­Ø³Ø§Ø¨ Ù‡ÙŠØªØ´Ø§Ù„ Ù…Ù† Ø§Ù„Ù…ÙˆÙ‚Ø¹: Ù…Ø´ Ù‡ÙŠÙ‚Ø¯Ø± ÙŠØ³Ø¬Ù‘Ù„ Ø¯Ø®ÙˆÙ„ ÙˆØ¨ÙˆØ³ØªØ§ØªÙ‡ Ù‡ØªØªØ®ÙÙŠ. Ø§Ù„Ø£ÙˆØ±Ø¯Ø±Ø§Øª ÙˆØ§Ù„Ù…Ø¯ÙÙˆØ¹Ø§Øª Ø¨ØªÙØ¶Ù„ ÙÙŠ Ø§Ù„Ø³Ø¬Ù„Ø§Øª. Ù…Ø´ Ù‡ØªÙ‚Ø¯Ø± ØªØ±Ø¬Ø¹ Ø§Ù„Ø­Ø°Ù Ù…Ù† Ù‡Ù†Ø§.", auDeleted: "Ø§Ù„Ø­Ø³Ø§Ø¨ Ø§ØªØ­Ø°Ù.", auRoleDone: "Ø§Ù„Ø¯ÙˆØ± Ø§ØªØºÙŠÙ‘Ø±. Ø§Ù„Ø´Ø®Øµ ÙŠØ³Ø¬Ù‘Ù„ Ø¯Ø®ÙˆÙ„ ØªØ§Ù†ÙŠ Ø¹Ø´Ø§Ù† ÙŠØ´ÙˆÙÙ‡.",
+  errLastAdmin: "Ø¯Ù‡ Ø¢Ø®Ø± Ø£Ø¯Ù…Ù†. Ø®Ù„Ù‘ÙŠ Ø­Ø¯ ØªØ§Ù†ÙŠ Ø£Ø¯Ù…Ù† Ø§Ù„Ø£ÙˆÙ„.", needSubject: "Ø§ÙƒØªØ¨ Ø¹Ù†ÙˆØ§Ù† (3 Ø­Ø±ÙˆÙ Ø¹Ù„Ù‰ Ø§Ù„Ø£Ù‚Ù„).", needMessage: "Ø§ÙƒØªØ¨ Ø±Ø³Ø§Ù„Ø© (5 Ø­Ø±ÙˆÙ Ø¹Ù„Ù‰ Ø§Ù„Ø£Ù‚Ù„)." });
+Object.assign(L.ar, { pmd_paypal: "Ø§Ø¯ÙØ¹ Ø¨Ø­Ø³Ø§Ø¨ Ø¨Ø§ÙŠ Ø¨Ø§Ù„ Ø¨ØªØ§Ø¹Ùƒ", pmd_stripe: "Ø§Ø¯ÙØ¹ Ø¨Ø£Ù…Ø§Ù† Ø¹Ù† Ø·Ø±ÙŠÙ‚ Ø³ØªØ±Ø§ÙŠØ¨", errMediaStorage: "Ø§Ù„Ù…Ù„Ù Ø¯Ù‡ ÙƒØ¨ÙŠØ± ÙˆÙ…Ø´ Ù‡ÙŠÙ†ÙØ¹ ÙŠØªØ®Ø²Ù† Ù…Ù† ØºÙŠØ± Ø®Ø¯Ù…Ø© ØªØ®Ø²ÙŠÙ† Ù…Ù„ÙØ§Øª. Ø§Ø³ØªØ®Ø¯Ù… ØµÙˆØ±Ø© Ø£Ùˆ ÙÙŠØ¯ÙŠÙˆ Ø£ØµØºØ± (Ø§Ù„ÙÙŠØ¯ÙŠÙˆ Ù„Ø­Ø¯ 4 Ù…ÙŠØ¬Ø§)ØŒ Ø£Ùˆ ÙØ¹Ù‘Ù„ Ø®Ø¯Ù…Ø© ØªØ®Ø²ÙŠÙ† Ø§Ù„ØµÙˆØ± Ø¹Ù„Ù‰ Ø§Ù„Ø³ÙŠØ±ÙØ±." });
 
 Object.assign(L.en, { nCats: 'Categories', addCat: 'Add a new category', catEn: 'Category name in English', catAr: 'Category name in Arabic', catKey: 'Key (small english, e.g. video)', catAdded: 'Category added', catDeleted: 'Category deleted', errCatExists: 'This category already exists' });
 Object.assign(L.ar, { nCats: '\u0627\u0644\u062a\u0635\u0646\u064a\u0641\u0627\u062a', addCat: '\u0625\u0636\u0627\u0641\u0629 \u062a\u0635\u0646\u064a\u0641 \u062c\u062f\u064a\u062f', catEn: '\u0627\u0633\u0645 \u0627\u0644\u062a\u0635\u0646\u064a\u0641 \u0628\u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629', catAr: '\u0627\u0633\u0645 \u0627\u0644\u062a\u0635\u0646\u064a\u0641 \u0628\u0627\u0644\u0639\u0631\u0628\u064a\u0629', catKey: '\u0627\u0644\u0645\u0641\u062a\u0627\u062d (\u0625\u0646\u062c\u0644\u064a\u0632\u064a \u0635\u063a\u064a\u0631\u060c \u0645\u062b\u0627\u0644: video)', catAdded: '\u062a\u0645\u062a \u0625\u0636\u0627\u0641\u0629 \u0627\u0644\u062a\u0635\u0646\u064a\u0641', catDeleted: '\u062a\u0645 \u062d\u0630\u0641 \u0627\u0644\u062a\u0635\u0646\u064a\u0641', errCatExists: '\u0627\u0644\u062a\u0635\u0646\u064a\u0641 \u0645\u0648\u062c\u0648\u062f \u0628\u0627\u0644\u0641\u0639\u0644' });
 
 Object.assign(L.en, { deletePhoto: 'Delete photo', photoDeleted: 'Photo deleted', cropTitle: 'Crop photo', cropHint: 'Drag the photo to move it, and zoom until your face is inside the circle.', zoomL: 'Zoom', usePhoto: 'Use photo', cancelL: 'Cancel' });
 Object.assign(L.ar, { deletePhoto: '\u062d\u0630\u0641 \u0627\u0644\u0635\u0648\u0631\u0629', photoDeleted: '\u062a\u0645 \u062d\u0630\u0641 \u0627\u0644\u0635\u0648\u0631\u0629', cropTitle: '\u0642\u0635 \u0627\u0644\u0635\u0648\u0631\u0629', cropHint: '\u0627\u0633\u062d\u0628 \u0627\u0644\u0635\u0648\u0631\u0629 \u0648\u062d\u0631\u0643\u0647\u0627\u060c \u0648\u0643\u0628\u0651\u0631 \u0628\u0627\u0644\u0633\u0644\u0627\u064a\u062f\u0631 \u0644\u062d\u062f \u0645\u0627 \u0648\u0634\u0643 \u064a\u0628\u0642\u0649 \u062c\u0648\u0647 \u0627\u0644\u062f\u0627\u064a\u0631\u0629', zoomL: '\u062a\u0643\u0628\u064a\u0631', usePhoto: '\u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0635\u0648\u0631\u0629', cancelL: '\u0625\u0644\u063a\u0627\u0621' });
+

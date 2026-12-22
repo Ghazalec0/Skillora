@@ -1,4 +1,4 @@
-import { web } from "./http";
+﻿import { web } from "./http";
 import { USE_MOCK, getCur, setTalentStatus, findUser, banOf, isBanned, setBan, clearBan, bannedCount, allUsers, setUserRoleLocal, removeUserLocal } from "./auth";
 import { tracked } from "./bus";
 import { S, REELS, CATS } from "../mock/data";
@@ -26,29 +26,29 @@ const allOrders = () => [...orders, ...hist].sort((a, b) => b.at - a.at).map(wit
 
 let jobs = [
   { id: 1, title: "Logo for a youth burger brand", desc: "We are opening a burger place for young people. We need a bold logo with bright, crazy colors and a simple icon.", cat: "design", min: 800, max: 1500, status: "open", client: "demo@skillora.com", cn: "Demo User", at: NOW - D },
-  { id: 2, title: "مطلوب مطبخ خشب بمقاس 3×3 متر", desc: "مطبخ بتصميم حديث ومقابض مخفية، والمقاسات بعد المعاينة في المكان.", cat: "wood", min: 7000, max: 12000, status: "in_progress", client: "demo@skillora.com", cn: "Demo User", at: NOW - 6 * D, price: 9500, paid: 9500, escrow: "held", acceptedBy: "hassan@mail.com" },
-  { id: 3, title: "صفحة هبوط لعيادة أسنان", desc: "صفحة واحدة بالعربي والإنجليزي فيها حجز مواعيد والأسعار وخريطة الموقع. المحتوى هيتسلم جاهز.", cat: "dev", min: 2000, max: 4000, status: "open", client: "ahmed@mail.com", cn: "Ahmed Hassan", at: NOW - 3 * D },
+  { id: 2, title: "Ù…Ø·Ù„ÙˆØ¨ Ù…Ø·Ø¨Ø® Ø®Ø´Ø¨ Ø¨Ù…Ù‚Ø§Ø³ 3Ã—3 Ù…ØªØ±", desc: "Ù…Ø·Ø¨Ø® Ø¨ØªØµÙ…ÙŠÙ… Ø­Ø¯ÙŠØ« ÙˆÙ…Ù‚Ø§Ø¨Ø¶ Ù…Ø®ÙÙŠØ©ØŒ ÙˆØ§Ù„Ù…Ù‚Ø§Ø³Ø§Øª Ø¨Ø¹Ø¯ Ø§Ù„Ù…Ø¹Ø§ÙŠÙ†Ø© ÙÙŠ Ø§Ù„Ù…ÙƒØ§Ù†.", cat: "wood", min: 7000, max: 12000, status: "in_progress", client: "demo@skillora.com", cn: "Demo User", at: NOW - 6 * D, price: 9500, paid: 9500, escrow: "held", acceptedBy: "hassan@mail.com" },
+  { id: 3, title: "ØµÙØ­Ø© Ù‡Ø¨ÙˆØ· Ù„Ø¹ÙŠØ§Ø¯Ø© Ø£Ø³Ù†Ø§Ù†", desc: "ØµÙØ­Ø© ÙˆØ§Ø­Ø¯Ø© Ø¨Ø§Ù„Ø¹Ø±Ø¨ÙŠ ÙˆØ§Ù„Ø¥Ù†Ø¬Ù„ÙŠØ²ÙŠ ÙÙŠÙ‡Ø§ Ø­Ø¬Ø² Ù…ÙˆØ§Ø¹ÙŠØ¯ ÙˆØ§Ù„Ø£Ø³Ø¹Ø§Ø± ÙˆØ®Ø±ÙŠØ·Ø© Ø§Ù„Ù…ÙˆÙ‚Ø¹. Ø§Ù„Ù…Ø­ØªÙˆÙ‰ Ù‡ÙŠØªØ³Ù„Ù… Ø¬Ø§Ù‡Ø².", cat: "dev", min: 2000, max: 4000, status: "open", client: "ahmed@mail.com", cn: "Ahmed Hassan", at: NOW - 3 * D },
   { id: 4, title: "Wedding photography, 4 hours", desc: "Ceremony and family photos, 150 edited images.", cat: "photo", min: 1500, max: 2500, status: "disputed", client: "demo@skillora.com", cn: "Demo User", at: NOW - 12 * D, price: 2000, paid: 2000, escrow: "held", acceptedBy: "nour@mail.com", dispute: { at: NOW - 2 * D, hold: NOW + 5 * D, by: "client", reason: "Only 40 images were delivered." } },
   { id: 5, title: "Social media pack: 12 posts and 3 stories", desc: "Posts for a bakery, brand colors attached.", cat: "design", min: 900, max: 1300, status: "completed", client: "ahmed@mail.com", cn: "Ahmed Hassan", at: NOW - 30 * D, price: 1100, paid: 1100, escrow: "released", acceptedBy: "talent@skillora.com" },
-  { id: 6, title: "إصلاح تسريب في الحمام", desc: "فيه تسريب تحت الحوض ومحتاج زيارة خلال 24 ساعة.", cat: "plumb", min: 250, max: 500, status: "disputed", client: "ahmed@mail.com", cn: "Ahmed Hassan", at: NOW - 20 * D, price: 350, paid: 350, escrow: "held", acceptedBy: "sameh@mail.com", dispute: { at: NOW - 9 * D, hold: NOW - 2 * D, by: "talent", reason: "The client was not at home at the agreed time." } },
+  { id: 6, title: "Ø¥ØµÙ„Ø§Ø­ ØªØ³Ø±ÙŠØ¨ ÙÙŠ Ø§Ù„Ø­Ù…Ø§Ù…", desc: "ÙÙŠÙ‡ ØªØ³Ø±ÙŠØ¨ ØªØ­Øª Ø§Ù„Ø­ÙˆØ¶ ÙˆÙ…Ø­ØªØ§Ø¬ Ø²ÙŠØ§Ø±Ø© Ø®Ù„Ø§Ù„ 24 Ø³Ø§Ø¹Ø©.", cat: "plumb", min: 250, max: 500, status: "disputed", client: "ahmed@mail.com", cn: "Ahmed Hassan", at: NOW - 20 * D, price: 350, paid: 350, escrow: "held", acceptedBy: "sameh@mail.com", dispute: { at: NOW - 9 * D, hold: NOW - 2 * D, by: "talent", reason: "The client was not at home at the agreed time." } },
 ];
 let proposals = [
   { id: 1, job: 1, by: "talent@skillora.com", bn: "Mona Adel", price: 1200, days: 4, text: "I have designed identities for three food brands. You get 3 concepts and 2 revisions.", status: "pending", at: NOW - 20 * 36e5 },
   { id: 2, job: 1, by: "youssef@mail.com", bn: "Youssef Ali", price: 1000, days: 6, text: "Logo with a full brand kit.", status: "pending", at: NOW - 18 * 36e5 },
   { id: 3, job: 1, by: "salma@mail.com", bn: "Salma Reda", price: 1400, days: 3, text: "Hand-drawn style, delivered in 3 days.", status: "pending", at: NOW - 10 * 36e5 },
-  { id: 4, job: 3, by: "omar@mail.com", bn: "Omar Khaled", price: 3000, days: 7, text: "هعمل الصفحة بـ React سريعة ومتجاوبة مع كل الأجهزة.", status: "pending", at: NOW - 2 * D },
-  { id: 5, job: 2, by: "hassan@mail.com", bn: "Hassan Fathy", price: 9500, days: 21, text: "خشب طبيعي مع التركيب والتسليم.", status: "accepted", at: NOW - 5 * D },
+  { id: 4, job: 3, by: "omar@mail.com", bn: "Omar Khaled", price: 3000, days: 7, text: "Ù‡Ø¹Ù…Ù„ Ø§Ù„ØµÙØ­Ø© Ø¨Ù€ React Ø³Ø±ÙŠØ¹Ø© ÙˆÙ…ØªØ¬Ø§ÙˆØ¨Ø© Ù…Ø¹ ÙƒÙ„ Ø§Ù„Ø£Ø¬Ù‡Ø²Ø©.", status: "pending", at: NOW - 2 * D },
+  { id: 5, job: 2, by: "hassan@mail.com", bn: "Hassan Fathy", price: 9500, days: 21, text: "Ø®Ø´Ø¨ Ø·Ø¨ÙŠØ¹ÙŠ Ù…Ø¹ Ø§Ù„ØªØ±ÙƒÙŠØ¨ ÙˆØ§Ù„ØªØ³Ù„ÙŠÙ….", status: "accepted", at: NOW - 5 * D },
   { id: 6, job: 4, by: "nour@mail.com", bn: "Nour Salah", price: 2000, days: 1, text: "Two photographers on the day.", status: "accepted", at: NOW - 11 * D },
   { id: 7, job: 5, by: "talent@skillora.com", bn: "Mona Adel", price: 1100, days: 5, text: "Consistent pack in your brand colors.", status: "accepted", at: NOW - 29 * D },
-  { id: 8, job: 6, by: "sameh@mail.com", bn: "Sameh Nour", price: 350, days: 1, text: "أقدر أجيلك بكرة الصبح.", status: "accepted", at: NOW - 19 * D },
+  { id: 8, job: 6, by: "sameh@mail.com", bn: "Sameh Nour", price: 350, days: 1, text: "Ø£Ù‚Ø¯Ø± Ø£Ø¬ÙŠÙ„Ùƒ Ø¨ÙƒØ±Ø© Ø§Ù„ØµØ¨Ø­.", status: "accepted", at: NOW - 19 * D },
 ];
 // Reviews between clients and talents (ref = "job:ID" or "order:ID")
 let reviews = [
   { id: 1, about: "talent@skillora.com", by: "ahmed@mail.com", bn: "Ahmed Hassan", ref: "job:5", rating: 5, text: "Delivered earlier than promised and the result was perfect.", at: NOW - 25 * D },
-  { id: 2, about: "talent@skillora.com", by: "laila@mail.com", bn: "Laila Fawzy", ref: "job:90", rating: 5, text: "تواصل واضح جدا. هتعامل معاها تاني.", at: NOW - 40 * D },
+  { id: 2, about: "talent@skillora.com", by: "laila@mail.com", bn: "Laila Fawzy", ref: "job:90", rating: 5, text: "ØªÙˆØ§ØµÙ„ ÙˆØ§Ø¶Ø­ Ø¬Ø¯Ø§. Ù‡ØªØ¹Ø§Ù…Ù„ Ù…Ø¹Ø§Ù‡Ø§ ØªØ§Ù†ÙŠ.", at: NOW - 40 * D },
   { id: 3, about: "talent@skillora.com", by: "karim@mail.com", bn: "Karim Adel", ref: "job:91", rating: 4, text: "Great work, one revision needed.", at: NOW - 60 * D },
   { id: 4, about: "ahmed@mail.com", by: "talent@skillora.com", bn: "Mona Adel", ref: "job:5", rating: 5, text: "Clear brief and quick payment.", at: NOW - 24 * D },
-  { id: 5, about: "demo@skillora.com", by: "nour@mail.com", bn: "Nour Salah", ref: "job:92", rating: 5, text: "طلب واضح ودفع سريع. شكرا.", at: NOW - 15 * D },
+  { id: 5, about: "demo@skillora.com", by: "nour@mail.com", bn: "Nour Salah", ref: "job:92", rating: 5, text: "Ø·Ù„Ø¨ ÙˆØ§Ø¶Ø­ ÙˆØ¯ÙØ¹ Ø³Ø±ÙŠØ¹. Ø´ÙƒØ±Ø§.", at: NOW - 15 * D },
 ];
 const statsOf = (email) => { const l = reviews.filter((r) => r.about === email); return { count: l.length, avg: l.length ? Math.round((l.reduce((a, r) => a + r.rating, 0) / l.length) * 10) / 10 : 0 }; };
 let tickets = [
@@ -66,25 +66,25 @@ const chats = { "order-1": [{ f: "talent", n: "Mona Adel", text: "Final files ar
 const TR = new Map();
 const pair = (a, b) => { TR.set(a, b); TR.set(b, a); };
 S.forEach((s) => pair(s.en, s.ar));
-[["Logo and a complete brand identity for restaurants and cafes: 3 concepts, 2 revision rounds, and all files ready for print and social media.", "لوجو وهوية بصرية كاملة للمطاعم والكافيهات: 3 أفكار وجولتين تعديل وكل الملفات جاهزة للطباعة والسوشيال ميديا."],
- ["A fast, responsive landing page built with React. Includes a contact form, SEO basics and help with publishing.", "صفحة هبوط سريعة ومتجاوبة مبنية بـ React، وفيها فورم تواصل وأساسيات SEO ومساعدة في النشر."],
- ["Custom kitchen cabinets measured on site after inspection, moisture-resistant wood and full installation with a warranty.", "نجارة مطابخ بمقاسات المكان بعد المعاينة، خشب مقاوم للرطوبة وتركيب كامل مع ضمان على التنفيذ."],
- ["Finding and fixing water and pipe leaks with modern tools, with a warranty on the repair.", "كشف وإصلاح تسريبات المياه والمواسير بأدوات حديثة، مع ضمان على الإصلاح."],
- ["Clean product photos with natural lighting. 20 edited images delivered in 3 days, ready for your store and social media.", "صور منتجات نظيفة بإضاءة طبيعية. 20 صورة معدّلة تتسلم خلال 3 أيام وجاهزة لمتجرك والسوشيال ميديا."],
- ["Contract review: spotting risky clauses and giving written legal advice within 48 hours.", "مراجعة العقود وتحديد البنود الخطرة وتقديم نصيحة قانونية مكتوبة خلال 48 ساعة."],
- ["A personalized home training plan with weekly check-ins and nutrition tips. No equipment needed.", "خطة تدريب منزلية مخصصة بمتابعة أسبوعية ونصائح تغذية. من غير أي معدات."],
- ["Designs in your brand identity for social media pages, with two free revisions.", "تصميمات بهوية علامتك التجارية لصفحات السوشيال ميديا، مع تعديلين مجانيين."],
- ["Full birthday party planning: decor, catering, games and coordination on the day.", "تخطيط كامل لحفلة عيد الميلاد: الديكور والضيافة والألعاب والتنسيق يوم الحفلة."],
- ["Cakes designed to match your theme, made fresh with quality ingredients. Orders need 3 days notice.", "تورتات مصممة على ثيمك ومصنوعة طازة بمكونات جيدة. الطلب محتاج إخطار قبلها بـ 3 أيام."],
- ["Logo for a youth burger brand", "لوجو لبراند برجر شبابي"],
- ["We are opening a burger place for young people. We need a bold logo with bright, crazy colors and a simple icon.", "هنفتح مكان برجر للشباب ومحتاجين لوجو جريء بألوان زاهية وأيقونة بسيطة."],
- ["مطلوب مطبخ خشب بمقاس 3×3 متر", "Wooden kitchen wanted, 3×3 meters"],
- ["مطبخ بتصميم حديث ومقابض مخفية، والمقاسات بعد المعاينة في المكان.", "A modern design with hidden handles, measured on site after inspection."],
- ["صفحة هبوط لعيادة أسنان", "Landing page for a dental clinic"],
- ["صفحة واحدة بالعربي والإنجليزي فيها حجز مواعيد والأسعار وخريطة الموقع. المحتوى هيتسلم جاهز.", "A single page in Arabic and English with appointment booking, prices and a location map. Content will be provided."],
- ["Wedding photography, 4 hours", "تصوير فرح، 4 ساعات"], ["Ceremony and family photos, 150 edited images.", "صور الحفل والعائلة، 150 صورة معدّلة."],
- ["Social media pack: 12 posts and 3 stories", "باقة سوشيال ميديا: 12 بوست و3 ستوري"], ["Posts for a bakery, brand colors attached.", "بوستات لمخبز، وألوان الهوية مرفقة."],
- ["إصلاح تسريب في الحمام", "Bathroom leak repair"], ["فيه تسريب تحت الحوض ومحتاج زيارة خلال 24 ساعة.", "There is a leak under the sink and it needs a visit within 24 hours."]].forEach(([a, b]) => pair(a, b));
+[["Logo and a complete brand identity for restaurants and cafes: 3 concepts, 2 revision rounds, and all files ready for print and social media.", "Ù„ÙˆØ¬Ùˆ ÙˆÙ‡ÙˆÙŠØ© Ø¨ØµØ±ÙŠØ© ÙƒØ§Ù…Ù„Ø© Ù„Ù„Ù…Ø·Ø§Ø¹Ù… ÙˆØ§Ù„ÙƒØ§ÙÙŠÙ‡Ø§Øª: 3 Ø£ÙÙƒØ§Ø± ÙˆØ¬ÙˆÙ„ØªÙŠÙ† ØªØ¹Ø¯ÙŠÙ„ ÙˆÙƒÙ„ Ø§Ù„Ù…Ù„ÙØ§Øª Ø¬Ø§Ù‡Ø²Ø© Ù„Ù„Ø·Ø¨Ø§Ø¹Ø© ÙˆØ§Ù„Ø³ÙˆØ´ÙŠØ§Ù„ Ù…ÙŠØ¯ÙŠØ§."],
+ ["A fast, responsive landing page built with React. Includes a contact form, SEO basics and help with publishing.", "ØµÙØ­Ø© Ù‡Ø¨ÙˆØ· Ø³Ø±ÙŠØ¹Ø© ÙˆÙ…ØªØ¬Ø§ÙˆØ¨Ø© Ù…Ø¨Ù†ÙŠØ© Ø¨Ù€ ReactØŒ ÙˆÙÙŠÙ‡Ø§ ÙÙˆØ±Ù… ØªÙˆØ§ØµÙ„ ÙˆØ£Ø³Ø§Ø³ÙŠØ§Øª SEO ÙˆÙ…Ø³Ø§Ø¹Ø¯Ø© ÙÙŠ Ø§Ù„Ù†Ø´Ø±."],
+ ["Custom kitchen cabinets measured on site after inspection, moisture-resistant wood and full installation with a warranty.", "Ù†Ø¬Ø§Ø±Ø© Ù…Ø·Ø§Ø¨Ø® Ø¨Ù…Ù‚Ø§Ø³Ø§Øª Ø§Ù„Ù…ÙƒØ§Ù† Ø¨Ø¹Ø¯ Ø§Ù„Ù…Ø¹Ø§ÙŠÙ†Ø©ØŒ Ø®Ø´Ø¨ Ù…Ù‚Ø§ÙˆÙ… Ù„Ù„Ø±Ø·ÙˆØ¨Ø© ÙˆØªØ±ÙƒÙŠØ¨ ÙƒØ§Ù…Ù„ Ù…Ø¹ Ø¶Ù…Ø§Ù† Ø¹Ù„Ù‰ Ø§Ù„ØªÙ†ÙÙŠØ°."],
+ ["Finding and fixing water and pipe leaks with modern tools, with a warranty on the repair.", "ÙƒØ´Ù ÙˆØ¥ØµÙ„Ø§Ø­ ØªØ³Ø±ÙŠØ¨Ø§Øª Ø§Ù„Ù…ÙŠØ§Ù‡ ÙˆØ§Ù„Ù…ÙˆØ§Ø³ÙŠØ± Ø¨Ø£Ø¯ÙˆØ§Øª Ø­Ø¯ÙŠØ«Ø©ØŒ Ù…Ø¹ Ø¶Ù…Ø§Ù† Ø¹Ù„Ù‰ Ø§Ù„Ø¥ØµÙ„Ø§Ø­."],
+ ["Clean product photos with natural lighting. 20 edited images delivered in 3 days, ready for your store and social media.", "ØµÙˆØ± Ù…Ù†ØªØ¬Ø§Øª Ù†Ø¸ÙŠÙØ© Ø¨Ø¥Ø¶Ø§Ø¡Ø© Ø·Ø¨ÙŠØ¹ÙŠØ©. 20 ØµÙˆØ±Ø© Ù…Ø¹Ø¯Ù‘Ù„Ø© ØªØªØ³Ù„Ù… Ø®Ù„Ø§Ù„ 3 Ø£ÙŠØ§Ù… ÙˆØ¬Ø§Ù‡Ø²Ø© Ù„Ù…ØªØ¬Ø±Ùƒ ÙˆØ§Ù„Ø³ÙˆØ´ÙŠØ§Ù„ Ù…ÙŠØ¯ÙŠØ§."],
+ ["Contract review: spotting risky clauses and giving written legal advice within 48 hours.", "Ù…Ø±Ø§Ø¬Ø¹Ø© Ø§Ù„Ø¹Ù‚ÙˆØ¯ ÙˆØªØ­Ø¯ÙŠØ¯ Ø§Ù„Ø¨Ù†ÙˆØ¯ Ø§Ù„Ø®Ø·Ø±Ø© ÙˆØªÙ‚Ø¯ÙŠÙ… Ù†ØµÙŠØ­Ø© Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ù…ÙƒØªÙˆØ¨Ø© Ø®Ù„Ø§Ù„ 48 Ø³Ø§Ø¹Ø©."],
+ ["A personalized home training plan with weekly check-ins and nutrition tips. No equipment needed.", "Ø®Ø·Ø© ØªØ¯Ø±ÙŠØ¨ Ù…Ù†Ø²Ù„ÙŠØ© Ù…Ø®ØµØµØ© Ø¨Ù…ØªØ§Ø¨Ø¹Ø© Ø£Ø³Ø¨ÙˆØ¹ÙŠØ© ÙˆÙ†ØµØ§Ø¦Ø­ ØªØºØ°ÙŠØ©. Ù…Ù† ØºÙŠØ± Ø£ÙŠ Ù…Ø¹Ø¯Ø§Øª."],
+ ["Designs in your brand identity for social media pages, with two free revisions.", "ØªØµÙ…ÙŠÙ…Ø§Øª Ø¨Ù‡ÙˆÙŠØ© Ø¹Ù„Ø§Ù…ØªÙƒ Ø§Ù„ØªØ¬Ø§Ø±ÙŠØ© Ù„ØµÙØ­Ø§Øª Ø§Ù„Ø³ÙˆØ´ÙŠØ§Ù„ Ù…ÙŠØ¯ÙŠØ§ØŒ Ù…Ø¹ ØªØ¹Ø¯ÙŠÙ„ÙŠÙ† Ù…Ø¬Ø§Ù†ÙŠÙŠÙ†."],
+ ["Full birthday party planning: decor, catering, games and coordination on the day.", "ØªØ®Ø·ÙŠØ· ÙƒØ§Ù…Ù„ Ù„Ø­ÙÙ„Ø© Ø¹ÙŠØ¯ Ø§Ù„Ù…ÙŠÙ„Ø§Ø¯: Ø§Ù„Ø¯ÙŠÙƒÙˆØ± ÙˆØ§Ù„Ø¶ÙŠØ§ÙØ© ÙˆØ§Ù„Ø£Ù„Ø¹Ø§Ø¨ ÙˆØ§Ù„ØªÙ†Ø³ÙŠÙ‚ ÙŠÙˆÙ… Ø§Ù„Ø­ÙÙ„Ø©."],
+ ["Cakes designed to match your theme, made fresh with quality ingredients. Orders need 3 days notice.", "ØªÙˆØ±ØªØ§Øª Ù…ØµÙ…Ù…Ø© Ø¹Ù„Ù‰ Ø«ÙŠÙ…Ùƒ ÙˆÙ…ØµÙ†ÙˆØ¹Ø© Ø·Ø§Ø²Ø© Ø¨Ù…ÙƒÙˆÙ†Ø§Øª Ø¬ÙŠØ¯Ø©. Ø§Ù„Ø·Ù„Ø¨ Ù…Ø­ØªØ§Ø¬ Ø¥Ø®Ø·Ø§Ø± Ù‚Ø¨Ù„Ù‡Ø§ Ø¨Ù€ 3 Ø£ÙŠØ§Ù…."],
+ ["Logo for a youth burger brand", "Ù„ÙˆØ¬Ùˆ Ù„Ø¨Ø±Ø§Ù†Ø¯ Ø¨Ø±Ø¬Ø± Ø´Ø¨Ø§Ø¨ÙŠ"],
+ ["We are opening a burger place for young people. We need a bold logo with bright, crazy colors and a simple icon.", "Ù‡Ù†ÙØªØ­ Ù…ÙƒØ§Ù† Ø¨Ø±Ø¬Ø± Ù„Ù„Ø´Ø¨Ø§Ø¨ ÙˆÙ…Ø­ØªØ§Ø¬ÙŠÙ† Ù„ÙˆØ¬Ùˆ Ø¬Ø±ÙŠØ¡ Ø¨Ø£Ù„ÙˆØ§Ù† Ø²Ø§Ù‡ÙŠØ© ÙˆØ£ÙŠÙ‚ÙˆÙ†Ø© Ø¨Ø³ÙŠØ·Ø©."],
+ ["Ù…Ø·Ù„ÙˆØ¨ Ù…Ø·Ø¨Ø® Ø®Ø´Ø¨ Ø¨Ù…Ù‚Ø§Ø³ 3Ã—3 Ù…ØªØ±", "Wooden kitchen wanted, 3Ã—3 meters"],
+ ["Ù…Ø·Ø¨Ø® Ø¨ØªØµÙ…ÙŠÙ… Ø­Ø¯ÙŠØ« ÙˆÙ…Ù‚Ø§Ø¨Ø¶ Ù…Ø®ÙÙŠØ©ØŒ ÙˆØ§Ù„Ù…Ù‚Ø§Ø³Ø§Øª Ø¨Ø¹Ø¯ Ø§Ù„Ù…Ø¹Ø§ÙŠÙ†Ø© ÙÙŠ Ø§Ù„Ù…ÙƒØ§Ù†.", "A modern design with hidden handles, measured on site after inspection."],
+ ["ØµÙØ­Ø© Ù‡Ø¨ÙˆØ· Ù„Ø¹ÙŠØ§Ø¯Ø© Ø£Ø³Ù†Ø§Ù†", "Landing page for a dental clinic"],
+ ["ØµÙØ­Ø© ÙˆØ§Ø­Ø¯Ø© Ø¨Ø§Ù„Ø¹Ø±Ø¨ÙŠ ÙˆØ§Ù„Ø¥Ù†Ø¬Ù„ÙŠØ²ÙŠ ÙÙŠÙ‡Ø§ Ø­Ø¬Ø² Ù…ÙˆØ§Ø¹ÙŠØ¯ ÙˆØ§Ù„Ø£Ø³Ø¹Ø§Ø± ÙˆØ®Ø±ÙŠØ·Ø© Ø§Ù„Ù…ÙˆÙ‚Ø¹. Ø§Ù„Ù…Ø­ØªÙˆÙ‰ Ù‡ÙŠØªØ³Ù„Ù… Ø¬Ø§Ù‡Ø².", "A single page in Arabic and English with appointment booking, prices and a location map. Content will be provided."],
+ ["Wedding photography, 4 hours", "ØªØµÙˆÙŠØ± ÙØ±Ø­ØŒ 4 Ø³Ø§Ø¹Ø§Øª"], ["Ceremony and family photos, 150 edited images.", "ØµÙˆØ± Ø§Ù„Ø­ÙÙ„ ÙˆØ§Ù„Ø¹Ø§Ø¦Ù„Ø©ØŒ 150 ØµÙˆØ±Ø© Ù…Ø¹Ø¯Ù‘Ù„Ø©."],
+ ["Social media pack: 12 posts and 3 stories", "Ø¨Ø§Ù‚Ø© Ø³ÙˆØ´ÙŠØ§Ù„ Ù…ÙŠØ¯ÙŠØ§: 12 Ø¨ÙˆØ³Øª Ùˆ3 Ø³ØªÙˆØ±ÙŠ"], ["Posts for a bakery, brand colors attached.", "Ø¨ÙˆØ³ØªØ§Øª Ù„Ù…Ø®Ø¨Ø²ØŒ ÙˆØ£Ù„ÙˆØ§Ù† Ø§Ù„Ù‡ÙˆÙŠØ© Ù…Ø±ÙÙ‚Ø©."],
+ ["Ø¥ØµÙ„Ø§Ø­ ØªØ³Ø±ÙŠØ¨ ÙÙŠ Ø§Ù„Ø­Ù…Ø§Ù…", "Bathroom leak repair"], ["ÙÙŠÙ‡ ØªØ³Ø±ÙŠØ¨ ØªØ­Øª Ø§Ù„Ø­ÙˆØ¶ ÙˆÙ…Ø­ØªØ§Ø¬ Ø²ÙŠØ§Ø±Ø© Ø®Ù„Ø§Ù„ 24 Ø³Ø§Ø¹Ø©.", "There is a leak under the sink and it needs a visit within 24 hours."]].forEach(([a, b]) => pair(a, b));
 
 const ORDER_NEXT = { accept: "awaiting_payment", deliver: "delivered", confirm: "completed", cancel: "cancelled" };
 // Everyone sees open, in progress or completed. "Disputed" is shown only to the admin, the client who posted and the hired talent: for anyone else it looks like "in progress".
@@ -106,15 +106,15 @@ const feedAll = () => [
   ...S.filter(shown).map((x) => ({ hiddenByBan: isBanned(x.by), kind: "offer", lang: x.lang, id: x.id, at: x.at || 0, en: x.en, ar: x.ar, text: x.desc || "", cat: x.cat, media: x.media || [], name: x.n, na: x.na, by: x.by, price: x.price, views: x.views, edited: x.edited, rate: statsOf(x.by) })),
 ];
 const rated = (ref, u) => !!u && reviews.some((r) => r.ref === ref && r.by === u.email);
-const ORACLE_KEYS = { design: ["logo", "brand", "poster", "design", "flyer", "social media", "لوجو", "هوية", "تصميم", "بوستر", "سوشيال", "شعار"], dev: ["website", "web ", "app", "landing", "react", "code", "موقع", "تطبيق", "برمجة", "صفحة"], wood: ["kitchen", "cabinet", "furniture", "wood", "carpent", "مطبخ", "نجار", "خشب", "دولاب", "اثاث", "أثاث"], plumb: ["leak", "pipe", "plumb", "bathroom", "تسريب", "سباك", "حمام", "مواسير"], photo: ["photo", "shoot", "wedding", "camera", "تصوير", "فوتوجراف", "فرح", "صور"], law: ["contract", "lawyer", "legal", "court", "عقد", "محامي", "محامى", "قانون", "قضية"], fit: ["training", "gym", "workout", "diet", "تمرين", "لياقة", "مدرب", "رجيم"], event: ["event", "party", "birthday", "planner", "decor", "حفلة", "عيد ميلاد", "تنظيم", "مناسبة", "ديكور"], cake: ["cake", "dessert", "cupcake", "bakery", "sweets", "كيك", "تورتة", "تورته", "حلويات", "جاتوه"] };
+const ORACLE_KEYS = { design: ["logo", "brand", "poster", "design", "flyer", "social media", "Ù„ÙˆØ¬Ùˆ", "Ù‡ÙˆÙŠØ©", "ØªØµÙ…ÙŠÙ…", "Ø¨ÙˆØ³ØªØ±", "Ø³ÙˆØ´ÙŠØ§Ù„", "Ø´Ø¹Ø§Ø±"], dev: ["website", "web ", "app", "landing", "react", "code", "Ù…ÙˆÙ‚Ø¹", "ØªØ·Ø¨ÙŠÙ‚", "Ø¨Ø±Ù…Ø¬Ø©", "ØµÙØ­Ø©"], wood: ["kitchen", "cabinet", "furniture", "wood", "carpent", "Ù…Ø·Ø¨Ø®", "Ù†Ø¬Ø§Ø±", "Ø®Ø´Ø¨", "Ø¯ÙˆÙ„Ø§Ø¨", "Ø§Ø«Ø§Ø«", "Ø£Ø«Ø§Ø«"], plumb: ["leak", "pipe", "plumb", "bathroom", "ØªØ³Ø±ÙŠØ¨", "Ø³Ø¨Ø§Ùƒ", "Ø­Ù…Ø§Ù…", "Ù…ÙˆØ§Ø³ÙŠØ±"], photo: ["photo", "shoot", "wedding", "camera", "ØªØµÙˆÙŠØ±", "ÙÙˆØªÙˆØ¬Ø±Ø§Ù", "ÙØ±Ø­", "ØµÙˆØ±"], law: ["contract", "lawyer", "legal", "court", "Ø¹Ù‚Ø¯", "Ù…Ø­Ø§Ù…ÙŠ", "Ù…Ø­Ø§Ù…Ù‰", "Ù‚Ø§Ù†ÙˆÙ†", "Ù‚Ø¶ÙŠØ©"], fit: ["training", "gym", "workout", "diet", "ØªÙ…Ø±ÙŠÙ†", "Ù„ÙŠØ§Ù‚Ø©", "Ù…Ø¯Ø±Ø¨", "Ø±Ø¬ÙŠÙ…"], event: ["event", "party", "birthday", "planner", "decor", "Ø­ÙÙ„Ø©", "Ø¹ÙŠØ¯ Ù…ÙŠÙ„Ø§Ø¯", "ØªÙ†Ø¸ÙŠÙ…", "Ù…Ù†Ø§Ø³Ø¨Ø©", "Ø¯ÙŠÙƒÙˆØ±"], cake: ["cake", "dessert", "cupcake", "bakery", "sweets", "ÙƒÙŠÙƒ", "ØªÙˆØ±ØªØ©", "ØªÙˆØ±ØªÙ‡", "Ø­Ù„ÙˆÙŠØ§Øª", "Ø¬Ø§ØªÙˆÙ‡"] };
 // Smart match: the text is classified (keywords here; in production a language model returns the same structured result), and the ranking is always computed from real profile data.
 function matchTalents(text) {
   const q = text.toLowerCase();
   const hits = Object.entries(ORACLE_KEYS).map(([cat, ws]) => [cat, ws.filter((w) => q.includes(w)).length]).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1]);
   if (!hits.length) return wait({ unclear: true, cats: [], providers: [] }, 900);
   const cats = hits.slice(0, 2).map(([cat, n]) => ({ cat, score: n / hits[0][1] }));
-  const urgent = /urgent|asap|rush|مستعجل|بسرعة/.test(q);
-  const mb = q.match(/(\d[\d,.]*)\s*(egp|جنيه|ج\.م|le\b)/), budget = mb ? +mb[1].replace(/[,.]/g, "") : null;
+  const urgent = /urgent|asap|rush|Ù…Ø³ØªØ¹Ø¬Ù„|Ø¨Ø³Ø±Ø¹Ø©/.test(q);
+  const mb = q.match(/(\d[\d,.]*)\s*(egp|Ø¬Ù†ÙŠÙ‡|Ø¬\.Ù…|le\b)/), budget = mb ? +mb[1].replace(/[,.]/g, "") : null;
   const words = q.split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 3);
   const by = {};
   S.filter((x) => cats.some((c) => c.cat === x.cat) && !isBanned(x.by)).forEach((x) => (by[x.n] = by[x.n] || { n: x.n, na: x.na, by: x.by, services: [] }).services.push(x));
@@ -306,6 +306,7 @@ const real = {
   reviewApplication: (id, status, reason) => web.patch(`/admin/talent-applications/${id}`, { status, reason }),
   categories: () => get("/categories"), createCategory: (d) => web.post("/admin/categories", d).then(un), deleteCategory: (k) => web.delete(`/admin/categories/${k}`),
   adminTalents: () => get("/admin/talents"), adminUsers: () => get("/admin/users"), setUserRole: (email, role) => web.patch(`/admin/users/${encodeURIComponent(email)}/role`, { role }), emailUser: (email, d) => web.post(`/admin/users/${encodeURIComponent(email)}/email`, d), deleteUser: (email) => web.delete(`/admin/users/${encodeURIComponent(email)}`), banUser: (email, d) => web.post(`/admin/users/${encodeURIComponent(email)}/ban`, d), unbanUser: (email) => web.delete(`/admin/users/${encodeURIComponent(email)}/ban`),
-  allOrders: () => get("/admin/orders"), stats: (r) => get("/admin/stats", { range: r }), matchTalents: (text) => web.post("/match", { text }).then(un),
+  allOrders: () => get("/admin/orders"), resolveOrderDispute: (id, decision) => web.post(`/admin/orders/${id}/resolve`, { decision }), stats: (r) => get("/admin/stats", { range: r }), matchTalents: (text) => web.post("/match", { text }).then(un),
 };
 export const api = tracked(USE_MOCK ? mock : real);
+

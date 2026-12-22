@@ -1,4 +1,4 @@
-import { commissionOf, hueOf } from './marketplace.util.js';
+﻿import { commissionOf, hueOf } from './marketplace.util.js';
 import { tr, nameOf, placeOf } from './i18n.util.js';
 
 // Shapes the database documents the way the Skillora website expects them.
@@ -96,6 +96,7 @@ export const feOrder = (order, { rated = false } = {}) => {
     hrs: order.status === 'delivered' && order.autoReleaseAt ? Math.max(1, Math.ceil((order.autoReleaseAt - Date.now()) / 36e5)) : undefined,
     revision: feRevision(order),
     dsp: order.status === 'disputed' || undefined,
+    dispute: order.status === 'disputed' ? { by: order.disputeBy === 'provider' ? 'talent' : 'client', reason: order.disputeText, hold: ms(order.disputeHoldUntil) } : undefined,
     rated,
     // A deleted post still has a title and a talent, so old orders keep a service to show
     service: service || {
@@ -254,3 +255,4 @@ export const feReview = (review) => ({
   text: tr(review, 'comment'),
   at: ms(review.createdAt),
 });
+

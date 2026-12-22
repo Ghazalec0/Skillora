@@ -1,4 +1,4 @@
-import express from 'express';
+﻿import express from 'express';
 import { authenticate, authorize, validate, withLock } from '../middlewares/index.middleware.js';
 import objectIdSchema from '../validation/id.schema.js';
 import * as schema from '../validation/web.schema.js';
@@ -112,6 +112,7 @@ router.get('/admin/talents', authorize('admin'), admin.adminTalents);
 router.post('/admin/categories', authorize('admin'), validate(schema.categoryBodySchema), admin.createCategory);
 router.delete('/admin/categories/:key', authorize('admin'), admin.deleteCategory);
 router.get('/admin/orders', authorize('admin'), admin.allOrders);
+router.post('/admin/orders/:id/resolve', authorize('admin'), id, withLock((req) => `web-resolve-order:${req.params.id}`, 3000), validate(schema.decisionBodySchema), market.resolveOrderDispute);
 router.get('/admin/stats', authorize('admin'), admin.stats);
 router.post('/admin/users/:email/ban', authorize('admin'), validate(schema.banBodySchema), admin.banUser);
 router.delete('/admin/users/:email/ban', authorize('admin'), admin.unbanUser);
@@ -121,3 +122,4 @@ router.post('/admin/users/:email/email', authorize('admin'), validate(schema.ema
 router.delete('/admin/users/:email', authorize('admin'), admin.deleteUser);
 
 export default router;
+

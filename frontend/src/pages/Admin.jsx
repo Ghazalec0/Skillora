@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { api } from "../api";
 import { CATS } from "../mock/data";
@@ -10,7 +10,7 @@ import { usePaged } from "../components/Pager";
 import Select from "../components/Select";
 import { fdate } from "../utils";
 
-const STATUSES = ["brief_sent", "awaiting_payment", "in_escrow", "delivered", "completed", "cancelled", "refunded"];
+const STATUSES = ["brief_sent", "awaiting_payment", "in_escrow", "delivered", "completed", "cancelled", "refunded", "disputed"];
 
 // Bars with numbers on both axes: the vertical axis shows counts, the horizontal axis shows the time (hours, days or months).
 function BarChart({ series, labels, label }) {
@@ -65,7 +65,7 @@ export function AdminOrders() {
       <Tabs value={f} onChange={setF} items={[["all", t("all")], ...STATUSES.map((k) => [k, t("ost")[k]])]} />
       {gone && <div className="notice" role="status">{t("postGone")} <button type="button" className="lnk" onClick={() => setGone(null)}>{t("closeL")}</button></div>}
       <div className="tw"><table className="tbl"><thead><tr><th>#</th><th>{t("service")}</th><th>{t("client")}</th><th>{t("talent")}</th><th>{t("price")}</th><th>{t("status")}</th><th>{t("date")}</th></tr></thead>
-        <tbody>{items.map((o) => <tr key={o.id}><td>{post(o, o.id)}</td><td dir="auto">{post(o, pick(o.service))}</td><td>{person(o.clientEmail, o.cn)}</td><td>{person(o.talentEmail, nm(o.service))}</td><td>{money(o.service.price)}</td><td><Badge kind={stKind(o.status)}>{t("ost")[o.status]}</Badge></td><td>{fdate(o.at, ar)}</td></tr>)}</tbody></table></div>
+        <tbody>{items.map((o) => <tr key={o.id}><td>{post(o, o.id)}</td><td dir="auto">{post(o, pick(o.service))}</td><td>{person(o.clientEmail, o.cn)}</td><td>{person(o.talentEmail, nm(o.service))}</td><td>{money(o.service.price)}</td><td><Badge kind={stKind(o.status)}>{t("ost")[o.status]}</Badge>{o.dsp && o.dispute && <div style={{ marginTop: 6, maxWidth: 260 }}><p style={{ margin: "0 0 4px" }}><b>{t("dspBy")} {o.dispute.by === "client" ? t("dspClient") : t("dspTalent")}:</b> {o.dispute.reason}</p><p className="mute" style={{ margin: "0 0 6px", fontSize: ".85rem" }}>{t("holdUntil")} {fdate(o.dispute.hold, ar)}</p><div className="row">{[["release", "rRelease"], ["refund", "rRefund"], ["split", "rSplit"]].map(([d, k]) => <button key={d} className="btn g" disabled={Date.now() < o.dispute.hold} onClick={() => api.resolveOrderDispute(o.id, d).then(() => location.reload())}>{t(k)}</button>)}</div>{Date.now() < o.dispute.hold && <p className="mute" style={{ margin: "6px 0 0", fontSize: ".85rem" }}>{t("holdLocked")}</p>}</div>}</td><td>{fdate(o.at, ar)}</td></tr>)}</tbody></table></div>
       {pager}
     </>
   );
@@ -86,7 +86,7 @@ export function AdminTalents() {
       {items.map((a) => (
         <article className="ord" key={a.id}>
           <div className="row sp"><h3>{a.name}</h3><button className="btn g" onClick={() => setOpen(open === a.id ? null : a.id)}>{open === a.id ? t("hide") : t("review")}</button></div>
-          <p className="mute" style={{ margin: 0 }}>{job(a)} · {a.phone} · {a.email} · {fdate(a.at, ar)}</p>
+          <p className="mute" style={{ margin: 0 }}>{job(a)} Â· {a.phone} Â· {a.email} Â· {fdate(a.at, ar)}</p>
           {open === a.id && <div style={{ marginTop: 12 }}>
             <p dir="auto">{a.bio}</p><p><b>{t("selfieId")}:</b> {a.selfie}</p>{a.extra.length > 0 && <p><b>{t("extraFiles")}:</b> {a.extra.join(", ")}</p>}
             {a.status === "pending" && <><div className="fld"><label>{t("rejectReason")}</label><input value={reason} onChange={(e) => setReason(e.target.value)} /></div><p className="mute" style={{ fontSize: ".85rem" }}>{t("emailNote")}</p><p className="err" role="alert">{err && t(err)}</p>
@@ -132,10 +132,10 @@ export function AdminUsers() {
               {x.ban && <Badge kind="bad">{x.ban.permanent ? t("banPermBadge") : t("stBanned")}</Badge>}
             </div>
           </div>
-          <p className="mute" style={{ margin: "6px 0 0", fontSize: ".85rem" }}>{t("auJoined")}: {fdate(x.joined, ar)} · {t("stServices")}: {fmt(x.services)} · {t("stOrders")}: {fmt(x.orders)}{x.city ? ` · ${x.city}` : ""}</p>
+          <p className="mute" style={{ margin: "6px 0 0", fontSize: ".85rem" }}>{t("auJoined")}: {fdate(x.joined, ar)} Â· {t("stServices")}: {fmt(x.services)} Â· {t("stOrders")}: {fmt(x.orders)}{x.city ? ` Â· ${x.city}` : ""}</p>
           {x.ban && <div className="notice ban">
             <p style={{ margin: "0 0 4px" }}><b>{t("banReasonL")}:</b> <span dir="auto">{x.ban.reason}</span></p>
-            <p style={{ margin: 0 }}><b>{t("banSince")}:</b> {fdate(x.ban.at, ar)} · {x.ban.permanent ? t("banPermanent") : `${t("banUntil")}: ${fdate(x.ban.until, ar)} (${t("banLeft").replace("{n}", fmt(Math.max(1, Math.ceil((x.ban.until - Date.now()) / 864e5))))})`}</p>
+            <p style={{ margin: 0 }}><b>{t("banSince")}:</b> {fdate(x.ban.at, ar)} Â· {x.ban.permanent ? t("banPermanent") : `${t("banUntil")}: ${fdate(x.ban.until, ar)} (${t("banLeft").replace("{n}", fmt(Math.max(1, Math.ceil((x.ban.until - Date.now()) / 864e5))))})`}</p>
           </div>}
           <div className="uact">
             {!x.me && x.role !== "admin" && <button className="btn g sm" disabled={busy} onClick={() => setRole(x, "admin")}>{t("auMkAdmin")}</button>}
@@ -192,9 +192,10 @@ export function AdminCategories() {
       {!list ? <p className="mute">{t("loading")}</p> : list.map((c) => (
         <article className="ord" key={c.key}>
           <div className="row sp"><h3>{ar ? c.ar : c.en}</h3><button className="btn g" onClick={() => del(c.key)}>{t("delete") || "Delete"}</button></div>
-          <p className="mute" style={{ margin: 0 }}>{c.key} · {c.en} · {c.ar}</p>
+          <p className="mute" style={{ margin: 0 }}>{c.key} Â· {c.en} Â· {c.ar}</p>
         </article>
       ))}
     </>
   );
 }
+
