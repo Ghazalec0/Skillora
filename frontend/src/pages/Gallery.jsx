@@ -1,4 +1,4 @@
-﻿import { LS, posterOf } from "../utils";
+﻿import { LS, posterOf, audioOf } from "../utils";
 import { useEffect, useRef, useState } from "react";
 import { usePaged } from "../components/Pager";
 import { Link, useLocation, useNavigate } from "react-router-dom";
@@ -40,7 +40,7 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
   // No play button: the video starts when the mouse comes over it and stops when the mouse leaves.
   // Touch screens have no hover, so a tap still starts and stops it.
   const hoverPlay = (event) => { if (event.pointerType === "mouse") videoRef.current?.play().catch(() => {}); };
-  const hoverStop = (event) => { if (event.pointerType === "mouse" && !document.fullscreenElement) videoRef.current?.pause(); };
+  const hoverStop = (event) => { if (event.pointerType === "mouse" && !document.fullscreenElement) videoRef.current?.pause(); window.__reelAudio?.pause(); };
   const togglePlayback = () => {
     const video = videoRef.current;
     if (!video) return;
@@ -52,6 +52,10 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
     const nextMuted = !video.muted;
     video.muted = nextMuted;
     setMuted(nextMuted);
+    if (!window.__reelAudio) window.__reelAudio = new Audio();
+    const audio = window.__reelAudio, src = audioOf(video.getAttribute("src"));
+    if (!nextMuted && src) { if (audio.src !== src) audio.src = src; audio.loop = true; audio.currentTime = video.currentTime % 60; audio.play().catch(() => {}); video.play().catch(() => {}); }
+    else audio.pause();
   };
   const toggleFullscreen = () => {
     if (document.fullscreenElement) document.exitFullscreen();
@@ -180,3 +184,4 @@ export function Reels({ services }) {
     {pager}
   </>);
 }
+

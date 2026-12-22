@@ -1,4 +1,4 @@
-export const LS = {
+﻿export const LS = {
   get(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage blocked */ } },
 };
@@ -57,6 +57,8 @@ export const isArabic = (s) => /[\u0600-\u06FF]/.test(s || "");
 export const posterOf = (url) => {
   if (!url) return undefined;
   const i = url.indexOf("#poster=");
-  if (i > -1) return decodeURIComponent(url.slice(i + 8));
+  if (i > -1) return decodeURIComponent(url.slice(i + 8).split("&audio=")[0]);
   return url.replace(/\.mp4(\?.*)?$/i, ".jpg");
 };
+export const audioOf = (url) => { const i = (url || '').indexOf('&audio='); return i > -1 ? decodeURIComponent(url.slice(i + 7)) : undefined; };
+
