@@ -880,3 +880,11 @@ html{scrollbar-width:thin;scrollbar-color:var(--pri) transparent}
 .sh-tools{margin-inline-start:auto}
 .lb{z-index:2000}
 .lb-in img,.lb-in video{max-height:90dvh;object-fit:contain}
+
+/* Header tools far side, lightbox above header, gallery arrows */
+.sh-tools{margin-inline-start:auto}
+.lb{z-index:2000}
+.lb-in img,.lb-in video{max-height:90dvh;object-fit:contain}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;font-size:1.9rem;line-height:1;cursor:pointer;z-index:2}
+.lb-nav.prev{inset-inline-start:16px}.lb-nav.next{inset-inline-end:16px}
+.lb-count{position:absolute;bottom:18px;inset-inline:0;text-align:center;color:#fff;font-weight:600;z-index:2}

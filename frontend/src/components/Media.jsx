@@ -1,5 +1,5 @@
 import { posterOf } from "../utils";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useLang } from "../context/LangContext";
 import Anim from "./Anim";
@@ -22,28 +22,47 @@ export function MediaPreview({ items = [] }) {
   );
 }
 
-// Attachments of a post. Photos and videos open in a viewer on the same page (click to enlarge, Esc or click outside to close).
+// Attachments of a post. Photos and videos open in a viewer on the same page.
+// With more than one visual it becomes a gallery: arrows, keyboard, and swipe move between them.
 export default function Media({ items = [] }) {
-  const { t } = useLang(), [view, setView] = useState(null);
+  const { t } = useLang(), [view, setView] = useState(-1), touchX = useRef(null);
+  const visuals = items.filter((m) => m.kind === "image" || m.kind === "video");
+  const step = (d) => setView((v) => (v + d + visuals.length) % visuals.length);
   useEffect(() => {
-    if (!view) return;
-    const k = (e) => e.key === "Escape" && setView(null);
+    if (view < 0) return;
+    const k = (e) => {
+      if (e.key === "Escape") setView(-1);
+      if (e.key === "ArrowRight") step(1);
+      if (e.key === "ArrowLeft") step(-1);
+    };
     addEventListener("keydown", k); document.body.style.overflow = "hidden";
     return () => { removeEventListener("keydown", k); document.body.style.overflow = ""; };
-  }, [view]);
+  }, [view, visuals.length]);
   if (!items.length) return null;
   const imgs = items.filter((m) => m.kind === "image"), vids = items.filter((m) => m.kind === "video"), files = items.filter((m) => m.kind === "file");
-  const hasMultipleVisuals = imgs.length + vids.length > 1;
+  const cur = view >= 0 ? visuals[view] : null;
+  const swipe = (e) => {
+    if (touchX.current === null) return;
+    const d = e.changedTouches[0].clientX - touchX.current;
+    if (Math.abs(d) > 40) step(d < 0 ? 1 : -1);
+    touchX.current = null;
+  };
   return (
     <div className="media">
-      {hasMultipleVisuals && <MultiMediaBadge />}
-      {imgs.length > 0 && <div className={"mg n" + Math.min(imgs.length, 4)}>{imgs.map((m, i) => <button type="button" key={i} className="m-btn" aria-label={t("viewMedia")} onClick={() => setView(m)}><img src={m.url} alt="" loading="lazy" /></button>)}</div>}
-      {vids.map((m, i) => <button type="button" key={i} className="m-vid" aria-label={t("viewMedia")} onClick={() => setView(m)}><video src={m.url} poster={posterOf(m.url)} preload="metadata" muted onContextMenu={(e) => e.preventDefault()} /><span className="play"><Anim name="playPause" size={30} interaction="hover-replay" strokeColor="#fff" fillColor="#fff" /></span></button>)}
+      {visuals.length > 1 && <MultiMediaBadge />}
+      {imgs.length > 0 && <div className={"mg n" + Math.min(imgs.length, 4)}>{imgs.map((m, i) => <button type="button" key={i} className="m-btn" aria-label={t("viewMedia")} onClick={() => setView(visuals.indexOf(m))}><img src={m.url} alt="" loading="lazy" /></button>)}</div>}
+      {vids.map((m, i) => <button type="button" key={i} className="m-vid" aria-label={t("viewMedia")} onClick={() => setView(visuals.indexOf(m))}><video src={m.url} poster={posterOf(m.url)} preload="metadata" muted onContextMenu={(e) => e.preventDefault()} /><span className="play"><Anim name="playPause" size={30} interaction="hover-replay" strokeColor="#fff" fillColor="#fff" /></span></button>)}
       {files.map((m, i) => <a key={i} className="chip" href={m.url} download={m.name}><Anim name="file" size={18} interaction="hover-replay" /> {m.name}</a>)}
-      {view && createPortal(
-        <div className="lb" role="dialog" aria-modal="true" onClick={() => setView(null)}>
-          <button type="button" className="lb-x" aria-label={t("closeL")} onClick={() => setView(null)}><Anim name="close" size={26} interaction="hover-replay" strokeColor="#fff" /></button>
-          <div className="lb-in" onClick={(e) => e.stopPropagation()}>{view.kind === "image" ? <img src={view.url} alt="" /> : <video src={view.url} poster={posterOf(view.url)} controls controlsList="nodownload" disablePictureInPicture autoPlay onContextMenu={(e) => e.preventDefault()} />}</div>
+      {cur && createPortal(
+        <div className="lb" role="dialog" aria-modal="true" onClick={() => setView(-1)}
+          onTouchStart={(e) => (touchX.current = e.touches[0].clientX)} onTouchEnd={swipe}>
+          <button type="button" className="lb-x" aria-label={t("closeL")} onClick={() => setView(-1)}><Anim name="close" size={26} interaction="hover-replay" strokeColor="#fff" /></button>
+          {visuals.length > 1 && <>
+            <button type="button" className="lb-nav prev" aria-label="Previous" onClick={(e) => { e.stopPropagation(); step(-1); }}>‹</button>
+            <button type="button" className="lb-nav next" aria-label="Next" onClick={(e) => { e.stopPropagation(); step(1); }}>›</button>
+            <div className="lb-count" dir="ltr">{view + 1} / {visuals.length}</div>
+          </>}
+          <div className="lb-in" onClick={(e) => e.stopPropagation()}>{cur.kind === "image" ? <img src={cur.url} alt="" /> : <video key={cur.url} src={cur.url} poster={posterOf(cur.url)} controls controlsList="nodownload" disablePictureInPicture autoPlay onContextMenu={(e) => e.preventDefault()} />}</div>
         </div>, document.body)}
     </div>
   );
