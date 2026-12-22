@@ -31,14 +31,6 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
   const videoRef = useRef(null), stageRef = useRef(null);
   const [playing, setPlaying] = useState(false), [muted, setMuted] = useState(true), [progress, setProgress] = useState(0), [duration, setDuration] = useState(0), [fullscreen, setFullscreen] = useState(false), [speed, setSpeed] = useState(1), [speedMenuOpen, setSpeedMenuOpen] = useState(false);
   const title = useShownTitle(ar ? r[2] : r[1], ar, canTranslate);
-  // Favourite reels are kept on this device, so they stay marked after a refresh
-  const [fav, setFav] = useState(() => LS.get("favReels", []).includes(r[0]));
-  const toggleFav = () => {
-    const next = !fav;
-    setFav(next);
-    const saved = LS.get("favReels", []).filter((id) => id !== r[0]);
-    LS.set("favReels", next ? [...saved, r[0]] : saved);
-  };
   useEffect(() => {
     const updateFullscreen = () => setFullscreen(document.fullscreenElement === stageRef.current);
     document.addEventListener("fullscreenchange", updateFullscreen);
@@ -105,13 +97,9 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
           {muted && <i aria-hidden="true" />}
         </button>
         <div className="reel-social">
-          <button type="button" className={"reel-stat like" + (liked ? " on" : "")} aria-label={`${t("like")}: ${fmt(r[3] + (liked ? 1 : 0))}`} aria-pressed={liked} disabled={likeDisabled} onClick={() => onLike(r[0])}>
-            <Anim name="heart" size={22} strokeColor={liked ? "#ff4d67" : "#fff"} fillColor={liked ? "#ff4d67" : "transparent"} />
+          <button type="button" className={"reel-stat like" + (liked ? " on" : "")} aria-label={`${t("like")}: ${fmt(r[3] + (liked ? 1 : 0))}`} aria-pressed={liked} disabled={likeDisabled} onClick={() => onLike(s.id)}>
+            <Anim name="heart" size={22} strokeColor={liked ? "#38B2A0" : "#fff"} fillColor={liked ? "#38B2A0" : "transparent"} />
             <span>{fmt(r[3] + (liked ? 1 : 0))}</span>
-          </button>
-          <button type="button" className={"reel-stat fav" + (fav ? " on" : "")} aria-label={ar ? "Ø§Ù„Ù…ÙØ¶Ù„Ø©" : "Favourite"} aria-pressed={fav} onClick={toggleFav}>
-            <Anim name="star" size={22} strokeColor={fav ? "#38B2A0" : "#fff"} fillColor={fav ? "#38B2A0" : "transparent"} />
-            <span>{ar ? "Ø§Ù„Ù…ÙØ¶Ù„Ø©" : "Saved"}</span>
           </button>
           <div className="reel-stat reel-views" aria-label={`${t("views")}: ${fmt(s.views)}`}>
             <Anim name="eye" size={21} strokeColor="#fff" />
@@ -158,13 +146,18 @@ function GalleryReel({ r, s, ar, nm, fmt, t, liked, likeDisabled, onLike, canTra
 
 // The video view of Explore: the same services the cards show (already filtered and sorted by Explore), as short videos.
 export function Reels({ services }) {
-  const { t, ar, nm, fmt } = useLang(), { user, loading } = useAuth(), [list, setList] = useState(null), [liked, setLiked] = useState({});
+  const { t, ar, nm, fmt } = useLang(), { user, loading } = useAuth(), [list, setList] = useState(null), [liked, setLiked] = useState(() => Object.fromEntries(LS.get("favServices", []).map((id) => [id, true])));
   const nav = useNavigate(), loc = useLocation();
   useEffect(() => { api.reels().then(setList); }, []);
+  // The green heart is the favourite: it is saved on this device and the sort dropdown filters by it
   const toggleLike = (id) => {
     if (loading) return;
     if (!user) { nav("/login", { state: { from: loc.pathname + loc.search, need: true } }); return; }
-    setLiked((prev) => ({ ...prev, [id]: !prev[id] }));
+    setLiked((prev) => {
+      const next = { ...prev, [id]: !prev[id] };
+      LS.set("favServices", Object.keys(next).filter((k) => next[k]));
+      return next;
+    });
   };
   if (!list) return null;
   // Same order as the cards; a service without a video simply has no reel
@@ -178,7 +171,7 @@ export function Reels({ services }) {
       {rows.map((r) => {
         const s = r.service || S.find((x) => x.id === r[0]);
         if (!s) return null;
-        return <GalleryReel key={r[0]} r={r} s={s} ar={ar} nm={nm} fmt={fmt} t={t} liked={!!liked[r[0]]} likeDisabled={loading} onLike={toggleLike} canTranslate={!!user} />;
+        return <GalleryReel key={r[0]} r={r} s={s} ar={ar} nm={nm} fmt={fmt} t={t} liked={!!liked[s.id]} likeDisabled={loading} onLike={toggleLike} canTranslate={!!user} />;
       })}
     </div>
   );
