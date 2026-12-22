@@ -1,4 +1,4 @@
-﻿import { commissionOf, hueOf } from './marketplace.util.js';
+import { commissionOf, hueOf } from './marketplace.util.js';
 import { tr, nameOf, placeOf } from './i18n.util.js';
 
 // Shapes the database documents the way the Skillora website expects them.
@@ -219,6 +219,7 @@ export const feTicket = (ticket) => {
     bn: nameOf(owner),
     ref,
     participants: (ticket.participants || []).map((p) => p.email || idOf(p)),
+    dispute: ticket.order && ticket.order.status ? { status: ticket.order.status, hold: ms(ticket.order.disputeHoldUntil), paid: ticket.order.paidAmount || 0, price: ticket.order.totalPrice } : undefined,
     at: ms(ticket.createdAt),
     upd: ms(ticket.updatedAt),
     msgs: (ticket.messages || []).map((m) => ({

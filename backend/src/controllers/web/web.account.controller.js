@@ -144,6 +144,7 @@ const TICKET_POPULATE = [
   { path: 'user', select: 'name email role' },
   { path: 'participants', select: 'email name' },
   { path: 'messages.sender', select: 'name role' },
+  { path: 'order', select: 'status disputeHoldUntil paidAmount totalPrice' },
 ];
 
 const canSeeTicket = (ticket, req) =>

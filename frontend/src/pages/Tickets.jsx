@@ -62,6 +62,12 @@ export function TicketView() {
       <div className="row sp"><h1 dir="auto">#{shortId(tk.id)} {tk.subject}</h1><Badge kind={stKind(tk.status)}>{t("tst")[tk.status]}</Badge></div>
       <p className="mute">{t("ttype")[tk.type]} · {tk.bn} · {fdate(tk.at, ar)}{tk.ref && <> · <Link className="lnk" to={tk.ref.startsWith("job") ? `/jobs/${tk.ref.split(":")[1]}` : `/orders/${tk.ref.split(":")[1]}`}>{t("relOrder")}</Link></>}</p>
       {tk.type === "conference" && <div className="notice"><Anim name="group" size={18} interaction="hover-replay" /> {t("confMembers")}</div>}
+      {admin && tk.dispute?.status === "disputed" && <div className="bx" style={{ margin: "12px 0" }}>
+        <h3 style={{ marginTop: 0 }}>{t("resolveT")}</h3>
+        <p className="mute" style={{ margin: "0 0 10px" }}>{t("payAmount")}: <b>{money(tk.dispute.paid)}</b> · {t("holdUntil")} <b>{fdate(tk.dispute.hold, ar)}</b></p>
+        <div className="row">{[["release", "rRelease"], ["refund", "rRefund"], ["split", "rSplit"]].map(([d, k]) => <button key={d} className="btn g" disabled={Date.now() < tk.dispute.hold} onClick={async () => { if (!(await confirm(t(k) + "?"))) return; const oid = tk.ref.split(":")[1]; await run(async () => { await (tk.ref.startsWith("job") ? api.resolveDispute(oid, d) : api.resolveOrderDispute(oid, d)); await api.reply(id, t("resolveT") + ": " + t(k)); await api.setStatus(id, "closed"); }, "saved"); }}>{t(k)}</button>)}</div>
+        {Date.now() < tk.dispute.hold && <p className="mute" style={{ margin: "8px 0 0", fontSize: ".85rem" }}>{t("holdLocked")}</p>}
+      </div>}
       <div className="msgs">{tk.msgs.map((m, i) => <div key={i} className={"msg" + (m.f === user.role ? " me" : "")}><small>{m.n} · {t("role_" + m.f)} · {fdate(m.at, ar)}</small>{m.text}</div>)}</div>
       {admin && !closed && <div className="row" style={{ margin: "12px 0" }}>
         <Select value={tk.status} options={Object.entries(t("tst"))} onChange={async (v) => { if (v === "closed" && !(await confirm(t("confirmClose")))) return; run(() => api.setStatus(id, v), "saved"); }} /></div>}
