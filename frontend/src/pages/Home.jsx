@@ -1,4 +1,4 @@
-﻿import { posterOf } from "../utils";
+import { posterOf } from "../utils";
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { api } from "../api";
@@ -63,7 +63,7 @@ export default function Home() {
         <div className="reels home-gal">{reels.map((r) => { const s = r.service || S.find((x) => x.id === r[0]); if (!s) return null; return (
           <Link className="reel" to="/explore?view=videos" key={r[0]} style={{ background: `hsl(${s.hue} 50% 32%)` }}>
             <video src={r[4]} poster={posterOf(r[4])} autoPlay loop muted playsInline preload="metadata" aria-hidden="true" onContextMenu={(e) => e.preventDefault()} />
-            <div className="shade" /><b className="reel-title" dir="auto">{ar ? r[2] : r[1]}</b><span>{fmt(r[3])} â™¥</span>
+            <div className="shade" /><b className="reel-title" dir="auto">{ar ? r[2] : r[1]}</b><span>{fmt(r[3])} {'\u2665'}</span>
           </Link>); })}</div>
               </div>
     </>

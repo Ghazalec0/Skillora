@@ -1,4 +1,4 @@
-﻿import { posterOf } from "../utils";
+import { posterOf } from "../utils";
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useLang } from "../context/LangContext";
@@ -58,8 +58,8 @@ export default function Media({ items = [] }) {
           onTouchStart={(e) => (touchX.current = e.touches[0].clientX)} onTouchEnd={swipe}>
           <button type="button" className="lb-x" aria-label={t("closeL")} onClick={() => setView(-1)}><Anim name="close" size={26} interaction="hover-replay" strokeColor="#fff" /></button>
           {visuals.length > 1 && <>
-            <button type="button" className="lb-nav prev" aria-label="Previous" onClick={(e) => { e.stopPropagation(); step(-1); }}>â€¹</button>
-            <button type="button" className="lb-nav next" aria-label="Next" onClick={(e) => { e.stopPropagation(); step(1); }}>â€º</button>
+            <button type="button" className="lb-nav prev" aria-label="Previous" onClick={(e) => { e.stopPropagation(); step(-1); }}>{'\u2039'}</button>
+            <button type="button" className="lb-nav next" aria-label="Next" onClick={(e) => { e.stopPropagation(); step(1); }}>{'\u203a'}</button>
             <div className="lb-count" dir="ltr">{view + 1} / {visuals.length}</div>
           </>}
           <div className="lb-in" onClick={(e) => e.stopPropagation()}>{cur.kind === "image" ? <img src={cur.url} alt="" /> : <video key={cur.url} src={cur.url.split("#poster=")[0]} poster={posterOf(cur.url)} controls controlsList="nodownload" disablePictureInPicture autoPlay onContextMenu={(e) => e.preventDefault()} />}</div>
