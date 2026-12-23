@@ -206,10 +206,10 @@ export const paymentMethods = () => {
   const live = {
     card: !!(paymob.API_KEY && paymob.INTEGRATION_ID_CARD && paymob.IFRAME_ID),
     wallet: !!(paymob.API_KEY && paymob.INTEGRATION_ID_WALLET),
-    stripe: !!stripe.SECRET_KEY,
+    stripe: false,
     paypal: !!(paypal.clientId && paypal.clientSecret),
   };
-  if (environment.paymentsSandbox) return { card: true, wallet: true, stripe: true, paypal: true, sandbox: true };
+  if (environment.paymentsSandbox) return { card: true, wallet: true, stripe: false, paypal: true, sandbox: true };
   return { ...live, sandbox: false };
 };
 
