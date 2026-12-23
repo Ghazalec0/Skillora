@@ -15,7 +15,7 @@ export default function Brief() {
   };
   if (!s) return <p className="mute">{t("loading")}</p>;
   return (
-    <div className="frm bx" style={{ maxWidth: 560 }}>
+    <div className="frm bx brief-card">
       <h1>{pick(s)}</h1>
       <div className="fld"><label>{t("brT")}</label>
         <textarea value={text} onChange={(e) => { setText(e.target.value); setBrief(false); }} placeholder={ar ? "عايز لوجو شبابي لبراند برجر، ألوان نارية ومجنونة" : "I want a cool logo for a youth burger brand, crazy bright colors"} /></div>
