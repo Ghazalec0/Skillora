@@ -169,12 +169,12 @@ export const paymobWebhook = AsyncHandler(async (req, res) => {
   }
 
   if (transactionObj && transactionObj.success === true) {
-    const merchantOrderId = transactionObj.order?.merchant_order_id;
+    const merchantOrderId = transactionObj.order?.merchant_order_id?.split('_')[0];
     const paymobTransactionId = transactionObj.id.toString();
 
     if (merchantOrderId) {
       const order = await Order.findById(merchantOrderId).exec();
-      const payment = await Payment.findOne({ order: merchantOrderId, gateway: { $in: ['paymob', 'card', 'vodafone_cash', 'wallet', 'fawry'] } }).exec();
+      const payment = await Payment.findOne({ order: merchantOrderId, status: 'pending', gateway: { $in: ['paymob', 'card', 'vodafone_cash', 'wallet', 'fawry'] } }).sort({ createdAt: -1 }).exec();
 
       if (payment && order && payment.status !== 'success') {
          const encryptedRawResponse = await Encryption({ value: transactionObj });

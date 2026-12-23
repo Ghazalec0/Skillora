@@ -65,7 +65,7 @@ export const createPaymobOrderAndKey = async ({ amount, currency, orderId, billi
       delivery_needed: false,
       amount_cents: amountCents,
       currency: currency,
-      merchant_order_id: orderId.toString(),
+      merchant_order_id: orderId.toString() + '_' + Date.now(),
       items: [],
     });
 
