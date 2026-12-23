@@ -20,7 +20,7 @@ auth:{
    corsMaxAge:parseInt(process.env.CORS_MAX_AGE,10)||86400 ,
 
   // Sandbox payments: the website payment succeeds immediately without a real gateway (only with PAYMENTS_SANDBOX=true)
-  paymentsSandbox: process.env.PAYMENTS_SANDBOX === 'true', // only when explicitly asked: otherwise every payment goes to the real gateway page
+  paymentsSandbox: process.env.PAYMENTS_SANDBOX === 'true', paypalSandbox: process.env.PAYPAL_SANDBOX === 'true' || process.env.NODE_ENV !== 'production', // only when explicitly asked: otherwise every payment goes to the real gateway page
   // PayPal does not take Egyptian pounds, so its amount is converted to US dollars with this (approximate) rate
   egpPerUsd: Number(process.env.PAYMENT_EGP_PER_USD) || 50,
   // Hours the client has to confirm a delivery before the money is released automatically

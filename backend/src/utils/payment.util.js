@@ -8,7 +8,7 @@ import { HTTP_STATUS ,environment} from '../config/index.config.js';
 const stripe = new Stripe(environment.stripe.SECRET_KEY);
 
 const PAYMOB_BASE_URL = 'https://accept.paymob.com/api';
-const PAYPAL_BASE_URL = environment.isProduction
+const PAYPAL_BASE_URL = !environment.paypalSandbox
   ? 'https://api-m.paypal.com' 
   : 'https://api-m.sandbox.paypal.com';
 

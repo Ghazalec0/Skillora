@@ -15,7 +15,7 @@ export default function Pay() {
   const [methods, setMethods] = useState(null), [how, setHow] = useState({ method: "", phone: ""}), [going, setGoing] = useState(false);
   useEffect(() => { api.order(id).then((x) => { setO(x); setAmount(String(x.price - x.paid)); }); api.paymentMethods().then(setMethods); }, [id]);
   if (!o) return <p className="mute">{t("loading")}</p>;
-  const due = o.price - o.paid, min = o.paid === 0 ? Math.ceil(o.price * MIN_DEPOSIT) : 1;
+  const due = o.price - o.paid, min = o.paid === 0 ? Math.ceil(o.price * MIN_DEPOSIT) : 1; if (due <= 0) return <div className="frm bx" style={{ maxWidth: 520 }}><h1>{t("payT")}</h1><div className="notice">{t("paid")}</div><button className="btn" onClick={() => nav("/orders")}>{t("orders")}</button></div>;
   const pay = async () => {
     if (!ok) return setErr("needAgree"); const a = +amount;
     if (!(a >= min && a <= due)) return setErr(a > due ? "errAmount" : "errDeposit");
@@ -36,7 +36,7 @@ export default function Pay() {
       <div className="row sp"><span dir="auto">{pick(o.service)}</span><span className="price">{money(o.price)}</span></div>
       {step < 0 ? <>
         <div className="calc"><label>{t("payAmount")} ({t("egp")})</label>
-          <input type="number" step="100" min={min} max={due} value={amount} onChange={(e) => setAmount(e.target.value)} />
+          <input type="number" step="1" min={min} max={due} value={amount} onChange={(e) => { setAmount(e.target.value); setErr(""); }} onBlur={() => setAmount(String(Math.min(due, Math.max(min, +amount || due))))} />
           <input type="range" min={min} max={due} step="1" value={amount || due} onChange={(e) => setAmount(e.target.value)} />
           <p className="mute" style={{ margin: 0, fontSize: ".85rem" }}>{o.paid === 0 ? t("depositNote").replace("{min}", money(min)) : t("remainingNote").replace("{n}", money(due))}</p>
           {+amount < due && +amount > 0 && <p className="mute" style={{ margin: 0, fontSize: ".85rem" }}>{t("leftAfter").replace("{n}", money(due - +amount))}</p>}</div>
