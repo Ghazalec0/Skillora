@@ -261,7 +261,7 @@ export const match = AsyncHandler(async (req, res) => {
       if (fit) reasons.push(['rBudget', 0]);
       if (kw) reasons.push(['rKeyword', 0]);
 
-      return { name: nameOf(owner, 'en'), na: nameOf(owner, 'ar'), by: owner.email, trust, rt, jobs: jobsN, cat, services: sorted, from: sorted[0].price, reasons, score };
+      return { name: nameOf(owner, 'en'), na: nameOf(owner, 'ar'), by: owner.email, av: owner.avatar || '', trust, rt, jobs: jobsN, cat, services: sorted, from: sorted[0].price, reasons, score };
     })
     .sort((a, b) => b.score - a.score)
     .slice(0, 5);

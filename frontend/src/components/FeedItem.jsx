@@ -41,7 +41,7 @@ export default function FeedItem({ item: i, onChange }) {
   return (
     <article className={"bx post " + (need ? "need" : "offer") + (i.hiddenByBan ? " hidden-ban" : "")}>
       <div className="row sp">
-        <div className="row"><Link to={profile} className="av" style={{ width: 42, height: 42, fontSize: "1.05rem" }} aria-label={name}>{name[0]}</Link>
+        <div className="row"><Link to={profile} className="av" style={{ width: 42, height: 42, fontSize: "1.05rem" }} aria-label={name}>{i.av ? <img src={i.av} alt="" /> : name[0]}</Link>
           <div><Link to={profile} className="pname"><b>{name}</b></Link>
             <div className="row" style={{ gap: 8 }}>{i.rate.count ? <Stars v={i.rate.avg} n={i.rate.count} /> : <Badge>{t(need ? "newClient" : "newTalent")}</Badge>}<span className="mute" style={{ fontSize: ".8rem" }}>{fdate(i.at, ar)}{i.edited && ` · ${t("editedL")}`}</span></div></div></div>
         <div className="row">{i.hiddenByBan && <Badge kind="bad">{t("hiddenBan")}</Badge>}<span className={"tag " + (need ? "t-need" : "t-offer")}>{t(need ? "lookingFor" : "offering")}</span>

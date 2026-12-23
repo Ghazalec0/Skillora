@@ -30,7 +30,7 @@ export default function ServiceDetails() {
         <h1 dir="auto" style={{ margin: "18px 0 8px" }}>{pick(s)}</h1>
         {s.desc && <TrText text={s.desc} />}
         {!hasVisualMedia && <Media items={s.media} />}
-        <div className="row"><span className="av">{nm(s)[0]}</span><span>{t("by")} <Link className="lnk" to={user?.email === s.by ? "/profile" : `/u/${encodeURIComponent(s.by)}`}>{nm(s)}</Link></span><span className="mute"><Anim name="star" size={14} interaction="click-toggle" active strokeColor="#f5a623" fillColor="#f5a623" /> {fmt(s.rt)} · {fmt(s.jobs)} {t("jobs")} · {fmt(s.views)} {t("views")}</span></div>
+        <div className="row"><span className="av">{s.av ? <img src={s.av} alt="" /> : nm(s)[0]}</span><span>{t("by")} <Link className="lnk" to={user?.email === s.by ? "/profile" : `/u/${encodeURIComponent(s.by)}`}>{nm(s)}</Link></span><span className="mute"><Anim name="star" size={14} interaction="click-toggle" active strokeColor="#f5a623" fillColor="#f5a623" /> {fmt(s.rt)} · {fmt(s.jobs)} {t("jobs")} · {fmt(s.views)} {t("views")}</span></div>
       </div>
       <aside>
         <div className="bx row sp">

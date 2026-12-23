@@ -30,7 +30,7 @@ export default function Match() {
         <h2 style={{ margin: "22px 0 10px" }}>{t("recT")}</h2>
         {r.providers.map((p) => (
           <article className="bx" key={p.name}>
-            <div className="row sp"><div className="row"><span className="av" style={{ width: 44, height: 44, fontSize: "1.1rem" }}>{(ar ? p.na : p.name)[0]}</span>
+            <div className="row sp"><div className="row"><span className="av" style={{ width: 44, height: 44, fontSize: "1.1rem" }}>{p.av ? <img src={p.av} alt="" /> : (ar ? p.na : p.name)[0]}</span>
               <div><b>{ar ? p.na : p.name}</b><p className="mute" style={{ margin: 0 }}><Anim name="star" size={14} interaction="click-toggle" active strokeColor="#f5a623" fillColor="#f5a623" /> {fmt(p.rt)} · {fmt(p.jobs)} {t("jobs")}</p></div></div>
               <div className="row"><Ring n={p.trust} fmt={fmt} /><span className="mute">{t("ts")}</span></div></div>
             <p className="mute" style={{ margin: "10px 0 6px" }}>{t("whyT")}</p>
